@@ -26,7 +26,7 @@ imperative or as declarative as you like in your approach to writing features.
 * Cross browser support
 * Remote web driver support
 * Screenshot capture and slideshow playback
-* [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide.md#changing-the-selenium-version) implementation
+* [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#changing-the-selenium-version) implementation
 * See also: [CHANGELOG](https://github.com/gwen-interpreter/gwen-web/blob/master/CHANGELOG)
 
 ## Resources
