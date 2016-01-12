@@ -1,7 +1,7 @@
 ![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
 ## What is Gwen-web?
 
-Gwen-web is a web automation engine that runs inside the 
+**Gwen-web is a web automation engine** that runs inside the 
 [Gwen](https://github.com/gwen-interpreter/gwen) interpreter. 
 It allows teams to automate front end web tests by writing 
 [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) feature 
@@ -24,3 +24,10 @@ can also target different types of browsers including Firefox, Chrome,
 IE and Safari. Rich HTML reports showing the status of each test execution, 
 including timings, screenshots, slideshows, and captured runtime data 
 can also be generated. XML JUnit style reports can be generated too. 
+
+## Resources
+
+* [Why Gwen-web?](/gwen-interpreter/gwen-web/wiki/WhyGwenWeb)
+* [Features](/gwen-interpreter/gwen-web/wiki/Features)
+  * [REPL console](https://github.com/gwen-interpreter/gwen#repl-console)
+  * 
