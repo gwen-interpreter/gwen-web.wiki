@@ -37,7 +37,7 @@ imperative or as declarative as you like in your approach to writing features.
 * [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
 * [Gwen-web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
 * [Supported DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL)
-* [Gwen Engine](/gwen-interpreter/gwen/wiki/Home)
+* Gwen Engine
 * [Development Guide](/gwen-interpreter/gwen-web/wiki/Development-Guide)
 
 Mail Group
