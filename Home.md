@@ -25,9 +25,24 @@ IE and Safari. Rich HTML reports showing the status of each test execution,
 including timings, screenshots, slideshows, and captured runtime data 
 can also be generated. XML JUnit style reports can be generated too. 
 
+## Key Features
+
+* Tests are plain text specifications
+* Tests can be run in batch mode or interactively
+* Tests can be run sequentially or in parallel
+* Tests can be data driven (using csv data feeds)
+* REPL console allows verifying before running
+* Cross browser support
+* Remote web driver support
+* Screenshot capture and slideshow playback
+* [Interchangeable Selenium](doc/CHEATSHEET.md#changing-the-selenium-version) implementation
+* See also: [CHANGELOG](CHANGELOG)
+
 ## Resources
 
-* [Why Gwen-web?](/gwen-interpreter/gwen-web/wiki/Why-Gweni-Web)
-* [Features](/gwen-interpreter/gwen-web/wiki/Features)
-  * [REPL console](https://github.com/gwen-interpreter/gwen#repl-console)
-  * 
+* [Why Gwen-web?](/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web)
+* [REPL Console](/gwen-interpreter/gwen-web/wiki/REPL-Console)
+* [Installation](/gwen-interpreter/gwen-web/wiki/Installation)
+* [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
+* [API](/gwen-interpreter/gwen-web/wiki/API)
+* [Gwen Engine](/gwen-interprter/gwen/wiki/Home)

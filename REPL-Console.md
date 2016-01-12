@@ -1,0 +1,10 @@
+![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
+
+A [REPL console](https://github.com/gwen-interpreter/gwen#repl-console) 
+provides users with the ability to interactively write and debug tests 
+before committing them to an automation cycle. Once the tests have been 
+written, gwen-web is able to run them sequentially or in parallel.  It 
+can also target different types of browsers including Firefox, Chrome, 
+IE and Safari. Rich HTML reports showing the status of each test execution, 
+including timings, screenshots, slideshows, and captured runtime data 
+can also be generated. XML JUnit style reports can be generated too. 
