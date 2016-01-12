@@ -38,6 +38,7 @@ imperative or as declarative as you like in your approach to writing features.
 * [Gwen-web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
 * [Supported DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 * [Gwen Engine](/gwen-interprter/gwen/wiki/Home)
+* [Development Guide](/gwen-interpreter/gwen-web/wiki/Development-Guide)
 
 Mail Group
 ----------
@@ -47,12 +48,6 @@ the following mail group. You are welcome to visit and subscribe to receive
 notifications or get involved.
 
 - [gwen-interpreter](https://groups.google.com/d/forum/gwen-interpreter) 
-
-Development Guide
------------------
-
-See the [Dev Guide](doc/DEVGUIDE.md) if you would like to work with the code 
-or build the project from source.
 
 Contributions
 -------------
