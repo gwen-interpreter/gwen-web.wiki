@@ -27,7 +27,7 @@ can also be generated. XML JUnit style reports can be generated too.
 
 ## Resources
 
-* [Why Gwen-web?](/gwen-interpreter/gwen-web/wiki/WhyGwenWeb)
+* [Why Gwen-web?](/gwen-interpreter/gwen-web/wiki/Why-Gweni-Web)
 * [Features](/gwen-interpreter/gwen-web/wiki/Features)
   * [REPL console](https://github.com/gwen-interpreter/gwen#repl-console)
   * 
