@@ -1,7 +1,7 @@
 ![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
-## What is Gwen-web?
+## What is Gwen-Web?
 
-**Gwen-web is a web automation engine** that runs inside the 
+**Gwen-Web is a web automation engine** that runs inside the 
 [Gwen](https://github.com/gwen-interpreter/gwen) interpreter. 
 It allows teams to automate front end web tests by writing 
 [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) feature 
@@ -16,15 +16,6 @@ Scenarios that can accept parameters and call other steps.
 can help eliminate redundancies and give you the flexibility to be as 
 imperative or as declarative as you like in your approach to writing features.
 
-A [REPL console](https://github.com/gwen-interpreter/gwen#repl-console) 
-provides users with the ability to interactively write and debug tests 
-before committing them to an automation cycle. Once the tests have been 
-written, gwen-web is able to run them sequentially or in parallel.  It 
-can also target different types of browsers including Firefox, Chrome, 
-IE and Safari. Rich HTML reports showing the status of each test execution, 
-including timings, screenshots, slideshows, and captured runtime data 
-can also be generated. XML JUnit style reports can be generated too. 
-
 ## Key Features
 
 * Tests are plain text specifications
@@ -35,14 +26,15 @@ can also be generated. XML JUnit style reports can be generated too.
 * Cross browser support
 * Remote web driver support
 * Screenshot capture and slideshow playback
-* [Interchangeable Selenium](doc/CHEATSHEET.md#changing-the-selenium-version) implementation
-* See also: [CHANGELOG](CHANGELOG)
+* [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide.md#changing-the-selenium-version) implementation
+* See also: [CHANGELOG](https://github.com/gwen-interpreter/gwen-web/blob/master/CHANGELOG)
 
 ## Resources
 
-* [Why Gwen-web?](/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web)
+* [Why Gwen-Web?](/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web)
 * [REPL Console](/gwen-interpreter/gwen-web/wiki/REPL-Console)
 * [Installation](/gwen-interpreter/gwen-web/wiki/Installation)
 * [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
-* [API](/gwen-interpreter/gwen-web/wiki/API)
+* [Gwen-web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
+* [Supported DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 * [Gwen Engine](/gwen-interprter/gwen/wiki/Home)
