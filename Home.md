@@ -41,3 +41,12 @@ imperative or as declarative as you like in your approach to writing features.
 * [Supported DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 * [Gwen Engine](/gwen-interpreter/gwen/wiki/Home)
 * [Development Guide](/gwen-interpreter/gwen-web/wiki/Development-Guide)
+
+## Blogs and Articles
+- [Page Objects Begone](http://warpedjavaguy.wordpress.com/2014/08/27/page-objects-begone/) - 
+    See how gwen-web does away with page objects and why coding them is no longer 
+    necessary (using a bottom-up approach)
+- [Automation By Meta](http://warpedjavaguy.wordpress.com/2015/01/12/automation-by-meta/) - 
+    How to write a feature file and make it executable (using a top-down approach)
+- [gwen-web and Remote Webdriver](https://quietachievingtester.wordpress.com/2015/04/23/remote-webdriver-feature-now-available-in-gwen-web/) 
+    - How to enable remote webdriver in gwen-web
