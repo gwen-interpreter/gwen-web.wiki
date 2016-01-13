@@ -1,4 +1,4 @@
-[![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+[![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
 A [REPL console](/gwen-interpreter/gwen/wiki/REPL-Console) 
 provides users with the ability to interactively write and debug tests 
