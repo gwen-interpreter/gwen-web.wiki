@@ -1,4 +1,5 @@
-![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
+[![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+
 ## Why Gwen-web?
 
 With gwen-web you can instantly automate web pages by writing plain text 

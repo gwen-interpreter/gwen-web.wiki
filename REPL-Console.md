@@ -1,6 +1,6 @@
-![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
+[![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-A [REPL console](https://github.com/gwen-interpreter/gwen#repl-console) 
+A [REPL console](/gwen-interpreter/gwen/wiki/REPL-Console) 
 provides users with the ability to interactively write and debug tests 
 before committing them to an automation cycle. Once the tests have been 
 written, gwen-web is able to run them sequentially or in parallel.  It 
