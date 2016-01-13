@@ -1,5 +1,6 @@
 ![Gwen logo](https://github.com/gwen-interpreter/gwen/blob/master/doc/img/gwen-attractor.png)
-## What is Gwen-Web?
+Gwen-Web
+========
 
 **Gwen-Web is a web automation engine** that runs inside the 
 [Gwen](https://github.com/gwen-interpreter/gwen) interpreter. 
@@ -39,59 +40,3 @@ imperative or as declarative as you like in your approach to writing features.
 * [Supported DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 * [Gwen Engine](/gwen-interpreter/gwen/wiki/Home)
 * [Development Guide](/gwen-interpreter/gwen-web/wiki/Development-Guide)
-
-Mail Group
-----------
-
-All announcements and discussions are posted and broadcast to all members of 
-the following mail group. You are welcome to visit and subscribe to receive 
-notifications or get involved.
-
-- [gwen-interpreter](https://groups.google.com/d/forum/gwen-interpreter) 
-
-Contributions
--------------
-
-New capabilities, improvements, and fixes are all valid candidates for 
-contribution. Submissions can be made using pull requests. Each submission 
-is reviewed and verified by the project's committer's before being integrated 
-and released to the community. We ask that all code submissions include unit 
-tests or sample test features providing relevant coverage.
-
-By sending a pull request, we assume that you agree to release your work under 
-the license that covers this software.
-
-License
--------
-
-Copyright 2014-2016 Brady Wood, Branko Juric
-
-This software is open sourced under the 
-[Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt).
-
-See also: [LICENSE](LICENSE).
-
-This project has dependencies on [gwen](https://github.com/gwen-interpreter/gwen) 
-and other open source projects. All distributed third party depdendencies and 
-their licenses are listed in the [LICENSE-Third-Party.txt](LICENSE-Third-Party.txt) 
-file.
-
-Open sourced 28 June 2014 03:27 pm AEST
-
-Mentions
---------
-- 2013+,  [Selenium WebDriver](http://docs.seleniumhq.org/docs/03_webdriver.jsp) which gwen web uses
-  to interact and control the browsers.
-
-(The following mentions are on the gwen (the core interpreter) page and have been included here as they also 
-played a part in gwen web)
-
-- 2013-2014, [Mick Grigg](http://au.linkedin.com/in/mickgrigg) for 
-  involving us in your side project and supporting us in open sourcing this 
-  interpreter which we built as part of that. 
-- 2014, [Arun Datta](http://au.linkedin.com/in/arundatta) for reviewing our 
-  pre-release documentation and providing valuable feedback.
-
-Thanks again also to Nascent Creative for the awesome logo.
-
-***
