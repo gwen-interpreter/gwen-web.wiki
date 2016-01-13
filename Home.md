@@ -8,11 +8,11 @@ Gwen-Web
 It allows teams to automate front end web tests by writing 
 [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) feature 
 specifications instead of code. 
-A [prescribed DSL](doc/CHEATSHEET.md#supported-dsl) delegates to 
+A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to 
 [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) 
 under the covers for you, but you can also declaratively compose your own 
 custom DSL with annotated 
-[@StepDef](https://github.com/gwen-interpreter/gwen#composable-steps) 
+[@StepDef](/gwen-interpreter/gwen/wiki/Meta-Features#compostable-steps) 
 Scenarios that can accept parameters and call other steps. 
 [Meta features](/gwen-interpreter/gwen/wiki/Meta-Features) 
 can help eliminate redundancies and give you the flexibility to be as 
