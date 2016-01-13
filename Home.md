@@ -14,7 +14,7 @@ under the covers for you, but you can also declaratively compose your own
 custom DSL with annotated 
 [@StepDef](https://github.com/gwen-interpreter/gwen#composable-steps) 
 Scenarios that can accept parameters and call other steps. 
-[Meta features](https://github.com/gwen-interpreter/gwen#meta-features) 
+[Meta features](/gwen-interpreter/gwen/wiki/Meta-Features) 
 can help eliminate redundancies and give you the flexibility to be as 
 imperative or as declarative as you like in your approach to writing features.
 
