@@ -50,3 +50,8 @@ imperative or as declarative as you like in your approach to writing features.
     How to write a feature file and make it executable (using a top-down approach)
 - [gwen-web and Remote Webdriver](https://quietachievingtester.wordpress.com/2015/04/23/remote-webdriver-feature-now-available-in-gwen-web/) 
     - How to enable remote webdriver in gwen-web
+
+## Additional Reading
+- Introduction to gwen
+  - [Keynote](gwen-web-intro.key?raw=true)
+  - [Powerpoint](gwen-web-intro.pptx?raw=true)
