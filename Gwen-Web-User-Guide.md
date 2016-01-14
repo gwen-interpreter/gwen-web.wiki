@@ -3,6 +3,9 @@
 Gwen-Web User Guide
 ===================
 
+See also:
+* [Supported DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL) cheat sheet
+
 Invoking Gwen
 -------------
 
