@@ -16,10 +16,8 @@ The following steps are supported. Each one must be prefixed by one of the keywo
 ### Puts the given page in scope
 
 ```
-I am on the &quot;&lt;page&gt;&quot;
+I am on the "<page>"   -  '<page>' = the name of the page to put in scope
 ```
-* '<page>' = the name of the page to put in scope
-
 
 
 ##### I am on the &quot;&lt;page&gt;&quot;
