@@ -20,17 +20,15 @@ I am on the "<page>"   -  '<page>' = the name of the page to put in scope
 ```
 
 
-##### I am on the &quot;&lt;page&gt;&quot;
+### Evaluates an expression and binds its value to a named attribute.  
+
+The evaluation occurs when the attribute is referenced
 
 ```
-* Puts the given page in scope
-* `<page>` = the name of the page to put in scope
-```
-
-**Evaluates an expression and binds its value to a named attribute.  The evaluation occurs when the attribute is referenced.** 
-``` `<attribute>` `is|will be` defined by `javascript|system process|property|setting` "`<expression>`"```
+'<attribute>' <is|will be> defined by <javascript|system process|property|setting> "<expression>"
 * `<attribute>` = the name of the attribute to bind the value to, 
 * `<expression>` = the expression that will yield the value to bind
+```
 
 | Step | Description | Parameters |
 | --- | --- | --- |
