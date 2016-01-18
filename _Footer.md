@@ -1,1 +1,1 @@
-Gwen-web is open sourced at [[https://github.com/gwen-interpreter/gwen-web]] | [License](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#license)
+Gwen-web is open sourced at [[https://github.com/gwen-interpreter/gwen-web]] | [License](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#license) | [Mail group](https://github.com/gwen-interpreter/gwen-web#mail-group) | [Contribute](https://github.com/gwen-interpreter/gwen-web#contributions)
