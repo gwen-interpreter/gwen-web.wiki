@@ -19,7 +19,7 @@ and install a [native web driver](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-
 ### Do I need to develop page objects or compile any code?
 
 No, gwen-web uses page scopes to emulate page objects and does away with 
-development and compilation altogether through a [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL). 
+development and compilation altogether through a [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html). 
 - See also: [Page Objects Begone](https://warpedjavaguy.wordpress.com/2014/08/27/page-objects-begone/)
 
 ### Can I change the selenium implementation?
