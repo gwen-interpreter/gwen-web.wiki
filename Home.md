@@ -8,7 +8,7 @@ Gwen-Web
 It allows teams to automate front end web tests by writing 
 [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) feature 
 specifications instead of code. 
-A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to 
+A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html) delegates to 
 [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) 
 under the covers for you, but you can also declaratively compose your own 
 custom DSL with annotated 
