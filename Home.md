@@ -37,7 +37,7 @@ imperative or as declarative as you like in your approach to writing features.
 * [REPL Console](/gwen-interpreter/gwen-web/wiki/REPL-Console)
 * [Installation](/gwen-interpreter/gwen-web/wiki/Installation)
 * [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
-* [Gwen-web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
+* [Gwen-Web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
 * [Gwen-Web DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html)
 * [The Gwen Platform](/gwen-interpreter/gwen/wiki/Home)
 * [Development Guide](/gwen-interpreter/gwen-web/wiki/Development-Guide)
