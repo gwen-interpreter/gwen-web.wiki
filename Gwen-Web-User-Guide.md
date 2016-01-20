@@ -4,9 +4,7 @@ Gwen-Web User Guide
 ===================
 
 See also:
-* [Supported DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html) (cheat sheet)
 
-Invoking Gwen
 -------------
 
 ```
@@ -86,26 +84,78 @@ The following settings can be used to configure certain runtime aspects. These c
 your local `gwen.properties` file (located in your user home directory) or in a separate properties 
 file provided through the `-p|--properties` command line option.
 
-| Property/Setting                            | Default value  | Supported Values | Description |
-| ------------------------------------------- | -------------- | ---------------- | ----------- |
-| `gwen.feature.failfast`                     | true           | `true` to enable, `false` otherwise | Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided). |
-| `gwen.feature.failfast.exit`                | false          | `true` to enable, `false` otherwise | If enabled, will exit execution as soon as any feature step fails. |
-| `gwen.report.slideshow.framespersecond`     | 1              | Number of frames per second | The default number of frames per second (speed) in generated slideshow |
-| `gwen.report.overwrite`                     | false          | `true` to enable, `false` otherwise | Overwrites any previously generated report if enabled or creates a timestamped backup otherwise |
-| `gwen.web.browser`                          | firefox        | `firefox`, `chrome`, `safari`, or `ie` | Configures the target browser to use. |
-| `gwen.web.useragent`                        |                | Any string literal | Set the user agent header in the browser to the literal specified. |
-| `gwen.web.authorize.plugins`                | false          | `true` to allow, `false` otherwise | Controls whether or not to allow browser plugins to run (for example: Java applets). |
-| `gwen.web.wait.seconds`                     | 10             | Number of seconds | Sets the maximum number of seconds the web driver should wait for web elements to become available before timing out. |
-| `gwen.web.maximize`                         | false          | `true` to maximize, `false` otherwise | Controls whether or not the web driver should maximize the browser window. |
-| `gwen.web.throttle.msecs`                   | 200            | Number of milliseconds | Sets the number of milliseconds to wait for the web driver and web browser to synchronize with each other between interactions. Also directly controls element highlighting duration. |
-| `gwen.web.highlight.style`                  | background: yellow; border: 2px solid gold; | HTML style string | Sets the look and feel of element highlighting. |
-| `gwen.web.capture.screenshots`              | false          | `true` to capture screenshots and generate slideshow, `false` otherwise | Controls whether or not to capture screenshots and generate slideshow |
-| `gwen.web.capture.screenshots.highlighting` | false          | `true` to capture screenshot highlighting, `false` otherwise | Controls whether or not to capture screenshots of element highlighting |
-| `gwen.web.remote.url`                       |                | http://host:port/wd/hub | If set, allows gwen-web to connect to the remote webdriver at the specified URL. |
-| `gwen.web.accept.untrusted.certs`           | true           | `true` to accept untrused SSL certs, `false` otherwise | Controls whether or not the web driver should accept untrusted (self signed) SSL certificates |
-| `gwen.web.suppress.images`  (firefox only)  | false          | `true` to not render images in browser, `false` otherwise | Controls whether or not images are rendered in the browser |
-| `gwen.web.chrome.extensions` (chrome only)  |                | Comma separated list of paths to chrome extensions (crx files or directories) to load |
-| `log4j.configuration`                       |                | URL to log4j configuration file (example: `file:/path-to-log4j-config-file`. If not specified, then the log4j.properties bundled in the binary is used by default) | 
+`gwen.feature.failfast` :- Enables or disables fail fast mode at the feature level.  If enabled, will fail a feature as soon as the first sceanrio in that feature fails before resuming with the next feature (if provided).
+* **default:** true
+* **supported:** true to enable, false otherwise
+
+`gwen.feature.failfast.exit` :- If enabled, will exit execution as soon as any feature step fails.
+* **default:** false
+* **supported:** true to enable, false otherwise
+
+`gwen.report.slideshow.framespersecond` :- The default number of frames per second (speed) in generated slideshow
+* **default:** 1
+* **supported:** Number of frames per second
+
+`gwen.report.overwrite` :- Overwrites any previously generated report if enabled or creates a timestamped backup otherwise
+* **default:** false
+* **supported:** `true` to enable, `false` otherwise
+
+`gwen.web.browser` :- Configures the target browser to use.
+* **default:** firefox
+* **supported:** `firefox`, `chrome`, `safari`, or `ie`
+
+`gwen.web.useragent` :- Set the user agent header in the browser to the literal specified.
+* **default:** 
+* **supported:** Any string literal
+
+`gwen.web.authorize.plugins` :- Controls whether or not to allow browser plugins to run (for example: Java applets).
+* **default:** false
+* **supported:** `true` to allow, `false` otherwise
+
+`gwen.web.wait.seconds` :- Sets the maximum number of seconds the web driver should wait for web elements to become available before timing out. 
+* **default:** 10
+* **supported:** Number of seconds
+
+`gwen.web.maximize` :- Controls whether or not the web driver should maximize the browser window. 
+* **default:** false
+* **supported:** `true` to maximize, `false` otherwise
+
+`gwen.web.throttle.msecs` :- Sets the number of milliseconds to wait for the web driver and web browser to synchronize with each other between interactions. Also directly controls element highlighting duration.
+* **default:** 200
+* **supported:** Number of milliseconds
+
+`gwen.web.highlight.style` :- Sets the look and feel of element highlighting.
+* **default:** background: yellow; border: 2px solid gold;
+* **supported:** HTML style string
+
+`gwen.web.capture.screenshots` :- Controls whether or not to capture screenshots and generate slideshow
+* **default:** false
+* **supported:** `true` to capture screenshots and generate slideshow, `false` otherwise
+
+`gwen.web.capture.screenshots.highlighting` :- Controls whether or not to capture screenshots of element highlighting 
+* **default:** false
+* **supported:** `true` to capture screenshot highlighting, `false` otherwise 
+
+`gwen.web.remote.url` :- If set, allows gwen-web to connect to the remote webdriver at the specified URL.
+* **default:**
+* **supported:** http://host:port/wd/hub
+
+`gwen.web.accept.untrusted.certs` :- Controls whether or not the web driver should accept untrusted (self signed) SSL certificates
+* **default:** true
+* **supported:** `true` to accept untrused SSL certs, `false` otherwise
+
+`gwen.web.suppress.images`  (firefox only) :- Controls whether or not images are rendered in the browser
+* **default:** false
+* **supported:** `true` to not render images in browser, `false` otherwise
+
+`gwen.web.chrome.extensions` (chrome only) :- Comma separated list of paths to chrome extensions (crx files or directories) to load
+* **default:**
+* **supported:** 
+
+`log4j.configuration` :- URL to log4j configuration file (example: `file:/path-to-log4j-config-file`. If not specified, then the log4j.properties bundled in the binary is used by default)
+* **default:**
+* **supported:**
+
 
 ### Web driver settings
 
