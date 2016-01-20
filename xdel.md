@@ -7,11 +7,9 @@
 ***
 
 
-`gwen.feature.failfast`
-
-**description:** Enables or disables fail fast mode at the feature level.  If enabled, will fail a feature as soon as the first sceanrio in that feature fails before resuming with the next feature (if provided).
-**default:** true
-**supported:** true to enable, false otherwise
+`gwen.feature.failfast` :- Enables or disables fail fast mode at the feature level.  If enabled, will fail a feature as soon as the first sceanrio in that feature fails before resuming with the next feature (if provided).
+* **default:** true
+* **supported:** true to enable, false otherwise
 
 
 ***
