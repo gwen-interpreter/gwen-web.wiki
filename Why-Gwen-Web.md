@@ -20,7 +20,6 @@ features like this:
        When I enter "$<query>" in the search field
        Then the page title should start with "$<query>"
         And the first result can be located by class name "r"
-        And the first result should contain "$<query>"
         
   Scenario: Perform a google search
             
@@ -57,11 +56,7 @@ public class GoogleSearch  {
                 return d.getTitle().startsWith(query);
             }
         });
-        WebElement firstResult = driver.findElement(By.className("r"));
-        if(!firstResult.getText().contains(query)) {
-            throw new AssertionError("Unexpected result");
-        }
-        return firstResult;
+        return driver.findElement(By.className("r"));
     }
     /** 
      * Main method that creates a new web driver instance and calls the 
