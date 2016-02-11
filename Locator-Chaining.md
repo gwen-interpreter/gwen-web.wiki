@@ -49,4 +49,4 @@ Given my frame can be located by id "frame_id"
 
 --- 
 
-Also, executing [dry runs](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#dry-run-execution-and-validation) will detect broken links in chains.
+Also, executing [dry runs](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#dry-run-execution-and-validation) will detect any broken links in chains.
