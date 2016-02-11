@@ -6,6 +6,7 @@ Gwen-Web FAQ
 - [How do I target a specific web browser?](#how-do-i-target-a-specific-web-browser)
 - [Do I need to develop page objects or compile any code?](#do-i-need-to-develop-page-objects-or-compile-any-code)
 - [Can I change the selenium implementation?](#can-i-change-the-selenium-implementation)
+- [Can I locate elements in frames or other elements?](#can-i-locate-elements-in-frames-or-other-elements)
 
 > See also: [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
 
@@ -25,3 +26,7 @@ development and compilation altogether through a [prescribed DSL](http://htmlpre
 ### Can I change the selenium implementation?
 
 Yes, see [Changing the Selenium version](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#changing-the-selenium-version).
+
+### Can I locate elements in frames or other elements?
+
+Yes, see [Locator Chaining](Locator-Chaining)
