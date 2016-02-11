@@ -29,6 +29,7 @@ imperative or as declarative as you like in your approach to writing features.
 * Remote web driver support
 * Screenshot capture and slideshow playback
 * [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#changing-the-selenium-version) implementation
+* [Locating Chaining]((/gwen-interpreter/gwen-web/wiki/Locator-Chaining))
 * See also: [CHANGELOG](https://github.com/gwen-interpreter/gwen-web/blob/master/CHANGELOG)
 
 ## Resources
