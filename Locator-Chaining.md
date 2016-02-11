@@ -1,6 +1,6 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-Gwen-web version 1.1.0 introduces a locator chaining mechanism allowing you to easily locate elements within other elements or frames. The DSL to support this is:
+Gwen-Web version 1.1.0 introduces a locator chaining mechanism allowing you to easily locate elements within other elements or frames. The DSL to support this is:
 
 `<element> can be located by <locator> "<expression>" in <container>`
 
