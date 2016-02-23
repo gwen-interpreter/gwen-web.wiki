@@ -29,7 +29,8 @@ features like this:
             
       Given I search for "gwen-web"
        When I click the first result
-       Then the current URL should be "https://github.com/gwen-interpreter/gwen-web"
+       Then the page title should contain "gwen-interpreter/gwen-web"
+        And the current URL should be "https://github.com/gwen-interpreter/gwen-web"
 ```
 ..instead of developing code like this:
 ```java
@@ -69,6 +70,11 @@ public class GoogleSearch  {
         try {
             WebElement firstResult = searchFor("gwen-web", driver);
             firstResult.click();
+            new WebDriverWait(driver, 10).until(new ExpectedCondition<Boolean>() {
+                public Boolean apply(WebDriver d) {
+                    return d.getTitle().contains("gwen-interpreter/gwen-web");
+                }
+            });
             String url = driver.getCurrentUrl(); 
             if (!url.equals("https://github.com/gwen-interpreter/gwen-web")) {
                 throw new AssertionError("Unexepcted URL");
