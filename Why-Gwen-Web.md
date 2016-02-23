@@ -63,7 +63,8 @@ public class GoogleSearch  {
     /** 
      * Main method that creates a new web driver instance and calls the 
      * above method to perform a google search for "gwen-web" before clicking 
-     * the first link in the results and checking the URL of the loaded page.
+     * the first link in the results and checking the title and URL of the 
+     * loaded page.
      * @param args command line arguments (not used)
      */
     public static void main(String[] args) {
