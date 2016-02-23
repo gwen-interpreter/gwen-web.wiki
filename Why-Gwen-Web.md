@@ -25,7 +25,8 @@ features like this:
             
             This scenario calls the above step definition to perform a google 
             search for "gwen-web". It then clicks the first link in the 
-            returned results and checks the title and URL of the page that is loaded.
+            returned results and checks the title and URL of the page that is 
+            loaded.
             
       Given I search for "gwen-web"
        When I click the first result
