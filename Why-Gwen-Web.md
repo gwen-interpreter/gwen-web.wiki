@@ -18,7 +18,7 @@ features like this:
       Given I navigate to "http://www.google.com"
         And the search field can be located by name "q"
        When I enter "$<query>" in the search field
-       Then the page title should contain "$<query>"
+       Then the page title should start with "$<query>"
         And the first result can be located by class name "r"
         
   Scenario: Perform a google search
@@ -55,7 +55,7 @@ public class GoogleSearch  {
         searchField.submit();
         new WebDriverWait(driver, 10).until(new ExpectedCondition<Boolean>() {
             public Boolean apply(WebDriver d) {
-                return d.getTitle().contain(query);
+                return d.getTitle().startsWith(query);
             }
         });
         return driver.findElement(By.className("r"));
