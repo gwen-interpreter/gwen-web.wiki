@@ -208,6 +208,26 @@ to a location on your drive and then set the `SELENIUM_HOME` environment
 variable to point to that location. Gwen will then use that selenium version 
 when it is next invoked.
 
+### Sauce Labs integration
+
+When using the RemoteWebDriver with gwen-web, by changing the user property
+`gwen.web.remote.url` to something that includes saucelabs username and apikey
+you are able to run tests via saucelabs.  This allows you to connect to over 700
+different browser combinations. [Sauce Labs Platforms](https://saucelabs.com/platforms/)
+
+The format of the saucelabs remote webdriver is as follows:
+```
+http://<saucelabsusername>:<saucelabsapikey>@ondemand.saucelabs.com:80/wd/hub
+```
+
+
+As an example, using a fictitious account on saucelabs:
+```
+gwen.web.remote.url = http://thisIsMySauceUsername:35945f7d-8880-4685-ce89-c8c8c830c88f@ondemand.saucelabs.com:80/wd/hub
+```
+
+
+
 ### Logging settings
 
 All log4j system properties are also supported. The following logging 
@@ -229,4 +249,3 @@ log4j.appender.STDOUT.layout.ConversionPattern=%p - %m%n
 # Gwen logging level
 log4j.logger.gwen=INFO
 ```
-
