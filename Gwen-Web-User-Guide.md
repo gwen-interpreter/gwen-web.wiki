@@ -223,7 +223,8 @@ http://<saucelabsusername>:<saucelabsapikey>@ondemand.saucelabs.com:80/wd/hub
 
 As an example, using a fictitious account on saucelabs:
 ```
-gwen.web.remote.url = http://thisIsMySauceUsername:35945f7d-8880-4685-ce89-c8c8c830c88f@ondemand.saucelabs.com:80/wd/hub
+gwen.web.remote.url = 
+  http://thisIsMySauceUsername:35945f7d-8880-4685-ce89-c8c8c830c88f@ondemand.saucelabs.com:80/wd/hub
 ```
 
 
