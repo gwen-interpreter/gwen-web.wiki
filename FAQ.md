@@ -7,6 +7,7 @@ Gwen-Web FAQ
 - [Do I need to develop page objects or compile any code?](#do-i-need-to-develop-page-objects-or-compile-any-code)
 - [Can I change the selenium implementation?](#can-i-change-the-selenium-implementation)
 - [Can I locate elements in frames or other elements?](#can-i-locate-elements-in-frames-or-other-elements)
+- [Can I drive multiple browsers from a single feature?](#can-i-drive-multiple-browsers-from-a-single-feature)
 
 > See also: [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
 
@@ -30,3 +31,6 @@ Yes, see [Changing the Selenium version](/gwen-interpreter/gwen-web/wiki/Gwen-We
 ### Can I locate elements in frames or other elements?
 
 Yes, see [Locator Chaining](Locator-Chaining)
+
+### Can I drive multiple browsers from a single feature?
+Yes, you can allocate names to browser sessions and switch between them. See [NamedBrowserSessions](#Named-Browser-Sessions).
