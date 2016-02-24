@@ -33,4 +33,4 @@ Yes, see [Changing the Selenium version](/gwen-interpreter/gwen-web/wiki/Gwen-We
 Yes, see [Locator Chaining](Locator-Chaining)
 
 ### Can I drive multiple browsers from a single feature?
-Yes, you can allocate names to browser sessions and switch between them. See [NamedBrowserSessions](#Named-Browser-Sessions).
+Yes, you can allocate names to browser sessions and switch between them. See [Named Browser Sessions](#Named-Browser-Sessions).
