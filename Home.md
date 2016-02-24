@@ -18,6 +18,9 @@ Scenarios that can accept parameters and call other steps.
 can help eliminate redundancies and give you the flexibility to be as 
 imperative or as declarative as you like in your approach to writing features.
 
+See also:
+- The [Gwen Blog](https://gweninterpreter.wordpress.com)
+
 ## Key Features
 
 * Tests are plain text specifications
