@@ -8,7 +8,7 @@ features like this:
    Feature: Google search
    
   @StepDef
-  Scenario: I search for "<query>"
+  Scenario: I do a google search for "<query>"
             
             This is a custom step definition that accepts a query string as 
             input and performs a google search on it and checks for a returned 
@@ -28,7 +28,7 @@ features like this:
             returned results and checks the title and URL of the page that is 
             loaded.
             
-      Given I search for "gwen-web"
+      Given I do a google search for "gwen-web"
        When I click the first result
        Then the page title should contain "gwen-interpreter/gwen-web"
         And the current URL should be "https://github.com/gwen-interpreter/gwen-web"
