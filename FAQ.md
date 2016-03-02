@@ -10,7 +10,9 @@ Gwen-Web FAQ
 - [Can I drive multiple browsers from a single feature?](#can-i-drive-multiple-browsers-from-a-single-feature)
 - [Can I run Gwen on Sauce Labs?](#can-i-run-gwen-on-sauce-labs)
 
-> See also: [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
+> See also:
+- The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
+- The [Gwen blog](https://gweninterpreter.wordpress.com/)
 
 ### How do I target a specific web browser?
 
