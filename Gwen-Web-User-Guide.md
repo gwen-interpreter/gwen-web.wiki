@@ -80,104 +80,14 @@ exit|quit|bye
 Configuration Settings
 ----------------------
 
-The following settings can be used to configure certain runtime aspects. These can be defined in 
-your local `gwen.properties` file (you can create on in your user home directory) or in a separate properties 
-file provided through the `-p|--properties` command line option.
+Settings can be used to configure certain runtime aspects. These can be defined in 
+your local `gwen.properties` file or in a separate properties file passed in to Gwen through the `-p|--properties` command line option. Available settings are defined here:
 
-**`gwen.feature.failfast`** :- Enables or disables fail fast mode at the feature level.  If enabled, will fail a feature as soon as the first sceanrio in that feature fails before resuming with the next feature (if provided).
-* _default:_ true
-* _supported:_ true to enable, false otherwise
-
-
-**`gwen.feature.failfast.exit`** :- If enabled, will exit execution as soon as any feature step fails.
-* _default:_ false
-* _supported:_ true to enable, false otherwise
-
-
-**`gwen.report.slideshow.framespersecond`** :- The default number of frames per second (speed) in generated slideshow
-* _default:_ 1
-* _supported:_ Number of frames per second
-
-
-**`gwen.report.overwrite`** :- Overwrites any previously generated report if enabled or creates a timestamped backup otherwise
-* _default:_ false
-* _supported:_ `true` to enable, `false` otherwise
-
-
-**`gwen.web.browser`** :- Configures the target browser to use.
-* _default:_ firefox
-* _supported:_ `firefox`, `chrome`, `safari`, or `ie`
-
-
-**`gwen.web.useragent`** :- Set the user agent header in the browser to the literal specified.
-* _default:_ 
-* _supported:_ Any string literal
-
-
-**`gwen.web.authorize.plugins`** :- Controls whether or not to allow browser plugins to run (for example: Java applets).
-* _default:_ false
-* _supported:_ `true` to allow, `false` otherwise
-
-
-**`gwen.web.wait.seconds`** :- Sets the maximum number of seconds the web driver should wait for web elements to become available before timing out. 
-* _default:_ 10
-* _supported:_ Number of seconds
-
-
-**`gwen.web.maximize`** :- Controls whether or not the web driver should maximize the browser window. 
-* _default:_ false
-* _supported:_ `true` to maximize, `false` otherwise
-
-
-**`gwen.web.throttle.msecs`** :- Sets the number of milliseconds to wait for the web driver and web browser to synchronize with each other between interactions. Also directly controls element highlighting duration.
-* _default:_ 200
-* _supported:_ Number of milliseconds
-
-
-**`gwen.web.highlight.style`** :- Sets the look and feel of element highlighting.
-* _default:_ background: yellow; border: 2px solid gold;
-* _supported:_ HTML style string
-
-
-**`gwen.web.capture.screenshots`** :- Controls whether or not to capture screenshots and generate slideshow
-* _default:_ false
-* _supported:_ `true` to capture screenshots and generate slideshow, `false` otherwise
-
-
-**`gwen.web.capture.screenshots.highlighting`** :- Controls whether or not to capture screenshots of element highlighting 
-* _default:_ false
-* _supported:_ `true` to capture screenshot highlighting, `false` otherwise 
-
-
-**`gwen.web.remote.url`** :- If set, allows gwen-web to connect to the remote webdriver at the specified URL.
-* _default:_
-* _supported:_ http://host:port/wd/hub
-
-
-**`gwen.web.accept.untrusted.certs`** :- Controls whether or not the web driver should accept untrusted (self signed) SSL certificates
-* _default:_ true
-* _supported:_ `true` to accept untrused SSL certs, `false` otherwise
-
-
-**`gwen.web.suppress.images`**  (firefox only) :- Controls whether or not images are rendered in the browser
-* _default:_ false
-* _supported:_ `true` to not render images in browser, `false` otherwise
-
-
-**`gwen.web.chrome.extensions`** (chrome only) :- Comma separated list of paths to chrome extensions (crx files or directories) to load
-* _default:_
-* _supported:_ 
-
-
-**`log4j.configuration`** :- URL to log4j configuration file (example: `file:/path-to-log4j-config-file`. If not specified, then the log4j.properties bundled in the binary is used by default)
-* _default:_
-* _supported:_
-
+- [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html)
 
 ### Web driver settings
 
-In addition to the above settings, all selenium web driver system properties are also supported. For example, 
-all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. 
+In addition to the supported Gwen-Web settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. 
 
 ### Native Web Drivers
 
