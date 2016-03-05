@@ -81,7 +81,7 @@ Configuration Settings
 ----------------------
 
 The following settings can be used to configure certain runtime aspects. These can be defined in 
-your local `gwen.properties` file (located in your user home directory) or in a separate properties 
+your local `gwen.properties` file (you can create on in your user home directory) or in a separate properties 
 file provided through the `-p|--properties` command line option.
 
 **`gwen.feature.failfast`** :- Enables or disables fail fast mode at the feature level.  If enabled, will fail a feature as soon as the first sceanrio in that feature fails before resuming with the next feature (if provided).
