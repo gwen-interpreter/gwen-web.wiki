@@ -81,7 +81,9 @@ Configuration Settings
 ----------------------
 
 Settings can be used to configure certain runtime aspects. These can be defined in 
-your local `gwen.properties` file or in a separate properties file passed in to Gwen through the `-p|--properties` command line option. Available settings are defined here:
+your local `gwen.properties` file or in a separate properties file passed in to Gwen through the `-p|--properties` command line option.
+
+Available settings are defined here:
 
 - [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html)
 
