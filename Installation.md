@@ -19,7 +19,7 @@ Perform the following to download and install the latest binary build:
     - Windows: `gwen`
     - Unix: `./gwen`
   - The REPL console will start.
-``` 
+```console 
    __ ___      _____ _ __     _    
   / _` \ \ /\ / / _ \ '_ \   { \," 
  | (_| |\ V  V /  __/ | | | {_`/   
