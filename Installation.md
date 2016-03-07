@@ -7,14 +7,15 @@ Installation
 
 Perform the following to download and install the latest binary build:
 
-1. Download and install [Java (JRE) 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+1. Download and install [Java (JRE) 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) if you do not already have it installed.
+   - You can verify that you have an installation by opening a command prompt and typing `java -version`. If a version higher than 1.7.xx is displayed, then you already have a suitable version of Java and do not need to install another one (unless you wish to upgrade). 
 2. Download the [latest gwen-web release](https://github.com/gwen-interpreter/gwen-web/releases/latest)
 3. Extract the zip to a desired location on your local drive
    - This will create a `gwen-web-[version]` folder in your unpacked location
-   - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder (to make the package executable):
+   - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make it executable:
      - `chmod -R u+x .`
 4. Gwen-web will use Firefox by default ([Firefox ESR](https://www.mozilla.org/en-US/firefox/organizations/) is recommended for organisations). If you would like to use a different browser or change the default configuration, then you will need to [configure your settings](Gwen-Web-User-Guide#configuration-settings)
-5. Start using Gwen
+5. You are now ready to start using Gwen
   - Open a command prompt to your extrated `gwen-web-[version]` folder and type the following command to launch Gwen:
     - Windows: `gwen`
     - Unix: `./gwen`
