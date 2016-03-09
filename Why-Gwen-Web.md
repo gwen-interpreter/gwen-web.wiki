@@ -18,7 +18,7 @@ Because there is no need for [page objects](https://gweninterpreter.wordpress.co
        Then the page title should contain "gwen-interpreter/gwen-web"
         And the current URL should be "https://github.com/gwen-interpreter/gwen-web"
 ```
-..and an accompanying Meta feature like this:
+..and an accompanying [meta feature](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features) like this:
 ```gherkin
    Feature: Google meta
    
