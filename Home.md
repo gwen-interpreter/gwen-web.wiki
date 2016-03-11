@@ -3,20 +3,10 @@
 Gwen-Web
 ========
 
-**Gwen-Web is a web automation engine** that runs inside the 
-[Gwen](https://github.com/gwen-interpreter/gwen) interpreter. 
-It allows teams to automate front end web tests by writing 
-[Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) feature 
-specifications instead of code. 
-A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html) delegates to 
-[Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) 
-under the covers for you, but you can also declaratively compose your own 
-custom DSL with annotated 
-[@StepDef](/gwen-interpreter/gwen/wiki/Meta-Features#compostable-steps) 
-Scenarios that can accept parameters and call other steps. 
-[Meta features](/gwen-interpreter/gwen/wiki/Meta-Features) 
-can help eliminate redundancies and give you the flexibility to be as 
-imperative or as declarative as you like in your approach to writing features.
+Gwen-Web is a web automation engine that runs inside the [Gwen](https://github.com/gwen-interpreter/gwen) interpreter. It allows teams to automate front end web tests by writing 
+[Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) feature specifications instead of code.
+A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html) delegates to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) under the covers for you to free you from development concerns. You can also declaratively compose your own custom DSL with annotated 
+[@StepDef](/gwen-interpreter/gwen/wiki/Meta-Features#compostable-steps) Scenarios that can accept parameters and call other steps. [Meta features](/gwen-interpreter/gwen/wiki/Meta-Features) can help eliminate redundancies and give you the flexibility to be as imperative or as declarative as you like in your approach to writing features.
 
 See also:
 - The [Gwen Blog](https://gweninterpreter.wordpress.com)
