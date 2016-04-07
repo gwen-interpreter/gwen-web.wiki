@@ -16,7 +16,7 @@ Perform the following to download and install the latest binary build:
      - `chmod -R u+x .`
 4. Gwen-web will use Firefox as the default browser. It is recommended that you install the latest [Firefox ESR](https://www.mozilla.org/en-US/firefox/organizations/) if you run into issues with your current installation or if you do not have Firefox installed. If on the other hand you would like to use a different browser or change the default configuration in any way, then you will need to [configure custom settings](Gwen-Web-User-Guide#configuration-settings).
 5. You are now ready to start using Gwen
-  - Open a command prompt to your extrated `gwen-web-[version]` folder and type the following command to launch Gwen:
+  - Open a command prompt to your extracted `gwen-web-[version]` folder and type the following command to launch Gwen:
     - Windows: `gwen`
     - Unix: `./gwen`
   - The REPL console will start.
