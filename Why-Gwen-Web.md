@@ -2,7 +2,7 @@
 
 ## Why Gwen-web?
 
-Because there is no need to develop [page objects](https://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/) or deal with graphical UIs. With gwen-web you can instantly automate web processes by writing plain text features like this:
+Because there is no need to develop [page objects](https://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/) or deal with graphical UIs. With gwen-web you can instantly automate a web activity by writing plain text features like this:
 ```gherkin
    Feature: Google search
    
