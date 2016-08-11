@@ -18,8 +18,8 @@ Gwen-Web FAQ
 
 By default, gwen-web will target the Firefox browser (as it requires no native 
 web driver to be installed).  To target a different browser, you will need to 
-[configure](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#configuration-settings) the `gwen.web.browser` setting 
-and install a [native web driver](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#native-web-drivers).
+[configure](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#configuration-settings) the `gwen.web.browser` setting 
+and install a [native web driver](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#native-web-drivers).
 
 ### Do I need to develop page objects or compile any code?
 
@@ -29,7 +29,7 @@ development and compilation altogether through a [prescribed DSL](http://htmlpre
 
 ### Can I change the selenium implementation?
 
-Yes, see [Changing the Selenium version](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#changing-the-selenium-version).
+Yes, see [Changing the Selenium version](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#changing-the-selenium-version).
 
 ### Can I locate elements in frames or other elements?
 
@@ -39,4 +39,4 @@ Yes, see [Locator Chaining](Locator-Chaining)
 Yes, you can allocate names to browser sessions and switch between them. See [Named Browser Sessions](Named-Browser-Sessions).
 
 ### Can I run Gwen on Sauce Labs?
-Yes, see [Sauce Labs Integration](Gwen-Web-User-Guide#sauce-labs-integration).
+Yes, see [Sauce Labs Integration](Runtime-Settings#sauce-labs-integration).
