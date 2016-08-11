@@ -13,6 +13,9 @@ All settings are documented here:
 
 - [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html)
 
+See also:
+- [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all engines)
+
 ### Web driver settings
 
 In addition to the supported Gwen-Web settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. 
