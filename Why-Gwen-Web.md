@@ -34,7 +34,8 @@ Because there is no need to develop any [page objects](https://gweninterpreter.w
         And the search field can be located by name "q"
        When I enter "$<query>" in the search field
        Then the page title should start with "$<query>"
-        And the first result can be located by javascript "document.getElementsByClassName('r')[0].getElementsByTagName('a')[0]"
+        And the first result item can be located by class name "r"
+        And the first result can be located by tag name "a" in the first result item
 ```
 ..instead of developing code like this:
 ```java
@@ -61,7 +62,7 @@ public class GoogleSearch  {
                 return d.getTitle().startsWith(query);
             }
         });
-        return driver.findElement(By.className("r"));
+        return driver.findElement(By.className("r")).findElement(By.tagName("a"));
     }
     /** 
      * Main method that creates a new web driver instance and calls the 
