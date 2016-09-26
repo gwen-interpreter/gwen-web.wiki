@@ -33,17 +33,27 @@ the Firefox and Chrome browsers only.
 Next, open a command prompt / shell in your gwen installation directory and 
 issue the following command if you are using Firefox or Chrome (replace all forward slashes with back slashes if you are on a windows platform):
 
+Windows:
 ```
-bin/gwen -b features/floodio
+gwen -b features\floodio
+```
+Mac:
+```
+./gwen -b features/floodio
 ```
 
 Otherwise, if you are using Safari or IE, then you will need to issue the 
 following command instead to skip over the robot steps since there is no 
 programmatic support for setting the user agent header in those drivers.
 
+Windows:
 ```
-bin/gwen -b -t ~@Robot features/floodio
+gwen -b -t ~@Robot features\floodio
+```
+Mac:
+```
+./gwen -b -t ~@Robot features/floodio
 ```
 
-This will start and complete the flood io challenge.
+This will start and complete the floodio challenge.
 
