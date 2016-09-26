@@ -10,17 +10,17 @@ A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpr
 
 ## Key Features
 
-* Tests are plain text specifications
-* Tests can be run in batch mode or interactively
-* Tests can be run sequentially or in parallel
-* Tests can be data driven (using csv data feeds)
-* REPL console allows verifying before running
+* Tests are plain text [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) specifications
+  * See [Gwen-Web DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html)
+* Tests can be run in [batch mode](/gwen-interpreter/gwen/wiki/Execution-Modes#batch-execution) or [interactively](/gwen-interpreter/gwen/wiki/Execution-Modes#interactive-repl-execution)
+* Tests can be run [sequentially](/gwen-interpreter/gwen/wiki/Execution-Modes#serial-execution) or in [parallel](/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution)
+* Tests can be [data driven](/gwen-interpreter/gwen/wiki/Execution-Modes#csv-data-feeds) (using csv data feeds)
+* [REPL console](/gwen-interpreter/gwen/wiki/REPL-Console) allows verifying before running
 * Cross browser support
 * Remote web driver support
 * Screenshot capture and slideshow playback
-* [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#changing-the-selenium-version) implementation
+* [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#changing-the-selenium-version) implementation
 * [Locator Chaining](/gwen-interpreter/gwen-web/wiki/Locator-Chaining)
-* See also: [CHANGELOG](https://github.com/gwen-interpreter/gwen-web/blob/master/CHANGELOG)
 
 ## Resources
 
