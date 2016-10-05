@@ -9,6 +9,7 @@ Gwen-Web FAQ
 - [Can I locate elements in frames or other elements?](#can-i-locate-elements-in-frames-or-other-elements)
 - [Can I drive multiple browsers from a single feature?](#can-i-drive-multiple-browsers-from-a-single-feature)
 - [Can I run Gwen on Sauce Labs?](#can-i-run-gwen-on-sauce-labs)
+- [Can I integrate Gwen with Maven?](#can-i-integrate-gwen-with-maven)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -40,3 +41,6 @@ Yes, you can allocate names to browser sessions and switch between them. See [Na
 
 ### Can I run Gwen on Sauce Labs?
 Yes, see [Sauce Labs Integration](Runtime-Settings#sauce-labs-integration).
+
+### Can I integrate Gwen with Maven?
+Yes, see [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/2016/10/05/integrating-gwen-with-maven/)
