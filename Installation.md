@@ -5,7 +5,7 @@ Installation
 ### Automatic Install through Maven
 
 If you want to use Gwen with Maven and have automatic installation see:
-- [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/2016/10/05/integrating-gwen-with-maven/). 
+- [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/2016/10/05/integrating-gwen-with-maven/)
 
 Otherwise you can install it manually as per the instructions below.
 
