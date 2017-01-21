@@ -22,16 +22,21 @@ In addition to the supported Gwen-Web settings, all selenium web driver system p
 
 ### Native Web Drivers
 
-If you use Chrome or IE, then you will need to download the 
-[chrome web driver](http://chromedriver.storage.googleapis.com/index.html) 
-or [IE web driver server](http://selenium-release.storage.googleapis.com/index.html) 
-respectively and install it on your system path. If you do not have permission to 
-install the driver on your system path, then you can set the path to your 
-downloaded driver location in your _gwen.properties_ file as shown below:
+Gwen requires a native web driver for the following browsers. Click the link to download the driver you require.
+  - [Safari](https://webkit.org/blog/6900/webdriver-support-in-safari-10/)
+  - [Chrome](https://sites.google.com/a/chromium.org/chromedriver/)
+  - [IE](http://selenium-release.storage.googleapis.com/index.html)
+  - [Firefox](https://github.com/mozilla/geckodriver/releases)
+
+If you use Chrome, IE or Firefox, then you will need to download and install
+it on your system path. If you do not have permission to install the driver on 
+your system path, then you can set the path to your downloaded driver location in 
+your _gwen.properties_ file as shown below:
   
 ```
-    (chrome)  webdriver.chrome.driver = /path/to/chromedriver
-    (ie)      webdriver.ie.driver = c:/path/to/IEDriverServer.exe
+    (chrome)   webdriver.chrome.driver = /path/to/chromedriver
+    (ie)       webdriver.ie.driver = c:/path/to/IEDriverServer.exe
+    (firefox)  webdriver.ie.driver = c:/path/to/geckodriver.exe
 ```
 
 If you want to use Safari, then you will need to install the latest  
