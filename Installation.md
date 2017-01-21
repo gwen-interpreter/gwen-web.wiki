@@ -20,7 +20,7 @@ Perform the following to download and install the latest binary build:
    - This will create a `gwen-web-[version]` folder in your unpacked location
    - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make it executable:
      - `chmod -R u+x .`
-4. Gwen-web will use Firefox as the default browser. Chrome, IE, and Safari are also supported. Configure your [runtime settings](Runtime-Settings#web-driver-settings) for the browser you want to use. 
+4. Gwen-web will use Firefox as the default browser. Chrome, IE, and Safari are also supported. Configure your [runtime settings](Runtime-Settings) for the browser you want to use. 
 5. You are now ready to start using Gwen
   - Open a command prompt to your extracted `gwen-web-[version]` folder and type the following command to launch Gwen:
     - Windows: `gwen`
