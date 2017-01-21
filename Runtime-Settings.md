@@ -36,7 +36,7 @@ your _gwen.properties_ file as shown below:
 ```
     (chrome)   webdriver.chrome.driver = /path/to/chromedriver
     (ie)       webdriver.ie.driver = c:/path/to/IEDriverServer.exe
-    (firefox)  webdriver.ie.driver = c:/path/to/geckodriver.exe
+    (firefox)  webdriver.gecko.driver = c:/path/to/geckodriver.exe
 ```
 
 If you want to use Safari, then you will need to install the latest  
