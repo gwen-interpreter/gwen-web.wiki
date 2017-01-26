@@ -11,7 +11,7 @@ Otherwise, you can install it manually as per the instructions below.
 
 ### Installing a Binary Release
 
-Perform the following to download and install the latest binary build:
+Perform the following to manually download and install the latest binary build:
 
 1. Download and install [Java (JRE) 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) if you do not already have it installed.
    - You can verify that you have an installation by opening a command prompt and typing `java -version`. If a version higher than 1.7.xx is displayed, then you already have a suitable version of Java and do not need to install another one (unless you wish to upgrade). 
