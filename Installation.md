@@ -13,8 +13,8 @@ Otherwise, you can install it manually as per the instructions below.
 
 Perform the following to manually download and install the latest binary build:
 
-1. Download and install [Java (JRE) 7+](http://www.oracle.com/technetwork/java/javase/downloads/index.html) if you do not already have it installed.
-   - You can verify that you have an installation by opening a command prompt and typing `java -version`. If a version higher than 1.7.xx is displayed, then you already have a suitable version of Java and do not need to install another one (unless you wish to upgrade). 
+1. Download and install the latest [Java (JRE) 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html) if you do not already have it installed.
+   - You can verify that you have an installation by opening a command prompt and typing `java -version`. If a version 1.8.xx is displayed, then you already have a suitable version of Java and do not need to install another one (unless you wish to upgrade). 
 2. Download the gwen-web zip file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
 3. Extract the zip to a desired location on your local drive
    - This will create a `gwen-web-[version]` folder in your unpacked location
