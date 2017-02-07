@@ -7,7 +7,7 @@ Configuration Settings
 ----------------------
 
 Settings can be used to configure certain runtime aspects. These can be defined in 
-your local `gwen.properties` file or in a separate properties file passed in to Gwen through the `-p|--properties` command line option.
+your local `gwen.properties` file in your user home directory or in a separate properties file passed in to Gwen through the `-p|--properties` command line option.
 
 All settings are documented here:
 
