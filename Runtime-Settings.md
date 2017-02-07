@@ -28,8 +28,7 @@ Gwen requires a native web driver for the following browsers. Click the link to 
   - [IE](http://selenium-release.storage.googleapis.com/index.html)
   - [Firefox](https://github.com/mozilla/geckodriver/releases)
 
-If you use Chrome, IE or Firefox, then you will need to download and install
-it on your system path. If you do not have permission to install the driver on 
+If you use Chrome, IE or Firefox, then you will need to download and install the native driver on your system path. If you do not have permission to install the driver on 
 your system path, then you can set the path to your downloaded driver location in 
 your _gwen.properties_ file as shown below:
   
