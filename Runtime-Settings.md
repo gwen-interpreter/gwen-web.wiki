@@ -47,7 +47,7 @@ Click the link to download the driver for your browser.
   - [IE](http://selenium-release.storage.googleapis.com/index.html)
   - [Firefox](https://github.com/mozilla/geckodriver/releases)
 
-If you use Firefox, Chrome, or IE, then you will need to download and install the native driver on your system path. If you do not have permission to install the driver on 
+If you use Firefox, Chrome, or IE, then you will need to download and install (extract) the native driver on your system path. If you do not have permission to install the driver on 
 your system path, then you can set the path to your downloaded driver location in 
 your _gwen.properties_ file with one of the browser settings below:
   
