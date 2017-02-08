@@ -25,7 +25,7 @@ The first settings you will need to configure before you can start using Gwen ar
 
 ### Target browser
 
-Add one of the settings shown below for the browser you want to use in your _gwen.properties_ file. Then move on to the next section to configure the associated web driver for that browser.
+Add one of the settings shown below for the browser you want to use in your _gwen.properties_ file. Then proceed to install and configure the associated native driver for that browser.
 
 ```
 #firefox browser
