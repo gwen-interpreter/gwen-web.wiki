@@ -48,8 +48,8 @@ gwen>
 ```
 Type `exit` at the gwen prompt to quit.
 
-Next Step
----------
+Next Steps
+----------
 
 - [Get started with Gwen](Getting-Started)
 
