@@ -43,7 +43,7 @@ gwen.web.browser=safari
 
 ### Native Web Drivers
 
-Gwen requires a native web driver for the following browsers. 
+In addition to the above browser setting, Gwen also requires a native web driver configuration. 
 Click the link to download the driver for your browser.
   - [Safari](https://webkit.org/blog/6900/webdriver-support-in-safari-10/)
   - [Chrome](https://sites.google.com/a/chromium.org/chromedriver/)
