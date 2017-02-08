@@ -64,6 +64,10 @@ your _gwen.properties_ file with one of the browser settings below:
 
 If you want to use Safari, then you will need to install the latest [safari driver extension](http://selenium-release.storage.googleapis.com/index.html) in your browser.
 
+The browser and web driver settings shown above are the minimum required configuration for Gwen. With your browser configured, you are now ready to start using Gwen. Advanced settings follow.
+
+## Advanced Settings
+
 ### Web driver settings
 
 In addition to the supported Gwen-Web settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
