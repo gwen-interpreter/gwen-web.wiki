@@ -57,3 +57,8 @@ Mac:
 
 This will start and complete the floodio challenge.
 
+Next Steps
+----------
+Read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there.
+
+We also provide [consulting services and support](http://www.gwenify.com) if you require further assistance. 
