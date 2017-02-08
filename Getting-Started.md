@@ -19,26 +19,23 @@ Have a Quick Play Now
 ### Flood IO Challenge
 
 We have included a feature and a meta file allowing you to see Gwen in action 
-whilst it automates the [Flood IO script challenge](https://challengers.flood.io/start)
-
+whilst it automates the [Flood IO script challenge](https://challengers.flood.io/start).
 The flood io challenge will put any automation script through a series of 
 tasks to determine its capabilities.  From clicking buttons, selecting 
 dropdowns, calculating maximum radio option and finally to its ability to 
 wait for an ajax call and copy text from one dom element to another.
-
-Before starting this challenge, please take the time to click through the 
-challenge manually to familiarize yourself with the task at hand.
+Please take the time to click through the challenge manually to familiarize yourself 
+with the task at hand.
 
 We have included the feature and its meta file for you in the zip 
   - [floodio.feature](https://github.com/gwen-interpreter/gwen-web/blob/master/features/floodio/FloodIO.feature)
   - [floodio.meta](https://github.com/gwen-interpreter/gwen-web/blob/master/features/floodio/FloodIO.meta) 
 
-
 Note that the floodio challenge requires that the user agent header be set to 
 "I AM ROBOT". Gwen currently supports automating the setting of this header for 
 the Firefox and Chrome browsers only. 
  
-Next, open a command prompt / shell in your gwen installation directory and 
+Next, open a command prompt / shell in your Gwen installation directory and 
 issue the following command if you are using Firefox or Chrome:
 
 Windows:
