@@ -5,7 +5,7 @@
 Prerequisites
 -------------
 
-Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) gwen-web before proceeding.
+Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) gwen-web.
 
 Next Steps
 ----------
