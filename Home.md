@@ -24,10 +24,10 @@ A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpr
 
 ## Resources
 
+* [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
 * [Why Gwen-Web?](/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web)
 * [REPL Console](/gwen-interpreter/gwen-web/wiki/REPL-Console)
 * [Installation](/gwen-interpreter/gwen-web/wiki/Installation)
-* [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
 * [Gwen-Web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
 * [Gwen-Web DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html)
 * [The Gwen Platform](/gwen-interpreter/gwen/wiki/Home)
