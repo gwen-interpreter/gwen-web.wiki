@@ -16,7 +16,7 @@ All settings are documented here:
 - [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html)
 
 See also:
-- [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all engines)
+- [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all Gwen engines)
 
 Browser Settings
 ----------------
