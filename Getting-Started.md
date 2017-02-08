@@ -25,9 +25,8 @@ tasks to determine its capabilities.  From clicking buttons, selecting
 dropdowns, calculating maximum radio option and finally to its ability to 
 wait for an ajax call and copy text from one dom element to another.
 Please take the time to click through the challenge manually to familiarize yourself 
-with the task at hand.
-
-We have included the feature and its meta file for you in the zip 
+with the task at hand. We have included the feature and its meta file for you in the 
+Gwen-web zip distribution that you have downloaded and extracted.
   - [floodio.feature](https://github.com/gwen-interpreter/gwen-web/blob/master/features/floodio/FloodIO.feature)
   - [floodio.meta](https://github.com/gwen-interpreter/gwen-web/blob/master/features/floodio/FloodIO.meta) 
 
