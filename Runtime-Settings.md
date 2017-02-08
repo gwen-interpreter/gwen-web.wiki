@@ -19,9 +19,9 @@ The first thing you will need to do to start using Gwen is to create a propertie
 For convenience, settings can be stored in a `gwen.properties` file in your local user home directory. Create this file now if you don't have one. Gwen will automatically find and load the settings in this file if it exists. 
 
 - Mac users: 
-  - `/Users/<your-user-dir>/gwen.properties`
+  - `/Users/<your-username>/gwen.properties`
 - Windows users:
-  - `C:\Users\<your-user-dir>\gwen.properties`
+  - `C:\Users\<your-username>\gwen.properties`
 - Or, see also: [What or where is my local home directory?](https://en.wikipedia.org/wiki/Home_directory)
 
 Browser Settings
