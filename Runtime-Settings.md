@@ -22,7 +22,7 @@ For convenience, settings can be stored in a `gwen.properties` file in your loca
   - `/Users/<your-user-dir>/gwen.properties`
 - Windows users:
   - `C:\Users\<your-user-dir>\gwen.properties`
-- See also: [What or where is my local home directory?](https://en.wikipedia.org/wiki/Home_directory)
+- Or, see also: [What or where is my local home directory?](https://en.wikipedia.org/wiki/Home_directory)
 
 Browser Settings
 ----------------
