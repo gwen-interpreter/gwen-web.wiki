@@ -27,7 +27,7 @@ For convenience, settings can be stored in a `gwen.properties` file in your loca
 Browser Settings
 ----------------
 
-The first settings that you will need to configure before you can start using Gwen are your target browser and native web driver settings shown in this section.
+The next thing that you will need to do is configure your target browser and native web driver settings (as shown in this section).
 
 ### Target browser
 
