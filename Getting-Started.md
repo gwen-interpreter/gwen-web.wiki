@@ -16,6 +16,8 @@ We encourage you to read our [blogs and articles](https://github.com/gwen-interp
 Have a Quick Play Now
 ---------------------
 
+If you are short for time, you can have a very quick play right now.
+
 ### Flood IO Challenge
 
 We have included a feature and a meta file allowing you to see Gwen in action 
