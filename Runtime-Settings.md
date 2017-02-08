@@ -21,7 +21,7 @@ See also:
 Browser Settings
 ----------------
 
-The first settings you will need to configure are your target browser and native web driver.
+The first settings you will need to configure before you can start using Gwen are your target browser and native web driver settings shown in this section.
 
 ### Target browser
 
