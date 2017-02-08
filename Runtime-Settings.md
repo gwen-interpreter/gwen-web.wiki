@@ -7,7 +7,7 @@ Configuration Settings
 ----------------------
 
 Settings can be used to configure certain runtime aspects. These can be defined in 
-your local `gwen.properties` file in your user home directory or in a separate properties file passed in to Gwen through the `-p|--properties` command line option.
+your local `gwen.properties` file in your user home directory (create one there if required) or in a separate properties file passed in to Gwen through the `-p|--properties` command line option.
 
 All settings are documented here:
 
@@ -16,13 +16,21 @@ All settings are documented here:
 See also:
 - [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all engines)
 
-### Web driver settings
+### Configure your target browser
 
-In addition to the supported Gwen-Web settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. 
+Add one of the settings shown below for the browser you want to use in your `gwen.properties` file.
+
+```
+gwen.web.browser=firefox
+gwen.web.browser=chrome
+gwen.web.browser=IE
+gwen.web.browser=safari
+```
 
 ### Native Web Drivers
 
-Gwen requires a native web driver for the following browsers. Click the link to download the driver you require.
+Gwen requires a native web driver for the following browsers. 
+Click the link to download the driver for your browser.
   - [Safari](https://webkit.org/blog/6900/webdriver-support-in-safari-10/)
   - [Chrome](https://sites.google.com/a/chromium.org/chromedriver/)
   - [IE](http://selenium-release.storage.googleapis.com/index.html)
@@ -41,6 +49,10 @@ your _gwen.properties_ file as shown below:
 If you want to use Safari, then you will need to install the latest  
 [safari driver extension](http://selenium-release.storage.googleapis.com/index.html) 
 in your browser.
+
+### Web driver settings
+
+In addition to the supported Gwen-Web settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported.
 
 ### Changing the Selenium version
 
