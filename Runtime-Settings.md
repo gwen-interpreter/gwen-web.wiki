@@ -23,7 +23,7 @@ The next thing that you will need to do is configure your target browser and nat
 
 ### Target browser
 
-Add one of the settings shown below for the browser you want to use in your _gwen.properties_ file. Then proceed to install and configure the associated native driver for that browser also.
+Add one of the settings shown below for the browser that you want Gwen to use in your _gwen.properties_ file. Be sure to have the browser you have chosen installed and updated on your local machine. Then proceed to install and configure the associated native driver for that browser also.
 
 ```
 #firefox browser
