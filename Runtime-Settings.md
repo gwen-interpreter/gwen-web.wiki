@@ -6,9 +6,9 @@ Gwen Runtime Settings
 Gwen Properties
 ---------------
 
-The first thing that you will need to do as part of [installing Gwen](Installation) is to create a properties file for storing your desired settings.
+The first thing that you will need to do as part of [installing Gwen](Installation) is to create a properties file that will store your desired settings.
 
-For convenience, settings can be stored in a `gwen.properties` file in your local user home directory. Create this file now if you don't have one. Gwen will automatically find and load the settings in this file if it exists. 
+For convenience, these settings can be stored in a `gwen.properties` file in your local user home directory. Create this file now if you don't have one. Gwen will automatically find and load the settings in this file when it is launched.
 
 - Mac users: 
   - `/Users/<your-username>/gwen.properties`
@@ -19,7 +19,7 @@ For convenience, settings can be stored in a `gwen.properties` file in your loca
 Browser Settings
 ----------------
 
-The next thing that you will need to do is configure your target browser and native web driver settings (as shown in this section).
+The next thing that you will need to do is configure your target browser and native web driver settings shown in this section.
 
 ### Target browser
 
