@@ -47,5 +47,6 @@ Enter steps to evaluate or type exit to quit..
 gwen>
 ```
 Type `exit` at the gwen prompt to quit.
-  - See also: [getting started](Getting-Started)
+
+6. [Get started with Gwen](Getting-Started)
 
