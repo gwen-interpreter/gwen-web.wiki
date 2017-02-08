@@ -12,14 +12,13 @@ Next Steps
 Read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there.
 > We also provide [consulting services and support](http://www.gwenify.com) 
 
-Have a Quick Play
------------------
+Have a Quick Play Now
+---------------------
 
 ### Flood IO Challenge
 
-Before walking you through gwen's web engine in detail, we have included a 
-feature and a meta file allowing you to see Gwen in action whilst it automates
-the [Flood IO script challenge](https://challengers.flood.io/start)
+We have included a feature and a meta file allowing you to see Gwen in action 
+whilst it automates the [Flood IO script challenge](https://challengers.flood.io/start)
 
 The flood io challenge will put any automation script through a series of 
 tasks to determine its capabilities.  From clicking buttons, selecting 
