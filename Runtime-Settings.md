@@ -3,16 +3,8 @@
 Gwen-Web Runtime Settings
 =========================
 
-Configuration Settings
-----------------------
-
-Settings can be used to configure certain runtime aspects. All the supported Gwen settings are documented here:
-
-- [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html) (web engine settings)
-- [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all Gwen engines)
-
-Gwen Properties File
---------------------
+Gwen Properties
+---------------
 
 The first thing you will need to do to start using Gwen is to create a properties file for storing your desired settings.
 
@@ -83,9 +75,17 @@ Advanced settings follow.
 Advanced Settings
 -----------------
 
+### Configuration Settings
+
+Various settings can be used to configure certain runtime aspects. 
+All the supported Gwen settings are documented here:
+
+- [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html) (web engine settings)
+- [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all Gwen engines)
+
 ### Web driver settings
 
-In addition to the supported Gwen-Web settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
+In addition to the supported Gwen settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
 
 ### Changing the Selenium version
 
