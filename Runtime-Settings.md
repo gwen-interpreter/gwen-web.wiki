@@ -70,13 +70,14 @@ In addition to the supported Gwen-Web settings, all selenium web driver system p
 
 ### Changing the Selenium version
 
-By default, gwen-web uses the selenium implementation bundled in the 
-distribution (see selenium JARs in the lib dir). If you would like to use a 
-different version of selenium instead, then you can download the 
-`selenium-java` ZIP distribution you desire from the 
-[selenium downloads](http://www.seleniumhq.org/download/) page and unpack it 
-to a location on your drive and then set the `SELENIUM_HOME` environment 
-variable to point to that location. Gwen will then use that selenium version 
+By default, gwen-web uses the latest selenium implementation bundled in its 
+distribution (the gwen-web zip you downloaded). So you do not need to download 
+and install selenium yourself. If your browser is up to date (or very recent) then 
+this will suffice, but if you have a browser version or would just like to 
+use a different version of selenium, then you can download the `selenium-java` 
+ZIP distribution that you desire from the [selenium downloads](http://www.seleniumhq.org/download/) 
+page and unpack it to a location on your drive and then set the `SELENIUM_HOME` 
+environment variable to point to that location. Gwen will then use that selenium version 
 when it is next invoked.
 
 ### Sauce Labs integration
