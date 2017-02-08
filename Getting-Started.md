@@ -10,7 +10,7 @@ Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installa
 
 Next Steps
 ----------
-We encourage you to read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there to get a good understanding and feel for how Gwen works.
+We encourage you to read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there to get a good understanding of how Gwen can be used.
 > We also provide [consulting and support](http://www.gwenify.com) if you need it
 
 Have a Quick Play Now
