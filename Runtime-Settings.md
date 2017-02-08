@@ -68,7 +68,7 @@ If you want to use Safari, then you will need to install the latest [safari driv
 You are now ready to get started
 --------------------------------
 
-The browser and web driver settings above are the minimum required configuration for Gwen. With your browser settimgs configured, you are now ready to [start using Gwen](Getting-Started). 
+The browser and web driver settings above are the minimum required configuration for Gwen. With your browser settings configured, you are now ready to [start using Gwen](Getting-Started). 
 
 Advanced settings follow.
 
