@@ -34,8 +34,9 @@ Note that the floodio challenge requires that the user agent header be set to
 "I AM ROBOT". Gwen currently supports automating the setting of this header for 
 the Firefox and Chrome browsers only. 
  
-Next, open a command prompt / shell in your Gwen installation directory and 
-issue the following command if you are using Firefox or Chrome:
+Next, open a command prompt / shell and navigate to your Gwen installation directory
+
+Issue the following command if you are using Firefox or Chrome:
 
 Windows:
 ```
@@ -59,5 +60,5 @@ Mac:
 ./gwen -b -t ~@Robot features/floodio
 ```
 
-This will start and complete the floodio challenge.
+Gwen will start and complete the floodio challenge.
 
