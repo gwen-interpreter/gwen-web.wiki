@@ -36,7 +36,7 @@ the Firefox and Chrome browsers only.
  
 Now open a command prompt and navigate to your Gwen installation directory
 
-Issue the following command if you are using Firefox or Chrome:
+Issue the following command if you are using Firefox or Chrome. This will execute the entire feature, including the setting of the robot header mentioned above.
 
 Windows:
 ```
