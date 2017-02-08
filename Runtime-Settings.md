@@ -20,6 +20,9 @@ See also:
 
 The first settings you will need to configure are your target browser and native web driver below.
 
+Browser Settings
+----------------
+
 ### Configure your target browser
 
 Add one of the settings shown below for the browser you want to use in your _gwen.properties_ file. Then move on to the next section to configure the associated web driver for that browser.
@@ -66,7 +69,8 @@ If you want to use Safari, then you will need to install the latest [safari driv
 
 The browser and web driver settings shown above are the minimum required configuration for Gwen. With your browser configured, you are now ready to start using Gwen. Advanced settings follow.
 
-## Advanced Settings
+Advanced Settings
+-----------------
 
 ### Web driver settings
 
