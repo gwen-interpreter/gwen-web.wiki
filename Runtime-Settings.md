@@ -18,10 +18,10 @@ All settings are documented here:
 See also:
 - [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all engines)
 
-The first settings you will need to configure are your target browser and native web driver below.
-
 Browser Settings
 ----------------
+
+The first settings you will need to configure are your target browser and native web driver.
 
 ### Target browser
 
