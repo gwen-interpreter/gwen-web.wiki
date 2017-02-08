@@ -21,7 +21,7 @@ Perform the following to manually download and install the latest binary build:
    - You can verify that you have an installation by opening a command prompt and typing `java -version`.
      - gwen-web v2.x will require Java 8
      - gwen-web v1.x will require Java 7+ 
-4. Gwen-web will use Firefox as the default browser. Chrome, IE, and Safari are also supported. Configure your [runtime settings](Runtime-Settings) for the browser you want to use. 
+4. Configure your target browser and associated web driver as described in [runtime settings](Runtime-Settings) 
 5. You are now ready to start using Gwen
   - Open a command prompt to your extracted `gwen-web-[version]` folder and type the following command to launch Gwen:
     - Windows: `gwen`
