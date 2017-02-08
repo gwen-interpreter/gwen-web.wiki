@@ -8,7 +8,7 @@ Configuration Settings
 
 Settings can be used to configure certain runtime aspects.
 
-Gwen properties File
+Gwen Properties File
 --------------------
 
 The first thing you need to do to start using Gwen is to create properties file for storing runtime settings.
