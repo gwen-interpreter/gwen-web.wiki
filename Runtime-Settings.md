@@ -23,7 +23,7 @@ The first settings you will need to configure are your target browser and native
 Browser Settings
 ----------------
 
-### Configure your target browser
+### Target browser
 
 Add one of the settings shown below for the browser you want to use in your _gwen.properties_ file. Then move on to the next section to configure the associated web driver for that browser.
 
