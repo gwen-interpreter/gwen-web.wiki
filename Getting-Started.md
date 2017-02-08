@@ -1,11 +1,18 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
 ### Start Using Gwen-web
+
 Prerequisites
 -------------
 
-> Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) 
-> gwen-web before proceeding.
+Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) gwen-web before proceeding.
+
+Next Steps
+----------
+Read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there. We also provide [consulting services and support](http://www.gwenify.com) if you require further assistance. 
+
+Have a Quick Play
+-----------------
 
 ### Flood IO Challenge
 
@@ -57,8 +64,3 @@ Mac:
 
 This will start and complete the floodio challenge.
 
-Next Steps
-----------
-Read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there.
-
-We also provide [consulting services and support](http://www.gwenify.com) if you require further assistance. 
