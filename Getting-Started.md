@@ -16,7 +16,7 @@ We encourage you to read our [blogs and articles](https://github.com/gwen-interp
 Have a Quick Play Now
 ---------------------
 
-If you are short for time, here's how you can quickly see Gwen work..
+Alternatively, here's how you can quickly see Gwen at work..
 
 ### Flood IO Challenge
 
