@@ -62,9 +62,7 @@ your _gwen.properties_ file with one of the browser settings below:
     webdriver.ie.driver = c:/path/to/IEDriverServer.exe
 ```
 
-If you want to use Safari, then you will need to install the latest  
-[safari driver extension](http://selenium-release.storage.googleapis.com/index.html) 
-in your browser.
+If you want to use Safari, then you will need to install the latest [safari driver extension](http://selenium-release.storage.googleapis.com/index.html) in your browser.
 
 ### Web driver settings
 
