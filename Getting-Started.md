@@ -10,13 +10,10 @@ Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installa
 
 Next Steps
 ----------
-We encourage you to read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there to get a good understanding of how Gwen can be used.
-> We also provide [consulting and support](http://www.gwenify.com) if you need it
+We encourage you to read our [blogs and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there to get a good understanding of how Gwen can be used. Alternatively, you can have a quick play by following the instructions that follow.
 
-Have a Quick Play Now
----------------------
-
-Alternatively, here's how you can quickly see Gwen at work..
+Have a Quick Play
+-----------------
 
 ### Flood IO Challenge
 
