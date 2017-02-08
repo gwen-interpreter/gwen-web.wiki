@@ -6,12 +6,15 @@ Gwen-Web Runtime Settings
 Configuration Settings
 ----------------------
 
-Settings can be used to configure certain runtime aspects.
+Settings can be used to configure certain runtime aspects. All the supported Gwen settings are documented here:
+
+- [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html) (web engine settings)
+- [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all Gwen engines)
 
 Gwen Properties File
 --------------------
 
-The first thing you will need to do to start using Gwen is to create a properties file for storing your desired runtime settings.
+The first thing you will need to do to start using Gwen is to create a properties file for storing your desired settings.
 
 For convenience, settings can be stored in a `gwen.properties` file in your local user home directory. Create this file now if you don't have one. Gwen will automatically find and load the settings in this file if it exists. 
 
@@ -20,11 +23,6 @@ For convenience, settings can be stored in a `gwen.properties` file in your loca
 - Windows users:
   - `C:\Users\<your-user-dir>\gwen.properties`
 - See also: [What or where is my local home directory?](https://en.wikipedia.org/wiki/Home_directory)
-
-All the supported Gwen settings are documented here:
-
-- [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html) (web engine settings)
-- [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all Gwen engines)
 
 Browser Settings
 ----------------
