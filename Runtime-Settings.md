@@ -6,8 +6,10 @@ Gwen-Web Runtime Settings
 Configuration Settings
 ----------------------
 
-Settings can be used to configure certain runtime aspects. These can be defined in 
-your local `gwen.properties` file in your user home directory (create one there if required) or in a separate properties file passed in to Gwen through the `-p|--properties` command line option.
+Settings can be used to configure certain runtime aspects. For convenience, these can be defined in 
+a `gwen.properties` file in your local user home directory (create one there if you don't have one).
+Gwen will automatically find and load the settings in this file if it exists.  The other option is to 
+define your setttings in a separate properties file and pass that to Gwen through the `-p|--properties` option on every call.
 
 All settings are documented here:
 
@@ -16,14 +18,23 @@ All settings are documented here:
 See also:
 - [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all engines)
 
+The first settings you will need to configure are your target browser and native web driver.
+
 ### Configure your target browser
 
-Add one of the settings shown below for the browser you want to use in your `gwen.properties` file.
+Add one of the settings shown below for the browser you want to use in your _gwen.properties_ file. Then move on to the next section to configure the associated web driver for that browser.
 
 ```
+#firefox browser
 gwen.web.browser=firefox
+
+#chrome browser
 gwen.web.browser=chrome
+
+#ie browser
 gwen.web.browser=IE
+
+#safari browser
 gwen.web.browser=safari
 ```
 
@@ -36,14 +47,19 @@ Click the link to download the driver for your browser.
   - [IE](http://selenium-release.storage.googleapis.com/index.html)
   - [Firefox](https://github.com/mozilla/geckodriver/releases)
 
-If you use Chrome, IE or Firefox, then you will need to download and install the native driver on your system path. If you do not have permission to install the driver on 
+If you use Firefox, Chrome, or IE, then you will need to download and install the native driver on your system path. If you do not have permission to install the driver on 
 your system path, then you can set the path to your downloaded driver location in 
-your _gwen.properties_ file as shown below:
+your _gwen.properties_ file with one of the browser settings below:
   
 ```
-    (chrome)   webdriver.chrome.driver = /path/to/chromedriver
-    (ie)       webdriver.ie.driver = c:/path/to/IEDriverServer.exe
-    (firefox)  webdriver.gecko.driver = c:/path/to/geckodriver.exe
+    #firefox driver
+    webdriver.gecko.driver = c:/path/to/geckodriver.exe
+
+    #chrome driver
+    webdriver.chrome.driver = /path/to/chromedriver
+
+    #ie driver
+    webdriver.ie.driver = c:/path/to/IEDriverServer.exe
 ```
 
 If you want to use Safari, then you will need to install the latest  
