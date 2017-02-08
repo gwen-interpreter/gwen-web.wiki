@@ -6,7 +6,7 @@ Gwen Runtime Settings
 Gwen Properties
 ---------------
 
-The first thing that you will need to do before using Gwen is create a properties file for storing your desired settings.
+The first thing that you will need to after [imstalling Gwen](Installation) is create a properties file for storing your desired settings.
 
 For convenience, settings can be stored in a `gwen.properties` file in your local user home directory. Create this file now if you don't have one. Gwen will automatically find and load the settings in this file if it exists. 
 
