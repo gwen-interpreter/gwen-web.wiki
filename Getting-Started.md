@@ -1,6 +1,7 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-### Start Using Gwen-web
+Get Started with Gwen
+=====================
 
 Prerequisites
 -------------
