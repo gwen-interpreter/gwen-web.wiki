@@ -6,22 +6,30 @@ Gwen-Web Runtime Settings
 Configuration Settings
 ----------------------
 
-Settings can be used to configure certain runtime aspects. For convenience, these can be defined in 
-a `gwen.properties` file in your local user home directory (create one there if you don't have one).
-Gwen will automatically find and load the settings in this file if it exists.  The other option is to 
-define your setttings in a separate properties file and pass that to Gwen through the `-p|--properties` option on every call.
+Settings can be used to configure certain runtime aspects.
 
-All settings are documented here:
+Gwen properties File
+--------------------
 
-- [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html)
+The first thing you need to do to start using Gwen is to create properties file for storing runtime settings.
 
-See also:
+For convenience, settings can be stored in a `gwen.properties` file in your local user home directory. Create this file now if you don't have one. Gwen will automatically find and load the settings in this file if it exists. 
+
+- Mac users: 
+  - `/Users/<your-user-dir>/gwen.properties`
+- Windows users:
+  - `C:\Users\<your-user-dir>\gwen.properties`
+- See also: [What or where is my local home directory?](https://en.wikipedia.org/wiki/Home_directory)
+
+All the supported Gwen settings are documented here:
+
+- [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html) (web engine settings)
 - [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all Gwen engines)
 
 Browser Settings
 ----------------
 
-The first settings you will need to configure before you can start using Gwen are your target browser and native web driver settings shown in this section.
+The first settings that you will need to configure before you can start using Gwen are your target browser and native web driver settings shown in this section.
 
 ### Target browser
 
@@ -67,9 +75,12 @@ your _gwen.properties_ file with one of the browser settings below:
 
 If you want to use Safari, then you will need to install the latest [safari driver extension](http://selenium-release.storage.googleapis.com/index.html) in your browser.
 
---
+You are now Ready to get Started
+--------------------------------
 
-The browser and web driver settings shown above are the minimum required configuration for Gwen. With your browser configured, you are now ready to start using Gwen. Advanced settings follow.
+The browser and web driver settings shown above are the minimum required configuration for Gwen. With your browser configured, you are now ready to [start using Gwen](Getting-Started). 
+
+Advanced settings follow.
 
 Advanced Settings
 -----------------
