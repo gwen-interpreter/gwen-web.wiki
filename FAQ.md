@@ -10,6 +10,7 @@ Gwen-Web FAQ
 - [Can I drive multiple browsers from a single feature?](#can-i-drive-multiple-browsers-from-a-single-feature)
 - [Can I run Gwen on Sauce Labs?](#can-i-run-gwen-on-sauce-labs)
 - [Can I integrate Gwen with Maven?](#can-i-integrate-gwen-with-maven)
+- [Does Gwen work with web pages built with modern JavaScript frameworks?](#does-gwen-work-with-web-pages-built-with modern-javascript-frameworks)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -44,3 +45,6 @@ Yes, see [Sauce Labs Integration](Runtime-Settings#sauce-labs-integration).
 
 ### Can I integrate Gwen with Maven?
 Yes, see [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/2016/10/05/integrating-gwen-with-maven/)
+
+### Does Gwen work with web pages built with modern JS frameworks?
+It works with the majority of them. We did an evaluation on 33 popular JS implementations of the publicly available [todoMVC](http://todomvc.com/) web app and found that it worked for 28 of those. You can read more about the evaluation [here](https://gweninterpreter.wordpress.com/2017/03/30/evaluating-gwen-with-modern-javascript-web-apps/).
