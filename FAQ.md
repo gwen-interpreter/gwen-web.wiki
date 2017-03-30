@@ -10,7 +10,7 @@ Gwen-Web FAQ
 - [Can I drive multiple browsers from a single feature?](#can-i-drive-multiple-browsers-from-a-single-feature)
 - [Can I run Gwen on Sauce Labs?](#can-i-run-gwen-on-sauce-labs)
 - [Can I integrate Gwen with Maven?](#can-i-integrate-gwen-with-maven)
-- [Does Gwen work with web pages built with modern JavaScript frameworks?](#does-gwen-work-with-web-pages-built-with modern-javascript-frameworks)
+- [Does Gwen work with web pages built with modern JavaScript frameworks?](#does-gwen-work-with-web-pages-built-with-modern-javascript-frameworks)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
