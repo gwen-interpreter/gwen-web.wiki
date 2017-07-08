@@ -25,7 +25,7 @@ A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpr
 ## Resources
 
 * [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
-* [Why Gwen-Web?](/gwen-interpreter/gwen-web/wiki/Why-Gwen-Web)
+* [Why Gwen-Web?](/gwen-interpreter/gwen-web#why-gwen-web)
 * [REPL Console](/gwen-interpreter/gwen-web/wiki/REPL-Console)
 * [Installation](/gwen-interpreter/gwen-web/wiki/Installation)
 * [Gwen-Web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
