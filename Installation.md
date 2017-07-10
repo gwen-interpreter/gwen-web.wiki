@@ -1,15 +1,11 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
 Installation
-------------
-### Automatic Install through Maven
+============
 
-If you you would like to integrate Gwen with Maven and have automatic installation see:
-- [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/2016/10/05/integrating-gwen-with-maven/)
+To install the Gwen Web engine, follow the instructions here.
 
-Otherwise, you can install it manually as per the instructions below.
-
-### Installing a Binary Release
+## Installing a Binary Release
 
 Perform the following to manually download and install the latest binary build:
 
@@ -48,8 +44,13 @@ gwen>
 ```
 Type `exit` at the gwen prompt to quit.
 
-Next Steps
-----------
+### Next Steps
 
 - [Get started with Gwen](Getting-Started)
+
+## Automatic Install through Maven
+
+If you you would like to integrate Gwen with Maven and have automatic installation see:
+- [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/2016/10/05/integrating-gwen-with-maven/)
+
 
