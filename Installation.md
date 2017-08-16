@@ -9,8 +9,10 @@ To install the Gwen Web engine, follow the instructions here.
 
 ### Install it using the Gwen package manager
 
-1. [Install](https://github.com/gwen-interpreter/gwen-gpm#installation) the Gwen Package Manager ([gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm)) if you do not have it installed
-2. Open a command prompt and run the command below, replacing `<destinationDir>` with the directory location where you would like Gwen Web to be installed to
+1. [Install](https://github.com/gwen-interpreter/gwen-gpm#installation) the Gwen Package Manager ([gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm)) if you do not already have it installed
+2. Open a command prompt and run the command below. Replace `<destinationDir>` with the directory location where 
+   you would like Gwen Web to be installed to. If you don't want to install the latest version, you can change the 
+   `latest` literal in the command below to the version that you do want to install.
     - `gwen-gpm install gwen-web latest <destinationDir>`
 3. Configure your target browser and web driver as described in [runtime settings](Runtime-Settings) 
 4. You are now ready to [start using Gwen](Getting-Started)
