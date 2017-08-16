@@ -11,6 +11,7 @@ Gwen-Web FAQ
 - [Can I run Gwen on Sauce Labs?](#can-i-run-gwen-on-sauce-labs)
 - [Can I integrate Gwen with Maven?](#can-i-integrate-gwen-with-maven)
 - [Does Gwen work with web pages built on modern JavaScript frameworks?](#does-gwen-work-with-web-pages-built-on-modern-javascript-frameworks)
+- [Does Gwen have a package manager?](#does-gwen-have-a-package-manager)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -48,3 +49,6 @@ Yes, see [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/201
 
 ### Does Gwen work with web pages built on modern JavaScript frameworks?
 It works with the majority of them. We did an evaluation on 33 popular JS implementations of the publicly available [todoMVC](http://todomvc.com/) web app and had success with 28 of them. You can read more about the evaluation [here](https://gweninterpreter.wordpress.com/2017/03/30/evaluating-gwen-with-modern-javascript-web-apps/).
+
+### Does Gwen have a package manager?
+Yes, see [gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm/blob/master/README.md). References are also included in the installation notes of all gwen engines (example: [gwen-web install notes](https://github.com/gwen-interpreter/gwen-web/wiki/Installation)).
