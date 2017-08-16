@@ -50,14 +50,13 @@ Otherwise if you are targeting Chrome, Firefox, or IE, then perform the followin
 #### Install the native web driver using the Gwen package manager
 
 - [Install](https://github.com/gwen-interpreter/gwen-gpm#installation) the Gwen Package Manager ([gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm)) if you do not already have it installed
-- Open a command prompt and run one of the following commands below, depending on your target browser.
-  - Replace `<destinationDir>` with the directory location where you would like the native web driver to be 
-    installed to.
-  - If you don't want to install the latest driver version, you can change the `latest` literal in the command 
-    below to the version that you do want to install.
-    - For chrome: `gwen-gpm install chrome-driver latest <destinationDir>`
-    - For firefox: `gwen-gpm install ghecko-driver latest <destinationDir>`
-    - For IE: `gwen-gpm install ie-driver latest <destinationDir>`
+- Open a command prompt and run one of the following commands below, depending on your target browser. Replace 
+  `<destinationDir>` with the directory location where you would like the native web driver to be installed to.
+  If you don't want to install the latest driver version, you can change the `latest` literal in the command below
+  to the version that you do want to install.
+  - For chrome: `gwen-gpm install chrome-driver latest <destinationDir>`
+  - For firefox: `gwen-gpm install ghecko-driver latest <destinationDir>`
+  - For IE: `gwen-gpm install ie-driver latest <destinationDir>`
 
 #### Install the native web driver manually yourself
 - Click the link to download the driver archive for your target browser (download the latest one or the version 
