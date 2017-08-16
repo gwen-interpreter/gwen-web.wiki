@@ -41,29 +41,57 @@ gwen.web.browser=safari
 
 ### Native Web Drivers
 
-In addition to the above browser setting, Gwen also requires a native web driver configuration. 
-Click the link to download the driver for your browser.
-  - [Safari](https://webkit.org/blog/6900/webdriver-support-in-safari-10/)
+In addition to the above browser setting, Gwen also requires a native web driver for your target browser to be installed.
+
+If you are targeting the Safari browser, then follow the [instructions here](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver) and skip the below.
+
+Otherwise if you are targeting Chrome, Firefox, or IE, then perform the following:
+
+#### Install the native web driver using the Gwen package manager
+
+- [Install](https://github.com/gwen-interpreter/gwen-gpm#installation) the Gwen Package Manager ([gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm)) if you do not already have it installed
+- Open a command prompt and run one of the following commands below, depending on your target browser.
+  - Replace `<destinationDir>` with the directory location where you would like the native web driver to be 
+    installed to.
+  - If you don't want to install the latest driver version, you can change the `latest` literal in the command 
+    below to the version that you do want to install.
+    - For chrome: `gwen-gpm install chrome-driver latest <destinationDir>`
+    - For firefox: `gwen-gpm install ghecko-driver latest <destinationDir>`
+    - For IE: `gwen-gpm install ie-driver latest <destinationDir>`
+
+#### Install the native web driver manually yourself
+- Click the link to download the driver archive for your target browser (download the latest one or the version 
+  that you want)
   - [Chrome](https://sites.google.com/a/chromium.org/chromedriver/)
   - [IE](http://selenium-release.storage.googleapis.com/index.html)
   - [Firefox](https://github.com/mozilla/geckodriver/releases)
+- Unpack the archive to a location on your drive
 
-If you use Firefox, Chrome, or IE, then you will need to download and install (extract) the native driver on your system path. If you do not have permission to install the driver on 
-your system path, then you can set the path to your downloaded driver location in 
-your _gwen.properties_ file with one of the browser settings below:
+#### Point Gwen to your installed web driver
+
+Set the path to your installed web driver in your _gwen.properties_ file with one of the browser specific settings below:
   
+For Windows:
 ```
-    #firefox driver
+    # firefox driver
     webdriver.gecko.driver = c:/path/to/geckodriver.exe
 
-    #chrome driver
-    webdriver.chrome.driver = /path/to/chromedriver
+    # chrome driver
+    webdriver.chrome.driver = /path/to/chromedriver.exe
 
-    #ie driver
+    # ie driver
     webdriver.ie.driver = c:/path/to/IEDriverServer.exe
 ```
 
-If you want to use Safari, then you will need to install the latest [safari driver extension](http://selenium-release.storage.googleapis.com/index.html) in your browser.
+For Linux:
+```
+    # firefox driver
+    webdriver.gecko.driver = /path/to/geckodriver
+
+    # chrome driver
+    webdriver.chrome.driver = /path/to/chromedriver
+
+```
 
 You are now ready to get started
 --------------------------------
