@@ -51,7 +51,7 @@ Otherwise if you are targeting Chrome, Firefox, or IE, then perform the followin
 
 - [Install](https://github.com/gwen-interpreter/gwen-gpm#installation) the Gwen Package Manager ([gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm)) if you do not already have it installed
 - Open a command prompt and run one of the following commands below, depending on your target browser. Replace 
-  `<destinationDir>` with the directory location where you would like the native web driver to be installed to.
+  `<destinationDir>` with the directory location where you would like the native web driver to be installed to or omit it if you want to install it to the default location at ~/.gwen/packages/(chrome|gecko|ie)-driver under your user home.
   If you don't want to install the latest driver version, you can change the `latest` literal in the command below
   to the version that you do want to install.
   - For chrome: `gwen-gpm install chrome-driver latest <destinationDir>`
