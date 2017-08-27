@@ -5,13 +5,13 @@ Gwen-Web
 
 Gwen-Web is a web automation engine that runs inside the [Gwen](https://github.com/gwen-interpreter/gwen) interpreter. It allows teams to automate front end web tests by writing 
 [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) feature specifications instead of code.
-A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html) delegates to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) under the covers for you and frees you from development concerns. You can also declaratively compose your own custom DSL with annotated 
+A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [Selenium WebDriver](http://www.seleniumhq.org/projects/webdriver) under the covers for you and frees you from development concerns. You can also declaratively compose your own custom DSL with annotated 
 [@StepDef](/gwen-interpreter/gwen/wiki/Meta-Features#compostable-steps) Scenarios that can accept parameters and call other steps. [Meta features](/gwen-interpreter/gwen/wiki/Meta-Features) can help eliminate redundancies and give you the flexibility to be as imperative or as declarative as you like in your approach to writing features.
 
 ## Key Features
 
 * Tests are plain text [Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) specifications
-  * See [Gwen-Web DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html)
+  * See [Gwen-Web DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 * Tests can be run in [batch mode](/gwen-interpreter/gwen/wiki/Execution-Modes#batch-execution) or [interactively](/gwen-interpreter/gwen/wiki/Execution-Modes#interactive-repl-execution)
 * Tests can be run [sequentially](/gwen-interpreter/gwen/wiki/Execution-Modes#serial-execution) or in [parallel](/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution)
 * Tests can be [data driven](/gwen-interpreter/gwen/wiki/Execution-Modes#csv-data-feeds) (using csv data feeds)
@@ -29,7 +29,7 @@ A [prescribed DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpr
 * [REPL Console](/gwen-interpreter/gwen-web/wiki/REPL-Console)
 * [Installation](/gwen-interpreter/gwen-web/wiki/Installation)
 * [Gwen-Web User Guide](/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide)
-* [Gwen-Web DSL](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/dsl/gwen-web-dsl.html)
+* [Gwen-Web DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 * [The Gwen Platform](/gwen-interpreter/gwen/wiki/Home)
 * [Development Guide](/gwen-interpreter/gwen-web/wiki/Development-Guide)
 
