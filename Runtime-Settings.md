@@ -108,6 +108,7 @@ All selenium web driver system properties are also supported and can be stored i
 
 The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in the  *gwen.properties* file in your home directory or in a separate properties file passed to Gwen at launch time through the `-p|--properties` command line option. 
 
+---
 #### *Since v1.0.0*
 ---
 ##### `gwen.feature.failfast`
@@ -190,7 +191,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - URL to log4j configuration file
   - Example: `file:/path-to-log4j-config-file`
   - If not specified, then the log4j.properties bundled in the binary is used (default)
-
+---
 #### *Since v1.3.0*
 ---
 ##### `gwen.rampup.interval.seconds`
@@ -202,24 +203,24 @@ The following settings can be used to configure certain runtime aspects of the G
 - Controls whether or not meta reports should be suppressed when generating HTML reports.
   - `true` to suppress meta reporting
   - `false` enable it (default)
-
+---
 #### *Since v1.4.0*
 ---
 ##### `gwen.web.capture.screenshots.duplicates`
 - Controls whether or not consecutive duplicate screenshots should be captured or discarded.
   - `true` to keep duplicates
   - `false`to discard duplicates (default)
-
+---
 #### *Since v1.8.0*
 ---
 ##### `gwen.web.chrome.args`
 - Comma separated list of [chrome arguments]((https://peter.sh/experiments/chromium-command-line-switches/)) to pass the web driver.
-
+---
 #### *Since v1.10.0*
 ---
 ##### `gwen.web.chrome.prefs`
 - Comma separted list of [chrome preferences](https://sites.google.com/a/chromium.org/chromedriver/capabilities)
-
+---
 #### *Since v2.4.0*
 ---
 ##### `gwen.auto.discover.meta`
@@ -231,6 +232,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Controls whether or not to enable or disable automatic discovery of CSV data files. Disabling this will prevent Gwen from automatically discovering and loading CSV files in the path of an executing feature, forcing the user to control explicitly through the `-i/--import` command line option which CSV files to load.
 - `true` to enable (default)
 - `false` to disable 
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
