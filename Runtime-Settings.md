@@ -92,10 +92,6 @@ For Linux:
 
 ```
 
-### Web driver properties
-
-All selenium web driver system properties are also supported and can be stored in your Gwen settings. For example, all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
-
 You are now ready to get started
 --------------------------------
 
@@ -103,6 +99,10 @@ The browser and web driver settings above are the minimum required configuration
 
 More Settings
 -------------
+
+### Web driver properties
+
+All selenium web driver system properties are also supported and can be stored in your Gwen settings. For example, all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
 
 ### Configuration Settings
 
