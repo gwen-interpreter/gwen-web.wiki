@@ -106,7 +106,7 @@ All selenium web driver system properties are also supported and can be stored i
 
 ### Gwen-Web Settings
 
-The following settings can be used to configure certain runtime aspects. These can be defined in the  *gwen.properties* file in your home directory or in a separate properties file passed to Gwen at launch time through the `-p|--properties` command line option. 
+The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in the  *gwen.properties* file in your home directory or in a separate properties file passed to Gwen at launch time through the `-p|--properties` command line option. 
 
 #### *Since v1.0.0*
 
