@@ -109,124 +109,124 @@ All selenium web driver system properties are also supported and can be stored i
 The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in the  *gwen.properties* file in your home directory or in a separate properties file passed to Gwen at launch time through the `-p|--properties` command line option. 
 
 #### *Since v1.0.0*
-
+---
 ##### `gwen.feature.failfast`
 - Enables or disables fail fast mode at the feature level. If enabled, will fail a feature as soon as the first scenario in that feature fails before resuming with the next feature (if provided).
   - `true` to enable (default)
   - `false` to disable
-
+---
 ##### `gwen.feature.failfast.exit`
 - If enabled, will exit execution as soon as any feature step fails.
   - `true` to enable
   - `false` to disable (default)
-
+---
 ##### `gwen.report.slideshow.framespersecond`
 - The default number of frames per second (speed) in generated slideshow
   - default is `1`
-
+---
 ##### `gwen.report.overwrite`
 - Overwrites any previously generated report if enabled or creates a timestamped backup otherwise
   - `true` to overwrite (default)
   - `false` to create backup
-  
+---
 ##### `gwen.web.browser`
 - Configures the browser that Gwen will use.
   - Valid values include: `firefox` (default), `chrome`, `ie`, `safari`
-
+---
 ##### `gwen.web.useragent`
 - Sets the user agent header in the browser to the literal string value assigned.
-
+---
 ##### `gwen.web.authorize.plugins`
 - Controls whether or not to allow browser plugins to run (for example: Java applets).
   - `true` to enable
   - `false` to disable (default)
-
+---
 ##### `gwen.web.wait.seconds`
 - Sets the maximum number of seconds the web driver should wait for web elements to become available before timing out.
   - Default is `10`
-
+---
 ##### `gwen.web.maximize`
 - Controls whether or not the web driver should maximize the browser window.
 - `true` to maximize
 - `false` to minimize (default)
-
+---
 ##### `gwen.web.throttle.msecs`
 - Sets the number of milliseconds to wait for the web driver and web browser to synchronize with each other between interactions. Also directly controls element highlighting duration.
   - Default is `100`
-   
+---
 ##### `gwen.web.highlight.style`
 - Sets the HTML style used by the element highlighting mechanism.
   - Default is `background: yellow; border: 2px solid gold;`
-
+---
 ##### `gwen.web.capture.screenshots`
 - Controls whether or not to capture screenshots and generate slideshow.
   - `true` to enable
   - `false` to disable (default)
-
+---
 ##### `gwen.web.capture.screenshots.highlighting`
 - Controls whether or not to capture screenshots of element highlighting (in addition to just screenshots).
   - `true` to enable
   - `false` to disable (default)
-  
+---
 ##### `gwen.web.remote.url`
 - If set, allows gwen-web to connect to a remote selenium service at the specified URL.
   - To use selenium grid server: `http://host:port/wd/hub`
   - To use sauce labs: `http://:@ondemand.saucelabs.com:80/wd/hub`
-
+---
 ##### `gwen.web.accept.untrusted.certs`
 - Controls whether or not the web driver should accept untrusted (self signed) SSL certificates.
   - `true` to accept (default)
   - `false` to deny 
-
+---
 ##### `gwen.web.suppress.images`
 - Controls whether or not images are rendered in the browser (supported for firefox browser only).
 - `true` to suppress image rendering
 - `false` to include image rendering (default)
-
+---
 ##### `gwen.web.chrome.extensions`
 - Comma separated list of paths to chrome extensions (crx files or directories) to load.
-
+---
 ##### `log4j.configuration`
 - URL to log4j configuration file
   - Example: `file:/path-to-log4j-config-file`
   - If not specified, then the log4j.properties bundled in the binary is used (default)
 
 #### *Since v1.3.0*
-
+---
 ##### `gwen.rampup.interval.seconds`
 - Sets the ramp up interval (in seconds) for staggered parallel execution (supported for parallel execution mode only).
   - If it is not set or is set to zero, then no staggering will occur (default). 
   - See also: Add ramp up interval for [staggered parallel execution](https://github.com/gwen-interpreter/gwen/wiki/FAQ#can-i-set-a-ramp-up-interval-for-staggered-parallel-execution)
-
+---
 ##### `gwen.report.suppress.meta`
 - Controls whether or not meta reports should be suppressed when generating HTML reports.
   - `true` to suppress meta reporting
   - `false` enable it (default)
 
 #### *Since v1.4.0*
-
+---
 ##### `gwen.web.capture.screenshots.duplicates`
 - Controls whether or not consecutive duplicate screenshots should be captured or discarded.
   - `true` to keep duplicates
   - `false`to discard duplicates (default)
 
 #### *Since v1.8.0*
-
+---
 ##### `gwen.web.chrome.args`
 - Comma separated list of [chrome arguments]((https://peter.sh/experiments/chromium-command-line-switches/)) to pass the web driver.
 
 #### *Since v1.10.0*
-
+---
 ##### `gwen.web.chrome.prefs`
 - Comma separted list of [chrome preferences](https://sites.google.com/a/chromium.org/chromedriver/capabilities)
 
 #### *Since v2.4.0*
-
+---
 ##### `gwen.auto.discover.meta`
 - Controls whether or not to enable or disable automatic discovery of meta files. Disabling this will prevent Gwen from automatically discovering and loading meta files in the path of an executing feature, forcing the user to control explicitly through the `-m/--meta` command line option which meta files to load.
   - `true` to enable (default)
   - `false` to disable 
-
+---
 ##### `gwen.auto.discover.data.csv`
 - Controls whether or not to enable or disable automatic discovery of CSV data files. Disabling this will prevent Gwen from automatically discovering and loading CSV files in the path of an executing feature, forcing the user to control explicitly through the `-i/--import` command line option which CSV files to load.
 - `true` to enable (default)
