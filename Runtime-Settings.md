@@ -110,7 +110,7 @@ All the supported Gwen settings are documented here:
 
 ### Web driver settings
 
-In addition to the supported Gwen settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties] (https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
+In addition to the supported Gwen settings, all selenium web driver system properties are also supported. For example, all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
 
 ### Changing the Selenium version
 
