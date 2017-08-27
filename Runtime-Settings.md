@@ -107,10 +107,13 @@ All selenium web driver system properties are also supported and can be stored i
 ### Configuration Settings
 
 Various settings can be used to configure certain runtime aspects. 
-All the supported Gwen settings are documented here:
+All the supported Gwen-web settings are documented here:
 
 - [Gwen-Web Settings](http://htmlpreview.github.io/?https://github.com/gwen-interpreter/gwen-web/blob/master/docs/conf/gwen-web-settings.html) (web engine settings)
 - [Gwen Settings](/gwen-interpreter/gwen/wiki/Runtime-Settings) (core settings common to all Gwen engines)
+
+### Environment Variables
+See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
 
 ### Changing the Selenium version
 
@@ -142,8 +145,6 @@ As an example, using a fictitious account on saucelabs:
 gwen.web.remote.url = 
   http://thisIsMySauceUsername:35945f7d-8880-4685-ce89-c8c8c830c88f@ondemand.saucelabs.com:80/wd/hub
 ```
-
-
 
 ### Logging settings
 
