@@ -148,8 +148,8 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 ##### `gwen.web.maximize`
 - Controls whether or not the web driver should maximize the browser window.
-- `true` to maximize
-- `false` to minimize (default)
+  - `true` to maximize
+  - `false` to minimize (default)
 ---
 ##### `gwen.web.throttle.msecs`
 - Sets the number of milliseconds to wait for the web driver and web browser to synchronize with each other between interactions. Also directly controls element highlighting duration.
@@ -181,8 +181,8 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 ##### `gwen.web.suppress.images`
 - Controls whether or not images are rendered in the browser (supported for firefox browser only).
-- `true` to suppress image rendering
-- `false` to include image rendering (default)
+  - `true` to suppress image rendering
+  - `false` to include image rendering (default)
 ---
 ##### `gwen.web.chrome.extensions`
 - Comma separated list of paths to chrome extensions (crx files or directories) to load.
