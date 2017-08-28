@@ -431,24 +431,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 #### *Since v2.1.0*
 ---
 ##### `<attribute> <is|will be> defined by sql "<selectStmt>" in the <dbName> database`
-- *Deprecated, use [v2.10.0 DSL](#since-v2100) instead (which puts `<selectStmt>` at end to support DocString syntax for the SQL string)*
-- Binds the result of an SQL select query to a named attribute. The query must return a result in one field only. If more than one record is returned, then the result in the first one will be returned and the others discarded. For best results, you should narrow the query using a where clause to ensure that only one record is returned. If no records are returned, then an error stating that no records were found will be reported. The query will be executed and the result will be bound to the attribute when it is referenced at evaluation time.
-  - `<attribute>` = the name of the attribute to bind the SQL result to
-  - `<selectStmt>` = the SQL select query statement
-  - `<dbName>` = the name of database to execute the query on. This name is used to configure the database as follows:
-    - The `GWEN_CLASSPATH` [environment variable](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
-    - A `gwen.db.<dbName>.driver` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
-    - A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the JDBC URL of the database
-- Example using mysql:
-  - Set `GWEN_CLASSPATH` variable in the environment to include the JDBC driver JAR
-    - Unix: export `GWEN_CLASSPATH=/path-to-driver/mysql-connector-java-5.1.40-bin.jar`
-    - Windows: `set GWEN_CLASSPATH c:/path-to-driver/mysql-connector-java-5.1.40-bin.jar`
-- Configure the database in your [Gwen settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings). In this example, `<dbName>=feedback`
-  - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
-  - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
-- Bind a database field and use it in your feature
-  - `Given the email is defined by sql "select email from comments" in the feedback database`
-  - `Then the email should be "the.email@gmail.com"`
+- *Deprecated, use the new [v2.10.0 DSL version](#attribute-iswill-be-defined-in-the-dbname-database-by-sql-selectstmt) of this instead which moves the `<selectStmt>` placeholder to the end of the line to support DocStrings*
 ---
 #### *Since v2.2.0*
 ---
