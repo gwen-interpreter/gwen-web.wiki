@@ -447,8 +447,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
   - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
 - Bind a database field and use it in your feature
-  - Given the email is defined by sql "select email from comments" in the feedback database
-  - Then the email should be "the.email@gmail.com"
+  - `Given the email is defined by sql "select email from comments" in the feedback database`
+  - `Then the email should be "the.email@gmail.com"`
 ---
 #### *Since v2.2.0*
 ---
@@ -545,6 +545,6 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
     - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
   - Bind a database field and use it in your feature
-    - Given the email is defined in the feedback database by sql "select email from comments"
-    - Then the email should be "the.email@gmail.com"
+    - `Given the email is defined in the feedback database by sql "select email from comments"`
+    - `Then the email should be "the.email@gmail.com"`
 ---
