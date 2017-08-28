@@ -8,29 +8,9 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 #### *Since v1.0.0*
 ---
-##### `I am on the <page>`
-- Puts the given page in scope.
-  - `<page>` = the name of the page to put in scope
----
-##### `the url will be "<url>"`
-- Binds the given URL to the current page scope.
-  - `<url>` = the URL (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
----
-##### `the url will be defined by <property|setting> "<name>"`
-- Binds the URL defined in the named property to the current page scope.
-  - `<name>` = name of property containing the URL (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
----
-##### `I navigate to the <page>`
-- Opens the browser to the URL bound to the given page.
-  - `<page>` = the name of the page to navigate to
----
 ##### `I navigate to "<url>"`
 - Opens the browser to the given URL.
   - `<url>` = the URL to navigate to (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
----
-##### `I scroll to the <top|bottom> of <element>`
-- Scrolls to the top or bottom of the named element.
-  - `<element>` = name of web element to scroll to
 ---
 ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>"`
 - Creates a web element locator binding.
@@ -124,6 +104,26 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Captures the dropdown selection and binds it to an attribute of the same name.
   - `<dropdown>` = the dropdown web element to capture the selection of and store in the attribute of the same name
   - `<text|value>` = use text to capture the selected option text, or value to capture the selected option value
+---
+##### `I am on the <page>`
+- Puts the given page in scope.
+  - `<page>` = the name of the page to put in scope
+---
+##### `the url will be "<url>"`
+- Binds the given URL to the current page scope.
+  - `<url>` = the URL (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+---
+##### `the url will be defined by <property|setting> "<name>"`
+- Binds the URL defined in the named property to the current page scope.
+  - `<name>` = name of property containing the URL (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+---
+##### `I navigate to the <page>`
+- Opens the browser to the URL bound to the given page.
+  - `<page>` = the name of the page to navigate to
+---
+##### `I scroll to the <top|bottom> of <element>`
+- Scrolls to the top or bottom of the named element.
+  - `<element>` = name of web element to scroll to
 ---
 ##### `my <name> <property|setting> <is|will be> "<value>"`
 - Binds a given value to a system property.
