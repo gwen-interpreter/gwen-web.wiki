@@ -47,9 +47,9 @@ In addition to the above browser setting, Gwen also requires a native web driver
 
 If you are targeting the Safari browser, then follow the [instructions here](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver) and [start using Gwen](#you-are-now-ready-to-get-started).
 
-Otherwise if you are targeting Chrome, Firefox, or IE, then perform the following:
+Otherwise if you are targeting Chrome, Firefox, or IE, then install the native driver using method 1 or 2 below:
 
-#### Install the native web driver using the Gwen package manager
+#### 1. Install the native web driver using the Gwen package manager
 
 - [Install](https://github.com/gwen-interpreter/gwen-gpm#installation) the Gwen Package Manager ([gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm)) if you do not already have it installed
 - Open a command prompt and run one of the following commands below, depending on your target browser. Replace 
@@ -60,7 +60,7 @@ Otherwise if you are targeting Chrome, Firefox, or IE, then perform the followin
   - For firefox: `gwen-gpm install ghecko-driver latest <destinationDir>`
   - For IE: `gwen-gpm install ie-driver latest <destinationDir>`
 
-#### Install the native web driver manually yourself
+#### 2. Install the native web driver manually yourself
 - Click the link to download the driver archive for your target browser (download the latest one or the version 
   that you want)
   - [Chrome](https://sites.google.com/a/chromium.org/chromedriver/)
@@ -70,7 +70,7 @@ Otherwise if you are targeting Chrome, Firefox, or IE, then perform the followin
 
 #### Point Gwen to your installed web driver
 
-Set the path to your installed web driver in your _gwen.properties_ file with one of the browser specific settings below:
+Once you've install the native driver using one of the methods above, set the path to it in your _gwen.properties_ file with one of the browser specific settings below (depending on your browser and platform):
   
 For Windows:
 ```
