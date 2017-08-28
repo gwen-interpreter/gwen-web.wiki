@@ -14,11 +14,11 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `the url will be "<url>"`
 - Binds the given URL to the current page scope.
-  - `<url>` = the URL
+  - `<url>` = the URL (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `the url will be defined by <property|setting> "<name>"`
 - Binds the URL defined in the named property to the current page scope.
-  - `<name>` = name of property containing the URL
+  - `<name>` = name of property containing the URL (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `I navigate to the <page>`
 - Opens the browser to the URL bound to the given page.
@@ -26,7 +26,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I navigate to "<url>"`
 - Opens the browser to the given URL.
-  - `<url>` = the URL to navigate to
+  - `<url>` = the URL to navigate to (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `I scroll to the <top|bottom> of <element>`
 - Scrolls to the top or bottom of the named element.
@@ -35,11 +35,11 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>"`
 - Creates a web element locator binding.
   - `<element>` = name of web element
-  - `<expression>` = the lookup expression
+  - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `the page title <should|should not> <be|contain|start with|end with|match regex|match xpath> "<expression>"`
 - Checks that the page title matches or does not match a given expression.
-  - `<expression>` = the expression to match against
+  - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `the page title <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that the page title matches or does not match a bound attribute value
@@ -54,7 +54,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<element|attribute> <should|should not> <be|contain|start with|end with|match regex|match xpath> "<expression>"`
 - Checks that the text value of an element matches or does not match a given expression.
   - `<element|attribute>` = the web element or bound attribute to check
-  - `<expression>` = the expression to match against
+  - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<element|attribute> <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that the text value of an element matches or does not match a bound attribute.
@@ -63,7 +63,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `the current URL <should|should not> <be|contain|start with|end with|match regex|match xpath> "<expression>"`
 - Checks that the current URL in the browser matches or does not match a given expression.
-  - `<expression>` = the expression to match against
+  - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `the current URL <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that the current URL in the browser matches or does not match a bound attribute.
@@ -73,7 +73,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Checks that a dropdown selection matches or does not match a given expression.
   - `<dropdown>` = the dropdown element to check
   - `<text|value>` = use text to match selected option text, or value to match selection option value
-  - `<expression>` = the expression to match against
+  - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<dropdown> <text|value> <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that a dropdown selection matches or does not match a bound attribute.
@@ -128,29 +128,29 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `my <name> <property|setting> <is|will be> "<value>"`
 - Binds a given value to a system property.
   - `<name>` = the name of the system property to set
-  - `<value>` = the value to set
+  - `<value>` = the value to set (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<attribute> <is|will be> defined by <javascript|system process|property|setting> "<expression>"`
 - Binds an expression to a named attribute. The evaluation will occur when the attribute is referenced at runtime.
   - `<attribute>` = the name of the attribute to bind the value to
-  - `<expression>` = the expression that will yield the value to bind
+  - `<expression>` = the expression that will yield the value to bind (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<attribute> <is|will be> defined by the <text|node|nodeset> in <source> by xpath "<expression>"`
 - Evaluates an xpath expression on a source attribute and binds the returned value to a another named attribute. The evaluation occurs when the attribute is referenced.
   - `<attribute>` = the name of the attribute to bind the value to
   - `<source>` = the source attribute to evaluate the xpath expression on
-  - `<expression>` = the xpath expression that will yield the value from the source to bind
+  - `<expression>` = the xpath expression that will yield the value from the source to bind (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<attribute> <is|will be> defined in <source> by regex "<expression>"`
 - Evaluates a regex expression on a source attribute and binds the returned value to a another named attribute. The evaluation occurs when the attribute is referenced.
   - `<attribute>` = the name of the attribute to bind the value to
   - `<source>` = the source attribute to evaluate the regex expression on
-  - `<expression>` = the regex expression that will yield the value from the source to bind
+  - `<expression>` = the regex expression that will yield the value from the source to bind (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<attribute> <is|will be> "<value>"`
 - Binds a given value to a named attribute.
   - `<attribute>` = the name of the attribute to bind the value to
-  - `<value>` = the value to bind
+  - `<value>` = the value to bind (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `I wait for <element> text for <duration> <second|seconds>`
 - Waits a given number of seconds for an element's text to be loaded.
@@ -238,7 +238,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I wait until "<javascript>"`
 - Waits until the given javascript expression returns true on the current page.
-  - `<javascript>` = a javascript predicate expression
+  - `<javascript>` = a javascript predicate expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `I wait until <condition>`
 - Waits until a condition is true on the current page.
@@ -254,11 +254,11 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I execute system process "<process>"`
 - Executes a local system process.
-  - `<process>` = the system process to execute
+  - `<process>` = the system process to execute (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `I execute a unix system process "<process>"`
 - Executes a local unix system process.
-  - `<process>` = the unix system process to execute
+  - `<process>` = the unix system process to execute (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `I refresh the current page`
 - Refreshes the current page.
@@ -334,7 +334,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `the page title <should|should not> match json path "<expression>"`
 - Checks that the page title matches or does not match a given JSON path expression.
-  - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against
+  - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `the page title <should|should not> match json path <attribute>`
 - Checks that the page title matches or does not match a bound JSON path.
@@ -343,13 +343,13 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<element|attribute> <should|should not> match json path "<expression>"`
 - Checks that the text value of an element matches or does not match a bound JSON path.
   - `<element|attribute>` = the web element or bound attribute to check
-  - `<attribute>` = the name of the bound attribute containing the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against
+  - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<dropdown> <text|value> <should|should not> match json path "<expression>"`
 - Checks that a dropdown selection matches or does not match a given JSON path.
   - `<dropdown>` = the dropdown element to check
   - `<text|value>` = text to match selected option text or value to match selection option value
-  - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against
+  - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<dropdown> <text|value> <should|should not> match json path <attribute>`
 - Checks that a dropdown selection matches or does not match a bound JSON path.
@@ -367,7 +367,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Evaluates an JSON path on a source attribute and binds the returned value to a another named attribute. The evaluation occurs when the attribute is referenced.
   - `<attribute>` = the name of the attribute to bind the value to
   - `<source>` = the source attribute to evaluate the JSON expression on
-  - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) expression that will yield the value from the source to bind
+  - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) expression that will yield the value from the source to bind (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 #### *Since v1.6.0*
 ---
@@ -411,7 +411,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<element> can be <clicked|right clicked|submitted|checked|ticked|unchecked|unticked|cleared> by javascript "<javascript>"`
 - Registers a javascript action on an element. When the action is performed, then the javascript will execute.
   - `<element>` = the web element to perform the action on (a web element binding)
-  - `<javascript>` = a javascript function that performs the desired action on the element.
+  - `<javascript>` = a javascript function that performs the desired action on the element (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
     - The reference to the element is provided to the javascript through an implicit parameter named element
     - For example, "element.click()" will click the element
 - **Notes:**
@@ -424,7 +424,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<attribute> <is|will be> defined by file "<filepath>"`
 - Binds a file path to a named attribute. The contents of the file are bound to the attribute when it is referenced at evaluation time.
   - `<attribute>` = the name of the attribute to bind the value to
-  - `<filepath>` = the path to the file
+  - `<filepath>` = the path to the file (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 #### *Since v2.1.0*
 ---
@@ -466,7 +466,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Repeats a given step for each web element in an iteration of elements. Nothing is performed if no elements are found.
   - `<step>` = the step to repeat for each element
   - `<element>` = the name given to the current element in the iteration
-  - `<expression>` = the lookup expression for the element iteration
+  - `<expression>` = the lookup expression for the element iteration (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container>`
 - Repeats a given step for each web element in an iteration of elements in a container. Nothing is performed if no elements are found.
@@ -491,7 +491,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Checks that value extracted by a JSON or XPath expression on given attribute matches or does not match a given expression.
   - `<source>` = the source attribute to extract the value from
   - `<path>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) or XPath extractor expression
-  - `<expression>` = the expression to match against
+  - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 #### *Since v2.8.0*
 ---
@@ -523,7 +523,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I execute javascript "<javascript>"`
 - Executes an arbitrary JavaScript expression.
-  - `<javascript>` = the javascript expression to execute
+  - `<javascript>` = the javascript expression to execute (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 #### *Since v2.10.0*
 ---
@@ -534,7 +534,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     - The `GWEN_CLASSPATH` [environment variable](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
     - A `gwen.db.<dbName>.driver` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
     - A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the JDBC URL of the database
-  - `<selectStmt>` = the SQL select query statement (can be a DocString)
+  - `<selectStmt>` = the SQL select query statement (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - Example using mysql:
   - Set `GWEN_CLASSPATH` variable in the environment to include the JDBC driver JAR
     - Unix: export `GWEN_CLASSPATH=/path-to-driver/mysql-connector-java-5.1.40-bin.jar`
