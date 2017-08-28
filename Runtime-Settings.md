@@ -45,7 +45,7 @@ Make sure that the browser you have chosen is installed and updated on your mach
 
 In addition to the above browser setting, Gwen also requires a native web driver for your target browser to be installed.
 
-If you are targeting the Safari browser, then follow the [instructions here](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver) and skip the below.
+If you are targeting the Safari browser, then follow the [instructions here](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver) and [start using Gwen](#you-are-now-ready-to-get-started).
 
 Otherwise if you are targeting Chrome, Firefox, or IE, then perform the following:
 
