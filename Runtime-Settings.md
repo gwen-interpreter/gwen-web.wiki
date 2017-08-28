@@ -39,7 +39,7 @@ gwen.web.browser=IE
 gwen.web.browser=safari
 ```
 
-Make sure that the browser you have chosen is installed and updated on your machine. Then proceed to the next part to install and configure the native web driver for that browser also.
+Make sure that the browser you have chosen is installed and updated on your machine. Then proceed to the next section that follows to install and configure the native web driver for that browser.
 
 ### Native Web Drivers
 
