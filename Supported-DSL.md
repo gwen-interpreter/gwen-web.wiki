@@ -5,7 +5,7 @@ Gwen-Web DSL
 
 Gwen evaluates steps by matching them against the DSL described here. Each Gherkin step must start with a `Given`, `When`, `Then`, `And`, or `But` keyword followed by a string that matches one of the expressions below. The expression matched is the operation that will be performed.
 
-> This page describes the definitive list of steps supported by Gwen-Web. For examples of usage, see our [sample features here](https://github.com/gwen-interpreter/gwen-web/tree/master/features) (which are also bundled with the binary distribution that you can [download and install](/gwen-interpreter/gwen-web/wiki/Installation)).
+> This page describes the definitive list of steps supported by Gwen-Web. For examples of usage, see our [sample features here](https://github.com/gwen-interpreter/gwen-web/tree/master/features) which are also bundled with the binary distribution that you can [download and install](/gwen-interpreter/gwen-web/wiki/Installation).
 
 ---
 #### *Since v1.0.0*
