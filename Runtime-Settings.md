@@ -43,11 +43,7 @@ Make sure that the browser you have chosen is installed and updated on your mach
 
 ### Native Web Drivers
 
-In addition to the above browser setting, Gwen also requires a native web driver for your target browser to be installed.
-
-If you are targeting the Safari browser, then follow the [instructions here](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver) and [start using Gwen](#you-are-now-ready-to-get-started).
-
-Otherwise if you are targeting Chrome, Firefox, or IE, then install the native driver using method 1 or 2 below:
+In addition to the above browser setting, Gwen also requires a native web driver for your target browser to be installed. If you are targeting the Safari browser, then follow the [instructions here](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver) and [start using Gwen](#you-are-now-ready-to-get-started). Otherwise if you are targeting Chrome, Firefox, or IE, then install the native driver using method 1 or 2 below.
 
 #### 1. Install the native web driver using the Gwen package manager
 
