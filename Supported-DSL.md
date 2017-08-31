@@ -286,6 +286,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<element>` = name of web element
   - `<expression>` = the lookup expression
   - `<container>` = the container element (a frame, div, or other container element)
+- **Notes:**
+  - If using `javascript` locator, you can reference the container element as `containerElem` in `<expression>` (since v2.11.0)
 ---
 #### *Since v1.2.0*
 ---
