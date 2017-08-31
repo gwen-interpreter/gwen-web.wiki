@@ -533,3 +533,25 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     - `Given the email is defined in the feedback database by sql "select email from comments"`
     - `Then the email should be "the.email@gmail.com"`
 ---
+---
+#### *Since v2.11.0*
+---
+##### `<element> can be located by`
+```
+      | <locator 1>  | <expression 1> |
+      | <locator 2>  | <expression 2> |
+      | ..           | ..             |
+      | <locator N>  | <expression N> |
+```
+- Creates multiple locator bindings for a web element. Each binding in the specified table will be tried in sequence until one of them is successful.
+  - `<element>` = name of web element
+  - `<locator #>` = one of: `id`, `name`, `tag name`, `css selector`, `xpath`, `class name`, `link text`, `partial link text`, or `javascript`
+  - `<expression #>` = the lookup expression
+- Example using three bindings:
+  ```
+      Given the search field can be located by
+            | id         | search        |
+            | class name | .search-field |
+            | name       | q             |
+  ```
+---
