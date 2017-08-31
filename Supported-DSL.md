@@ -533,7 +533,6 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     - `Given the email is defined in the feedback database by sql "select email from comments"`
     - `Then the email should be "the.email@gmail.com"`
 ---
----
 #### *Since v2.11.0*
 ---
 ##### `<element> can be located by`
