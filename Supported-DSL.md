@@ -137,7 +137,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<attribute>` = the name of the attribute to bind the value to
   - `<expression>` = the JavaScript expression or anonymous function that returns a value (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
     - For an expression: no `return` prefix is required
-    - For an anonymous function: the syntax is `(function(){ body })()`, and body must return a value
+    - For an anonymous function: the syntax is `(function(){ body })()` where body must return a value
 ---
 ##### `<attribute> <is|will be> defined by <system process|property|setting> "<expression>"`
 - Binds an expression to a named attribute. The evaluation will occur when the attribute is referenced at runtime.
@@ -249,7 +249,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Waits until the given javascript expression or anonymous function returns true on the current page.
   - `<javascript>` = the JavaScript expression or anonymous function that returns true or false. (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
     - For an expression: no `return` prefix is required
-    - For an anonymous function: the syntax is `(function(){ body })()`, and body must return a value
+    - For an anonymous function: the syntax is `(function(){ body })()` where body must return a value
 ---
 ##### `I wait until <condition>`
 - Waits until a condition is true on the current page.
@@ -521,7 +521,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Executes an arbitrary JavaScript expression.
   - `<javascript>` = the JavaScript expression or anonymous function to execute (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
     - For an expression: no `return` prefix is required
-    - For an anonymous function: the syntax is `(function(){ body })()`, and body must return a value
+    - For an anonymous function: the syntax is `(function(){ body })()` where body must return a value
 ---
 #### *Since v2.10.0*
 ---
