@@ -132,7 +132,14 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<name>` = the name of the system property to set
   - `<value>` = the value to set (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
-##### `<attribute> <is|will be> defined by <javascript|system process|property|setting> "<expression>"`
+##### `<attribute> <is|will be> defined by javascript "<expression>"`
+- Binds a JavaScript expression to a named attribute. The evaluation of the script will occur when the attribute is referenced at runtime.
+  - `<attribute>` = the name of the attribute to bind the value to
+  - `<expression>` = the JavaScript expression or anonymous function that returns a value (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
+    - For simple one-liner expressions: no `return` prefix is required
+    - For anonymous functions: the syntax is `(function(){ body })()`, where body must return a value
+---
+##### `<attribute> <is|will be> defined by <system process|property|setting> "<expression>"`
 - Binds an expression to a named attribute. The evaluation will occur when the attribute is referenced at runtime.
   - `<attribute>` = the name of the attribute to bind the value to
   - `<expression>` = the expression that will yield the value to bind (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
