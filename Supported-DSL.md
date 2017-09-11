@@ -247,7 +247,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I wait until "<javascript>"`
 - Waits until the given javascript expression or anonymous function returns true on the current page.
-  - `<javascript>` = the JavaScript expression or anonymous function that returns `true` or `false`. (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
+  - `<javascript>` = the JavaScript expression or anonymous function that returns true or false. (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
     - For an expression: no `return` prefix is required
     - For an anonymous function: the syntax is `(function(){ body })()`, and body must return a value
 ---
