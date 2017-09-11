@@ -136,8 +136,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Binds a JavaScript expression to a named attribute. The evaluation of the script will occur when the attribute is referenced at runtime.
   - `<attribute>` = the name of the attribute to bind the value to
   - `<expression>` = the JavaScript expression or anonymous function that returns a value (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
-    - For simple one-liner expressions: no `return` prefix is required
-    - For anonymous functions: the syntax is `(function(){ body })()`, where body must return a value
+    - For an expression: no `return` prefix is required
+    - For an anonymous function: the syntax is `(function(){ body })()`, and body must return a value
 ---
 ##### `<attribute> <is|will be> defined by <system process|property|setting> "<expression>"`
 - Binds an expression to a named attribute. The evaluation will occur when the attribute is referenced at runtime.
@@ -239,19 +239,21 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I wait until <condition> when <element> is <clicked|right clicked|submitted|checked|ticked|unchecked|unticked|selected|typed|entered|tabbed|cleared>`
 - Waits for a condition to be true after an action is performed on an element.
-  - `<condition>` = the name of the bound attribute containing a javascript predicate expression
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
   - `<element>` = the element the action was performed on
 - **Notes:**
   - `ticked` and `unticked` supported since v2.4.0
   - `right clicked` supported since v2.8.0
 ---
 ##### `I wait until "<javascript>"`
-- Waits until the given javascript expression returns true on the current page.
-  - `<javascript>` = a javascript predicate expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+- Waits until the given javascript expression or anonymous function returns true on the current page.
+  - `<javascript>` = the JavaScript expression or anonymous function that returns `true` or `false`. (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
+    - For an expression: no `return` prefix is required
+    - For an anonymous function: the syntax is `(function(){ body })()`, and body must return a value
 ---
 ##### `I wait until <condition>`
 - Waits until a condition is true on the current page.
-  - `<condition>` = the name of the bound attribute containing the javascript predicate expression
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
 ---
 ##### `I wait <duration> <second|seconds>`
 - Waits for a given number of seconds to lapse.
@@ -284,7 +286,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<step> <until|while> <condition>`
 - Repeatedly performs the given step until or while a condition is satisfied, using default delay and timeout periods. The default delay between iterations is one tenth of the configured gwen.web.wait.seconds setting (or 1 second if not set) The default timeout period is 30 times the delay.
   - `<step>` = the step to repeat
-  - `<condition>` = the name of the bound attribute containing a javascript predicate expression
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
 ---
 #### *Since v1.1.0*
 ---
@@ -390,7 +392,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<step> <until|while> <condition> using <delayPeriod> <second|millisecond> delay and <timeoutPeriod> <minute|second|millisecond> timeout`
 - Repeatedly performs the given step until or while a condition is satisfied, using explicit delay and timeout periods.
   - `<step>` = the step to repeat
-  - `<condition>` = the name of the bound attribute containing a javascript predicate expression
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
   - `<delayPeriod>` = the time to wait between repeats
   - `<timeoutPeriod>` = the total time to wait before timing out
 ---
@@ -403,7 +405,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<step> <until|while> <condition> using <timeoutPeriod> <minute|second|millisecond> timeout`
 - Repeatedly performs the given step until or while a condition is satisfied, using default delay period and explicit timeout period. The default delay between iterations is one tenth of the configured `gwen.web.wait.seconds` setting (or 1 second if not set).
   - `<step>` = the step to repeat
-  - `<condition>` = the name of the bound attribute containing a javascript predicate expression
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
   - `<timeoutPeriod>` = the total time to wait before timing out
 ---
 ##### `<step> <until|while> <condition> using no delay and <timeoutPeriod> <minute|second|millisecond> timeout`
@@ -415,15 +417,15 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<step> <until|while> <condition> using no delay`
 - Repeatedly performs the given step until or while a condition is satisfied, using no delay period and default timeout period. The default timeout period is 30 times the delay.
   - `<step>` = the step to repeat
-  - `<condition>` = the name of the bound attribute containing a javascript predicate expression
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
 ---
 #### *Since v1.8.0*
 ---
 ##### `<element> can be <clicked|right clicked|submitted|checked|ticked|unchecked|unticked|cleared> by javascript "<javascript>"`
 - Registers a javascript action on an element. When the action is performed, then the javascript will execute.
   - `<element>` = the web element to perform the action on (a web element binding)
-  - `<javascript>` = a javascript function that performs the desired action on the element (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
-    - The reference to the element is provided to the javascript through an implicit parameter named element
+  - `<javascript>` = a javascript expression or anonymous function that performs the desired action on the element (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
+    - The reference to the element is provided to the javascript through an implicit parameter named `element`
     - For example, "element.click()" will click the element
 - **Notes:**
   - `ticked` and `unticked` supported since v2.4.0
@@ -517,7 +519,9 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I execute javascript "<javascript>"`
 - Executes an arbitrary JavaScript expression.
-  - `<javascript>` = the javascript expression to execute (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+  - `<javascript>` = the JavaScript expression or anonymous function to execute (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
+    - For an expression: no `return` prefix is required
+    - For an anonymous function: the syntax is `(function(){ body })()`, and body must return a value
 ---
 #### *Since v2.10.0*
 ---
