@@ -537,7 +537,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - Set `GWEN_CLASSPATH` variable in the environment to include the JDBC driver JAR
     - Unix: export `GWEN_CLASSPATH=/path-to-driver/mysql-connector-java-5.1.40-bin.jar`
     - Windows: `set GWEN_CLASSPATH c:/path-to-driver/mysql-connector-java-5.1.40-bin.jar`
-  - Configure the database in your [Gwen settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings). In this example, <dbName>=feedback
+  - Configure the database in your [Gwen settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings). In this example, `<dbName>`=feedback
     - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
     - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
   - Bind a database field and use it in your feature
