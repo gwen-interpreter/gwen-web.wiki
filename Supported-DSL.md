@@ -222,28 +222,31 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<attribute>` = the name of the attribute containing the value to select
   - `<element>` = the dropdown element to select
 ---
-##### `I <click|right click|submit|check|tick|uncheck|untick> <element>`
+##### `I <click|right click|double click|submit|check|tick|uncheck|untick|move to> <element>`
 - Performs the specified action on an element.
   - `<element>` = the element to perform the action on
 - **Notes:**
   - `tick` and `untick` supported since v2.4.0
   - `right click` supported since v2.8.0
+  - `double click` and `move to` supported since v2.12.0
 ---
-##### `I wait <duration> <second|seconds> when <element> is <clicked|right clicked|submitted|checked|ticked|unchecked|unticked|selected|typed|entered|tabbed|cleared>`
+##### `I wait <duration> <second|seconds> when <element> is <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|selected|typed|entered|tabbed|cleared|moved to>`
 - Waits a given number of seconds after an action is performed on an element.
   - `<duration>` = the number of seconds to wait
   - `<element>` = the element the action was performed on
 - **Notes:**
   - `ticked` and `unticked` supported since v2.4.0
   - `right clicked` supported since v2.8.0
+  - `double clicked` and `moved to` supported since v2.12.0
 ---
-##### `I wait until <condition> when <element> is <clicked|right clicked|submitted|checked|ticked|unchecked|unticked|selected|typed|entered|tabbed|cleared>`
+##### `I wait until <condition> when <element> is <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|selected|typed|entered|tabbed|cleared|moved to>`
 - Waits for a condition to be true after an action is performed on an element.
   - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
   - `<element>` = the element the action was performed on
 - **Notes:**
   - `ticked` and `unticked` supported since v2.4.0
   - `right clicked` supported since v2.8.0
+  - `double clicked` and `moved to` supported since v2.12.0
 ---
 ##### `I wait until "<javascript>"`
 - Waits until the given javascript expression or anonymous function returns true on the current page.
@@ -318,13 +321,14 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Switches to a named browser session (starts a new one if required). All actions performed after this execute in the named session.
   - `<session>` = the name of the browser session to switch to
 ---
-##### `I <click|right click|check|tick|uncheck|untick> <element> of <context>`
+##### `I <click|right click|double click|check|tick|uncheck|untick|move to> <element> of <context>`
 - Performs the specified action on a context sensitive element.
   - `<element>` = the element to perform the action on
   - `<context>` = the context element to move into (in order to activate <element>)
 - **Notes:**
   - `tick` and `untick` supported since v2.4.0
   - `right click` supported since v2.8.0
+  - `double click` and `move to` supported since v2.12.0
 ---
 #### *Since v1.3.0*
 ---
@@ -421,7 +425,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 #### *Since v1.8.0*
 ---
-##### `<element> can be <clicked|right clicked|submitted|checked|ticked|unchecked|unticked|cleared> by javascript "<javascript>"`
+##### `<element> can be <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|cleared|moved to> by javascript "<javascript>"`
 - Registers a javascript action on an element. When the action is performed, then the javascript will execute.
   - `<element>` = the web element to perform the action on (a web element binding)
   - `<javascript>` = a javascript expression or anonymous function that performs the desired action on the element (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
@@ -431,6 +435,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `ticked` and `unticked` supported since v2.4.0
   - `right clicked` supported since v2.8.0
   - `cleared` supported since v2.10.0
+  - `double clicked` and `moved to` supported since v2.12.0
 ---
 #### *Since v1.11.0*
 ---
@@ -499,13 +504,14 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     - `record` = the current record number (1st is 1, 2nd is 2, and so on)
     - `data[name]` = the data of an element in the current record, where name = name of record element
 ---
-##### `I <modifiers> <click|right click> <element>`
+##### `I <modifiers> <click|right click|double click> <element>`
 - Holds down the specified modifier keys and clicks an element.
   - `<modifiers>` = '+' separated list of modifier keys to hold down (e.g: COMMAND+SHIFT)
   - `<element>` = the name of the element to click
 - **Notes:**
   - Modifier keys can be any of the [key constants here](https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/Keys.html) (case does not have to match)
   - Keys behave differently on different platforms
+  - `double click` supported since v2.12.0
 ---
 ##### `I send "<keys>" to <element>`
 - Sends a sequence of keys to an element (for emulating keyboard shortcuts).
