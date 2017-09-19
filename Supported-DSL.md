@@ -134,7 +134,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - **Notes:**
   - Use with caution
   - System properties and settings are shared and global at JVM level 
-  - Avoid using in [parallel mode](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution). Race conditions may occur.
+  - Avoid using in [parallel mode](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution). Race conditions may occur if multiple features change the same property.
   - Avoid overriding Gwen [runtime settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)
 ---
 ##### `<attribute> <is|will be> defined by javascript "<expression>"`
