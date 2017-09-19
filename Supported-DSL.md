@@ -296,7 +296,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<step>` = the step to repeat
   - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
 - **Notes:**
-  - The current iteration number (starting at 1) is available as an implicit attribute named `<element> iteration` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - The current iteration number (starting at 1) is available as an implicit attribute named `iteration number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
 ---
 #### *Since v1.1.0*
 ---
@@ -407,7 +407,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<delayPeriod>` = the time to wait between repeats
   - `<timeoutPeriod>` = the total time to wait before timing out
 - **Notes:**
-  - The current iteration number (starting at 1) is available as an implicit attribute named `<element> iteration` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - The current iteration number (starting at 1) is available as an implicit attribute named `iteration number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
 ---
 ##### `<step> <until|while> <condition> using <delayPeriod> <second|millisecond> delay`
 - Repeatedly performs the given step until or while a condition is satisfied, using explicit delay period and default timeout period. The default timeout period is 30 times the delay.
@@ -415,7 +415,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<condition>` = the name of the bound attribute containing a javascript predicate expression
   - `<delayPeriod>` = the time to wait between repeats
 - **Notes:**
-  - The current iteration number (starting at 1) is available as an implicit attribute named `<element> iteration` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - The current iteration number (starting at 1) is available as an implicit attribute named `iteration number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
 ---
 ##### `<step> <until|while> <condition> using <timeoutPeriod> <minute|second|millisecond> timeout`
 - Repeatedly performs the given step until or while a condition is satisfied, using default delay period and explicit timeout period. The default delay between iterations is one tenth of the configured `gwen.web.wait.seconds` setting (or 1 second if not set).
@@ -423,7 +423,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
   - `<timeoutPeriod>` = the total time to wait before timing out
 - **Notes:**
-  - The current iteration number (starting at 1) is available as an implicit attribute named `<element> iteration` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - The current iteration number (starting at 1) is available as an implicit attribute named `iteration number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
 ---
 ##### `<step> <until|while> <condition> using no delay and <timeoutPeriod> <minute|second|millisecond> timeout`
 - Repeatedly performs the given step until or while a condition is satisfied, using no delay period and explicit timeout period.
@@ -431,14 +431,14 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<condition>` = the name of the bound attribute containing a javascript predicate expression
   - `<timeoutPeriod>` = the total time to wait before timing out
 - **Notes:**
-  - The current iteration number (starting at 1) is available as an implicit attribute named `<element> iteration` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - The current iteration number (starting at 1) is available as an implicit attribute named `iteration number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
 ---
 ##### `<step> <until|while> <condition> using no delay`
 - Repeatedly performs the given step until or while a condition is satisfied, using no delay period and default timeout period. The default timeout period is 30 times the delay.
   - `<step>` = the step to repeat
   - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
 - **Notes:**
-  - The current iteration number (starting at 1) is available as an implicit attribute named `<element> iteration` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - The current iteration number (starting at 1) is available as an implicit attribute named `iteration number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
 ---
 #### *Since v1.8.0*
 ---
