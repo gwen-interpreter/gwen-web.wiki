@@ -131,6 +131,11 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Binds a given value to a system property.
   - `<name>` = the name of the system property to set
   - `<value>` = the value to set (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+- **Notes:**
+  - Use with caution
+  - System properties and settings are VM global
+  - Race conditions may occur if used in parallel mode
+  - Avoid overriding Gwen [runtime settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)
 ---
 ##### `<attribute> <is|will be> defined by javascript "<expression>"`
 - Binds a JavaScript expression to a named attribute. The evaluation of the script will occur when the attribute is referenced at runtime.
