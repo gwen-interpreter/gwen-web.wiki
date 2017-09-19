@@ -133,8 +133,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<value>` = the value to set (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
   - Use with caution
-  - System properties and settings are VM global
-  - Race conditions may occur if used in parallel mode
+  - System properties and settings are JVM global and shared 
+  - Race conditions may occur in [parallel mode](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution)
   - Avoid overriding Gwen [runtime settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)
 ---
 ##### `<attribute> <is|will be> defined by javascript "<expression>"`
