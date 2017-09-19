@@ -571,3 +571,54 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
             | name       | q             |
   ```
 ---
+#### *Since v2.12.0*
+---
+##### `I capture <attribute> by javascript "<expression>"`
+- Eagerly executes the given JavaScript expression and binds its result to `<attribute>`.
+  - `<attribute>` = the name of the attribute to bind the result to
+  - `<expression>` = the JavaScript expression or anonymous function that returns a value (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
+    - For an expression: no `return` prefix is required
+    - For an anonymous function: the syntax is `(function(){ body })()` where body must return a value  
+---
+##### `I capture <attribute> <of|on|in> <element> by javascript "<expression>"`
+- Eagerly executes the given JavaScript expression on an element and binds its result to `<attribute>`.
+  - `<attribute>` = the name of the attribute to bind the result to
+  - `<element>` the web element available to the javascript expression as a variable named 'element'
+    - Example usage in expression: `element`.value
+  - `<expression>` = the JavaScript expression or anonymous function that returns a value (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
+    - For an expression: no `return` prefix is required
+    - For an anonymous function: the syntax is `(function(){ body })()` where body must return a value  
+---
+##### `<step> if <condition>`
+- Conditionally calls a step only if a given condition is true.
+  - `<step>` = the step to conditionally call
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
+---
+##### `I update the <dbName> database by sql "<updateSmt>"`
+  - `<dbName>` = the name of database to execute the query on. This name is used to configure the database as follows:
+    - The `GWEN_CLASSPATH` [environment variable](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
+    - A `gwen.db.<dbName>.driver` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
+    - A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the JDBC URL of the database
+  - `<updateStmt>` = the SQL insert, update, or delete statement (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+
+- Example using mysql:
+  - Set `GWEN_CLASSPATH` variable in the environment to include the JDBC driver JAR
+    - Unix: export `GWEN_CLASSPATH=/path-to-driver/mysql-connector-java-5.1.40-bin.jar`
+    - Windows: `set GWEN_CLASSPATH c:/path-to-driver/mysql-connector-java-5.1.40-bin.jar`
+  - Configure the database in your [Gwen settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings). In this example, `<dbName>`=feedback
+    - `gwen.db.feedback.driver = com.mysql.jdbc.Driver`
+    - `gwen.db.feedback.url = jdbc:mysql://localhost/feedback?user=myUser&password=myPassword&serverTimezone=UTC&useSSL=false`
+  - Execute an update statement
+    - Example using DocString syntax: 
+      ```
+       When I update the feedback database by sql
+           """
+           update comments set email='new.email@server.com' where email='old.email@server.com'
+           """
+      ```
+    - Or standard one line syntax
+      ```
+      When I update the feedback database by sql "update comments set email='new.email@server.com' where email='old.email@server.com'"
+      ```
+    - Check the number of rows affected: 
+      - `Then feedback rows affected should be "1"`
