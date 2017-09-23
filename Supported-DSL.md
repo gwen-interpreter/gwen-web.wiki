@@ -646,3 +646,14 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
       ```
     - Check the number of rows affected: 
       - `Then feedback rows affected should be "1"`
+---
+#### *Coming in v2.13.0*
+---
+##### `<step> for each <entry> in <source> delimited by "<delimiter>"`
+- Repeats a given step for each value in a delimited list of values. Nothing is performed if no elements are found.
+  - `<step>` = the step to repeat for each delimited value
+  - `<entry>` = the name that each entry will be bound to (entry is accessible in `<step>` by this name)
+  - `<source>` = the name of the attribute containing the list of delimited values
+  - `<delimiter>` = the delimiter used to separate the values in `<source>`
+- **Notes:**
+  - The current entry number (starting at 1) is available as an implicit attribute named `<entry> number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
