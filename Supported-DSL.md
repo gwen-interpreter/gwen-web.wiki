@@ -202,30 +202,40 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<attribute>` = the name of the attribute containing the value to type or enter
   - `<element>` = the web element to type or enter the value into
 ---
-##### `I select the <position><st|nd|rd|th> option in <element>`
+##### `I <select|deselect> the <position><st|nd|rd|th> option in <element>`
 - Selects the option in a dropdown at a given position.
   - `<position>` = the position of the option to select (first is 1)
   - `<element>` = the dropdown element to select
+- **Notes:**
+  - `deselect` for multi-value dropdowns supported since v2.13.0 
 ---
-##### `I select "<value>" in <element>`
+##### `I <select|deselect> "<value>" in <element>`
 - Selects the option (by visible text) in a dropdown containing the given value.
   - `<value>` = the value to select
   - `<element>` = the dropdown element to select
+- **Notes:**
+  - `deselect` for multi-value dropdowns supported since v2.13.0 
 ---
-##### `I select "<value>" in <element> by value`
+##### `I <select|deselect> "<value>" in <element> by value`
 - Selects the option (by value) in a dropdown containing the given value.
   - `<value>` = the value to select
   - `<element>` = the dropdown element to select
+- **Notes:**
+  - `deselect` for multi-value dropdowns supported since v2.13.0 
 ---
-##### `I select <attribute> in <element>`
+##### `I <select|deselect> <attribute> in <element>`
 - Selects the option (by visible text) in a dropdown containing a bound attribute value.
   - `<attribute>` = the name of the attribute containing the value to select
   - `<element>` = the dropdown element to select
+- **Notes:**
+  - `deselect` for multi-value dropdowns supported since v2.13.0 
 ---
-##### `I select <attribute> in <element> by value`
+##### `I <select|deselect> <attribute> in <element> by value`
 - Selects the option (by value) in a dropdown containing a bound attribute value.
   - `<attribute>` = the name of the attribute containing the value to select
   - `<element>` = the dropdown element to select
+- **Notes:**
+  - `deselect` for multi-value dropdowns supported since v2.13.0 
 ---
 ##### `I <click|right click|double click|submit|check|tick|uncheck|untick|move to> <element>`
 - Performs the specified action on an element.
@@ -235,7 +245,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `right click` supported since v2.8.0
   - `double click` and `move to` supported since v2.12.0
 ---
-##### `I wait <duration> <second|seconds> when <element> is <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|selected|typed|entered|tabbed|cleared|moved to>`
+##### `I wait <duration> <second|seconds> when <element> is <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|selected|deselected|typed|entered|tabbed|cleared|moved to>`
 - Waits a given number of seconds after an action is performed on an element.
   - `<duration>` = the number of seconds to wait
   - `<element>` = the element the action was performed on
@@ -243,8 +253,9 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `ticked` and `unticked` supported since v2.4.0
   - `right clicked` supported since v2.8.0
   - `double clicked` and `moved to` supported since v2.12.0
+  - `deselected` for multi-value dropdowns since v2.13.0
 ---
-##### `I wait until <condition> when <element> is <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|selected|typed|entered|tabbed|cleared|moved to>`
+##### `I wait until <condition> when <element> is <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|selected|deselected|typed|entered|tabbed|cleared|moved to>`
 - Waits for a condition to be true after an action is performed on an element.
   - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
   - `<element>` = the element the action was performed on
@@ -252,6 +263,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `ticked` and `unticked` supported since v2.4.0
   - `right clicked` supported since v2.8.0
   - `double clicked` and `moved to` supported since v2.12.0
+  - `deselected` for multi-value dropdowns supported since v2.13.0
 ---
 ##### `I wait until "<javascript>"`
 - Waits until the given javascript expression or anonymous function returns true on the current page.
@@ -372,13 +384,13 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `<dropdown> <text|value> <should|should not> match json path "<expression>"`
 - Checks that a dropdown selection matches or does not match a given JSON path.
   - `<dropdown>` = the dropdown element to check
-  - `<text|value>` = text to match selected option text or value to match selection option value
+  - `<text|value>` = text to match selected option text, or value to match selected option value
   - `<expression>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<dropdown> <text|value> <should|should not> match json path <attribute>`
 - Checks that a dropdown selection matches or does not match a bound JSON path.
   - `<dropdown>` = the dropdown element to check
-  - `<text|value>` = text to match selected option text or value to match selection option value
+  - `<text|value>` = text to match selected option text, or value to match selected option value
   - `<attribute>` = the name of the bound attribute containing the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) to match against
 ---
 ##### `I capture the content in <element|attribute|property> by json path "<expression>" as <attribute>`
@@ -647,7 +659,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     - Check the number of rows affected: 
       - `Then feedback rows affected should be "1"`
 ---
-#### *Coming in v2.13.0*
+#### *Since v2.13.0*
 ---
 ##### `<step> for each <entry> in <source> delimited by "<delimiter>"`
 - Repeats a given step for each value in a delimited list of values. Nothing is performed if no elements are found.
