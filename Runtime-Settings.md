@@ -231,6 +231,15 @@ The following settings can be used to configure certain runtime aspects of the G
   - `true` to enable (default)
   - `false` to disable 
 ---
+#### *Since v2.14.0*
+---
+##### `gwen.web.browser.headless`
+- Controls whether or not to run the browser in headless mode.
+  - `true` to run headless
+  - `false` otherwise (default)
+- **Notes:**
+  - Chrome and Firefox currently supported
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
