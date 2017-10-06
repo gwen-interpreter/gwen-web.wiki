@@ -21,6 +21,7 @@ A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [
 * Screenshot capture and slideshow playback
 * [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#changing-the-selenium-version) implementation
 * [Locator Chaining](/gwen-interpreter/gwen-web/wiki/Locator-Chaining)
+* [Headless Browser Execution](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebbrowserheadless)
 
 ## Resources
 
