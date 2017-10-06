@@ -239,6 +239,7 @@ The following settings can be used to configure certain runtime aspects of the G
   - `false` otherwise (default)
 - **Notes:**
   - Chrome and Firefox currently supported
+    - Requires latest web browser and associated web driver
 ---
 
 ### Environment Variables
