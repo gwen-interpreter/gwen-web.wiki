@@ -3,6 +3,11 @@
 Installation
 ============
 
+## Prerequisites:
+- Java 7+ (for gwen-web 1.x)
+- Java 8+ (for gwen-web 2.x)
+- Web browser (Chrome, Firefox, IE, or Safari)
+
 To install the Gwen Web engine, follow the instructions here.
 
 ## Installing a Binary Release
