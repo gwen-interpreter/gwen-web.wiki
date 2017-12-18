@@ -10,6 +10,8 @@ To install the Gwen Web engine, follow the instructions here.
 ### Create a Workspace
 Setup a [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/) that will self install and configure Gwen to execute consistently on any user workstation or build server. This method is ideal for web automation teams wanting to share their work with each other in Git and who need an easy way to execute their Gwen suite on any machine and target different environments.
 
+OR..
+
 ### Install it using the Gwen package manager
 
 1. [Install](https://github.com/gwen-interpreter/gwen-gpm#installation) the Gwen Package Manager ([gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm)) if you do not already have it installed
@@ -20,8 +22,9 @@ Setup a [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-w
 3. Configure your target browser and web driver as described in [runtime settings](Runtime-Settings) 
 4. You are now ready to [start using Gwen](Getting-Started)
  
+OR..
 
-### Or install it manually yourself
+### Install it manually yourself
 
 Perform the following to manually download and install the latest binary build:
 
