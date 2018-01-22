@@ -241,6 +241,13 @@ The following settings can be used to configure certain runtime aspects of the G
   - Chrome and Firefox currently supported
     - Requires latest web browser and associated web driver
 ---
+---
+#### *Since v2.15.0*
+---
+##### `gwen.web.capability.<name>` where `<name>` is a [desired capability name/key](https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities)
+- Sets a desired web capability on the underlying web driver. Some of these are browser specific. If you set a capability that is not support for the browser you are targeting, then it will have no effect and be ignored. Only capabilities that accept values of type `String`, `Integer`, or `Boolean` are supported.
+ - Example: `gwen.web.capability.ignoreZoomSetting=true` (here `<name>` is ignoreZoomSetting and value is a Boolean)
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
