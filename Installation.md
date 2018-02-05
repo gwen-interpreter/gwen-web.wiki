@@ -11,7 +11,7 @@ Installation
 
 To install the Gwen Web engine, follow the instructions in one of the following methods:
 - [Create a Workspace (self installing Gwen wrapper project)](#create-a-workspace)
-- [Install it using the Gwen Package Manager](#install-it-using-the-gwen-package-manager)
+- [Use the Gwen Package Manager](#install-it-using-the-gwen-package-manager)
 - [Install it Manually](#install-it-manually-yourself)
 - [Integrate it with Maven](#automatic-install-through-maven)
 
