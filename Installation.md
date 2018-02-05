@@ -4,11 +4,16 @@ Installation
 ============
 
 ## Prerequisites:
-- Java 7+ (for gwen-web 1.x)
-- Java 8+ (for gwen-web 2.x)
+- Java
+  - Java 7+ (for gwen-web 1.x)
+  - Java 8+ (for gwen-web 2.x)
 - Web browser (Chrome, Firefox, IE, or Safari)
 
-To install the Gwen Web engine, follow the instructions here.
+To install the Gwen Web engine, follow the instructions in one of the following methods:
+- [Create a Workspace (self installing Gwen wrapper project)](#create-a-workspace)
+- [Install it using the Gwen Package Manager](#install-it-using-the-gwen-package-manager)
+- [Install it Manually](#install-it-manually-yourself)
+- [Integrate it with Maven](#automatic-install-through-maven)
 
 ## Installing a Binary Release
 
