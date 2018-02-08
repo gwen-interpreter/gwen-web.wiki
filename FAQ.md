@@ -13,6 +13,7 @@ Gwen-Web FAQ
 - [Does Gwen work with web pages built on modern JavaScript frameworks?](#does-gwen-work-with-web-pages-built-on-modern-javascript-frameworks)
 - [Does Gwen have a package manager?](#does-gwen-have-a-package-manager)
 - [Can I run a headless browser?](#can-i-run-a-headless-browser)
+- [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -57,3 +58,6 @@ Yes, see [gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm/blob/master/REA
 ### Can I run a headless browser?
 Yes, set the following [headless setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebbrowserheadless) to true:
 - `gwen.web.browser.headless=true`
+
+### Can I run Gwen on Jenkins?
+Yes, see [running Gwen workspaces on Jenkins](https://gweninterpreter.wordpress.com/2018/02/06/running-gwen-workspaces-on-jenkins/)
