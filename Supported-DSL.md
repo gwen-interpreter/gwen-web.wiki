@@ -537,7 +537,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<step>` = the step to run for each record
 - **Notes:**
   - The accessible current record data includes:
-    - `record` = the current record number (1st is 1, 2nd is 2, and so on)
+    - `record.number` = the current record number (1st is 1, 2nd is 2, and so on)
     - `data[name]` = the data of an element in the current record, where name = name of record element
 ---
 ##### `I <modifiers> <click|right click|double click> <element>`
