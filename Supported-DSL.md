@@ -23,7 +23,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Checks that the page title matches or does not match a given expression.
   - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
-  - `match template` and `match template file` supported since v2.16.0, see: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
+  - `match template` and `match template file` supported since v2.16.0
+    - See: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
 ---
 ##### `the page title <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that the page title matches or does not match a bound attribute value
@@ -40,7 +41,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<element|attribute>` = the web element or bound attribute to check
   - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
-  - `match template` and `match template file` supported since v2.16.0, see: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
+  - `match template` and `match template file` supported since v2.16.0
+    - See: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
 ---
 ##### `<element|attribute> <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that the text value of an element matches or does not match a bound attribute.
@@ -51,7 +53,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Checks that the current URL in the browser matches or does not match a given expression.
   - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
-  - `match template` and `match template file` supported since v2.16.0, see: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
+  - `match template` and `match template file` supported since v2.16.0
+    - See: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
 ---
 ##### `the current URL <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that the current URL in the browser matches or does not match a bound attribute.
@@ -63,7 +66,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<text|value>` = use text to match selected option text, or value to match selection option value
   - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
-  - `match template` and `match template file` supported since v2.16.0, see: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
+  - `match template` and `match template file` supported since v2.16.0
+    - See: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
 ---
 ##### `<dropdown> <text|value> <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
 - Checks that a dropdown selection matches or does not match a bound attribute.
@@ -538,7 +542,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<path>` = the [JSON path](https://github.com/json-path/JsonPath/blob/master/README.md) or XPath extractor expression
   - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
-  - `match template` and `match template file` supported since v2.16.0, see: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
+  - `match template` and `match template file` supported since v2.16.0
+    - See: [template matching](https://github.com/gwen-interpreter/gwen/wiki/Template-Matching)
 ---
 #### *Since v2.8.0*
 ---
