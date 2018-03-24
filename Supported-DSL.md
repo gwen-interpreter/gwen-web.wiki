@@ -684,3 +684,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<delimiter>` = the delimiter used to separate the values in `<source>`
 - **Notes:**
   - The current entry number (starting at 1) is available as an implicit attribute named `<entry> number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+---
+#### *Since 2.16.0*
+---
+##### `I switch to the default content`
+- Switches from an iframe to the top (default content) window 
