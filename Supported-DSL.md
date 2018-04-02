@@ -689,3 +689,15 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I switch to the default content`
 - Switches from an iframe to the top (default content) window 
+#### *Since 2.17.0*
+---
+##### `I drag and drop <sourceElement> to <targetElement>`
+- Drags and drops a source element onto a target element
+  - `<sourceElement>` = the name of the source element (locator binding)
+  - `<targetElement>` = the name of the target element (locator binding)
+- Example:
+  ```
+  Given element A can be located by id "elem-a"
+    And element B can be located by id "elem-b"
+   Then I drag and drop element A to element B
+  ```
