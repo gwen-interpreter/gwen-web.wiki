@@ -477,7 +477,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `right clicked` supported since v2.8.0
   - `cleared` supported since v2.10.0
   - `double clicked` and `moved to` supported since v2.12.0
-  - `selected|deselected|typed|entered|tabbed` supported since 2.17.1
+  - `selected`, `deselected`, `typed`, `entered`, and `tabbed` supported since 2.17.1
 ---
 #### *Since v1.11.0*
 ---
