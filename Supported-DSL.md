@@ -371,13 +371,13 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `I <accept|dismiss> the <alert|confirmation> popup`
 - Accepts or dismisses an alert or confirmation popup box. Accept clicks OK and dismiss clicks Cancel. Cancel is only available in confirmation popups.
 ---
-##### `I switch to the child window`
+##### `I switch to the child <window|tab>`
 - Passes control over to the most recently opened child window (without closing the parent window).
 ---
-##### `I close the child window`
+##### `I close the child <window|tab>`
 - Closes the currently active child window and passes control back to the parent window.
 ---
-##### `I switch to the parent window`
+##### `I switch to the parent <window|tab>`
 - Passes control back to the parent window (without closing the currently active child window).
 ---
 ##### `the page title <should|should not> match json path "<expression>"`
@@ -466,7 +466,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 #### *Since v1.8.0*
 ---
-##### `<element> can be <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|cleared|moved to> by javascript "<javascript>"`
+##### `<element> can be <clicked|right clicked|double clicked|submitted|checked|ticked|unchecked|unticked|cleared|selected|deselected|typed|entered|tabbed|moved to> by javascript "<javascript>"`
 - Registers a javascript action on an element. When the action is performed, then the javascript will execute.
   - `<element>` = the web element to perform the action on (a web element binding)
   - `<javascript>` = a javascript expression or anonymous function that performs the desired action on the element (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings)).
@@ -477,6 +477,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `right clicked` supported since v2.8.0
   - `cleared` supported since v2.10.0
   - `double clicked` and `moved to` supported since v2.12.0
+  - `selected|deselected|typed|entered|tabbed` supported since 2.17.1
 ---
 #### *Since v1.11.0*
 ---
@@ -645,7 +646,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<step>` = the step to conditionally call
   - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
 ---
-##### `I update the <dbName> database by sql "<updateSmt>"`
+##### `I update the <dbName> database by sql "<updateStmt>"`
   - `<dbName>` = the name of database to execute the query on. This name is used to configure the database as follows:
     - The `GWEN_CLASSPATH` [environment variable](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
     - A `gwen.db.<dbName>.driver` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
