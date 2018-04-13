@@ -712,7 +712,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<element>` = the web element to append the value to
 ---
 ##### `I append <attribute> in <element>`
-- Appends the value bound to an attribute to the existing contents of a field (does not send Enter key afterwards).then sends the enter key to element).
+- Appends the value bound to an attribute to the existing contents of a field (does not send Enter key afterwards).
   - `<attribute>` = the name of the attribute containing the value to append
   - `<element>` = the web element to append the value into
 ---
