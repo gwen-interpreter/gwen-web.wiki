@@ -690,6 +690,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I switch to the default content`
 - Switches from an iframe to the top (default content) window 
+---
 #### *Since 2.17.0*
 ---
 ##### `I drag and drop <sourceElement> to <targetElement>`
@@ -702,3 +703,16 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     And element B can be located by id "elem-b"
    Then I drag and drop element A to element B
   ```
+---
+#### *Since 2.18.0*
+---
+##### `I append "<value>" in <element>`
+- Appends a value to the existing contents of a field (does not send Enter key afterwards).
+  - `<value>` = the value to append
+  - `<element>` = the web element to append the value to
+---
+##### `I append <attribute> in <element>`
+- Appends the value bound to an attribute to the existing contents of a field (does not send Enter key afterwards).then sends the enter key to element).
+  - `<attribute>` = the name of the attribute containing the value to append
+  - `<element>` = the web element to append the value into
+---
