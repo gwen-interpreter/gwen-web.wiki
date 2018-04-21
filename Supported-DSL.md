@@ -567,7 +567,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ---
 ##### `I send "<keys>" to <element>`
 - Sends a sequence of keys to an element (for emulating keyboard shortcuts).
-  - `<modifiers>` = '+' separated list of keys to send (e.g: CONTROL+C)
+  - `<modifiers>` = comma (',') separated list of keys to send (e.g: CONTROL+C)
   - `<element>` = the name of the element to send the keys to
 - **Notes:**
   - Keys can be any single keyboard character or any of the [key constants here](https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/Keys.html) (case for key constants does not have to match)
