@@ -257,7 +257,7 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 ##### `gwen.web.locator.wait.seconds`
 - Sets the maximum number of seconds that Gwen should wait for web elements to become available before timing out.
-  - Default is [`gwen.web.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebwaitseconds) or `10` seconds if no value is configured for that setting
+  - Default is [`gwen.web.wait.seconds`](#gwenwebwaitseconds) or `10` seconds if no value is configured for that setting
 
 ---
 
