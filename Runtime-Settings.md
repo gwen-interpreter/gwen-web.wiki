@@ -141,8 +141,9 @@ The following settings can be used to configure certain runtime aspects of the G
   - `false` to disable (default)
 ---
 ##### `gwen.web.wait.seconds`
-- Sets the maximum number of seconds that Gwen should wait for repeats and assertion conditions to be satisfied before timing out. This value is also used as the default for the [`gwen.web.wait.locator.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds) setting if it is not configured with a value.
+- Sets the maximum number of seconds that Gwen should wait for repeats and assertion conditions to be satisfied before timing out. 
   - Default is `10`
+*Note:* This value will also be used as the locator timeout (implicit web driver wait time) unless [`gwen.web.wait.locator.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds) is set to a different value.
 ---
 ##### `gwen.web.maximize`
 - Controls whether or not the web driver should maximize the browser window.
