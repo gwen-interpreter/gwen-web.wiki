@@ -141,7 +141,7 @@ The following settings can be used to configure certain runtime aspects of the G
   - `false` to disable (default)
 ---
 ##### `gwen.web.wait.seconds`
-- Sets the maximum number of seconds the web driver should wait for web elements to become available before timing out.
+- Sets the maximum number of seconds that Gwen should wait for repeats and assertion conditions to be satisfied before timing out. This value is also used as the default for the [gwen.web.wait.locator.seconds](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds) setting if it is not configured with a value.
   - Default is `10`
 ---
 ##### `gwen.web.maximize`
@@ -241,7 +241,6 @@ The following settings can be used to configure certain runtime aspects of the G
   - Chrome and Firefox currently supported
     - Requires latest web browser and associated web driver
 ---
----
 #### *Since v2.15.0*
 ---
 ##### `gwen.web.capability.<name>`
@@ -251,6 +250,13 @@ The following settings can be used to configure certain runtime aspects of the G
 - Example: 
   - `gwen.web.capability.ignoreZoomSetting=true`
     - Here `<name>` is 'ignoreZoomSetting' and the value is a Boolean type
+---
+#### *Since v2.19.0*
+---
+##### `gwen.web.locator.wait.seconds`
+- Sets the maximum number of seconds that Gwen should wait for web elements to become available before timing out.
+  - Default is [`gwen.web.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebwaitseconds) or `10` seconds if no value is configured for that setting
+
 ---
 
 ### Environment Variables
