@@ -716,7 +716,6 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<attribute>` = the name of the attribute containing the value to append
   - `<element>` = the web element to append the value into
 ---
----
 #### *Since 2.19.0*
 ---
 ##### `I insert a new line in <element>`
