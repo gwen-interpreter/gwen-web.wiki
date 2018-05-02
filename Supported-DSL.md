@@ -15,7 +15,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<url>` = the URL to navigate to (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>"`
-- Creates a web element locator binding.
+- Creates a web element locator binding. Timeout/implicit wait = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
   - `<element>` = name of web element
   - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
@@ -325,7 +325,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 #### *Since v1.1.0*
 ---
 ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container>`
-- Creates a web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining).
+- Creates a web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining). Locator timeout/implicit wait = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
   - `<element>` = name of web element
   - `<expression>` = the lookup expression
   - `<container>` = the container element (a frame, div, or other container element)
@@ -506,7 +506,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 #### *Since v2.4.0*
 ---
 ##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>"`
-- Repeats a given step for each web element in an iteration of elements. Nothing is performed if no elements are found.
+- Repeats a given step for each web element in an iteration of elements. Nothing is performed if no elements are found. Locator timeout/implicit wait = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
   - `<step>` = the step to repeat for each element
   - `<element>` = the name given to the current element in the iteration
   - `<expression>` = the lookup expression for the element iteration (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
@@ -515,7 +515,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 
 ---
 ##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container>`
-- Repeats a given step for each web element in an iteration of elements in a container. Nothing is performed if no elements are found.
+- Repeats a given step for each web element in an iteration of elements in a container. Nothing is performed if no elements are found. Timeout/implicit wait = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
   - `<step>` = the step to repeat for each element
   - `<element>` = the name given to the current element in the iteration
   - `<expression>` = the lookup expression for the element iteration
@@ -611,7 +611,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
       | ..           | ..             |
       | <locator N>  | <expression N> |
 ```
-- Creates multiple locator bindings for a web element. Each binding in the specified table will be tried in sequence until one of them is successful.
+- Creates multiple locator bindings for a web element. Each binding in the specified table will be tried in sequence until one of them is successful. Timeout/implicit wait = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds) for each binding.
   - `<element>` = name of web element
   - `<locator #>` = one of: `id`, `name`, `tag name`, `css selector`, `xpath`, `class name`, `link text`, `partial link text`, or `javascript`
   - `<expression #>` = the lookup expression
