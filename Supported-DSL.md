@@ -798,7 +798,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<expression #>` = the lookup expression
 - Example using three bindings:
   ```
-      Given the search field can be located by
+      Given the search field can be located with no wait by
             | id         | search        |
             | class name | .search-field |
             | name       | q             |
@@ -818,7 +818,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
 - Example using three bindings:
   ```
-      Given the search field can be located by
+      Given the search field can be located with 5 second timeout by
             | id         | search        |
             | class name | .search-field |
             | name       | q             |
