@@ -258,8 +258,13 @@ The following settings can be used to configure certain runtime aspects of the G
 ##### `gwen.web.locator.wait.seconds`
 - Sets the maximum number of seconds that Gwen should wait for web elements to become available before timing out.
   - Default is [`gwen.web.wait.seconds`](#gwenwebwaitseconds) or `10` seconds if no value is configured for that setting
-
 ---
+##### `gwen.web.implicit.js.locators`
+- Determines whether or not Gwen should implicitly convert all locators to JavaScript for greater reliability with web pages that dynamically display or render elements and manipulate the DOM. See [Implicit JavaScript Locators](https://github.com/gwen-interpreter/gwen-web/wiki/Implicit-JavaScript-Locators) for more info.
+  - `true` to enable
+  - `false` to disable (default)
+---
+https://github.com/gwen-interpreter/gwen-web/wiki/
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
