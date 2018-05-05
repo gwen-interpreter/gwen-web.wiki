@@ -1,5 +1,7 @@
+[![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+
 Implicit JavaScript Locators
-----------------------------
+============================
 
 As of gwen-web-2.19.0, Gwen you can use the [`gwen.web.implicit.js.locators`](Runtime-Settings#gwenwebimplicitjslocators) setting to enable Gwen to implicitly convert all locator bindings to JavaScript equivalents and force all elements to be located by executing javascript on the page instead of looking them up using standard web driver locator mechanism. Enabling this is useful when dealing with web sites that dynamically render or change the visibility of elements on pages or manipulate the DOM. Value values are:
   - `false` to disable (default)
