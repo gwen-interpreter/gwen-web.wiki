@@ -273,7 +273,7 @@ The following settings can be used to configure certain runtime aspects of the G
   - `true` to enable
   - `false` to disable (default)
 ---
-#### *Since v1.20.0*
+#### *Since v2.20.0*
 ---
 ##### `gwen.web.firefox.prefs`
 - Comma separated list of [firefox preferences](http://kb.mozillazine.org/About:config_entries) (name=value pairs)
