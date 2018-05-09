@@ -226,7 +226,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Sets a desired chrome preference on the underlying web driver. Only preferences that accept values of type `String`, `Integer`, or `Boolean` are supported.
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
-  - `gwen.web.chrome.pref.download.default_directory=path/to/dir`
+  - `gwen.web.chrome.pref.download.default_directory = path/to/dir`
     - Here `<name>` is `download.default_directory` and the value is a destination folder path string
 ---
 
@@ -259,7 +259,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Sets a desired web capability on the underlying web driver. Some of these are browser specific. If you set a capability that is not support for the browser you are targeting, then it will have no effect and be ignored. Only capabilities that accept values of type `String`, `Integer`, or `Boolean` are supported.
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
-  - `gwen.web.capability.ignoreZoomSetting=true`
+  - `gwen.web.capability.ignoreZoomSetting = true`
     - Here `<name>` is `ignoreZoomSetting` and the value is a Boolean type
 ---
 #### *Since v2.19.0*
@@ -283,7 +283,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Sets a desired firefox preference on the underlying web driver. Only preferences that accept values of type `String`, `Integer`, or `Boolean` are supported.
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
-  - `gwen.web.firefox.pref.browser.download.defaultFolder=path/to/dir`
+  - `gwen.web.firefox.pref.browser.download.defaultFolder = path/to/dir`
     - Here `<name>` is `browser.download.defaultFolder` and the value is a destination folder path string
 ---
 
