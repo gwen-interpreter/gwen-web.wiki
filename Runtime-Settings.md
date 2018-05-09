@@ -219,7 +219,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v1.10.0*
 ---
 ##### `gwen.web.chrome.prefs`
-- Comma separted list of [chrome preferences](https://sites.google.com/a/chromium.org/chromedriver/capabilities)
+- Comma separated list of [chrome preferences](https://chromium.googlesource.com/chromium/src/+/master/chrome/common/pref_names.cc) (name=value pairs)
 ---
 #### *Since v2.4.0*
 ---
@@ -264,7 +264,11 @@ The following settings can be used to configure certain runtime aspects of the G
   - `true` to enable
   - `false` to disable (default)
 ---
-https://github.com/gwen-interpreter/gwen-web/wiki/
+#### *Since v1.20.0*
+---
+##### `gwen.web.firefox.prefs`
+- Comma separated list of [firefox preferences](http://kb.mozillazine.org/About:config_entries) (name=value pairs)
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
