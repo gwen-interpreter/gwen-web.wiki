@@ -227,7 +227,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
   - `gwen.web.chrome.pref.download.default_directory=path/to/dir`
-    - Here `<name>` is 'download.default_directory' and the value is a destination folder path string
+    - Here `<name>` is `download.default_directory` and the value is a destination folder path string
 ---
 
 #### *Since v2.4.0*
@@ -260,7 +260,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
   - `gwen.web.capability.ignoreZoomSetting=true`
-    - Here `<name>` is 'ignoreZoomSetting' and the value is a Boolean type
+    - Here `<name>` is `ignoreZoomSetting` and the value is a Boolean type
 ---
 #### *Since v2.19.0*
 ---
@@ -284,7 +284,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
   - `gwen.web.firefox.pref.browser.download.defaultFolder=path/to/dir`
-    - Here `<name>` is 'browser.download.defaultFolder' and the value is a destination folder path string
+    - Here `<name>` is `browser.download.defaultFolder` and the value is a destination folder path string
 ---
 
 
