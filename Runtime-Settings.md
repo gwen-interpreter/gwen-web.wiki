@@ -222,7 +222,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Comma separated list of [chrome preferences](https://chromium.googlesource.com/chromium/src/+/master/chrome/common/pref_names.cc) (name=value pairs)
 ---
 ##### `gwen.web.chrome.pref.<name>`
-- Where `<name>` is a [chrome preference key](https://chromium.googlesource.com/chromium/src/+/master/chrome/common/pref_names.cc)
+- Where `<name>` is a [chrome preference name](https://chromium.googlesource.com/chromium/src/+/master/chrome/common/pref_names.cc)
 - Sets a desired chrome preference on the underlying web driver. Only preferences that accept values of type `String`, `Integer`, or `Boolean` are supported.
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
@@ -279,7 +279,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Comma separated list of [firefox preferences](http://kb.mozillazine.org/About:config_entries) (name=value pairs)
 ---
 ##### `gwen.web.firefox.pref.<name>`
-- Where `<name>` is a [firefox preference key](http://kb.mozillazine.org/About:config_entries)
+- Where `<name>` is a [firefox preference name](http://kb.mozillazine.org/About:config_entries)
 - Sets a desired firefox preference on the underlying web driver. Only preferences that accept values of type `String`, `Integer`, or `Boolean` are supported.
 - Each setting is a new entry with a different `<name>` (you can configure as many as you need)
 - Example: 
