@@ -140,7 +140,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<element>` = name of web element to scroll to
 ---
 ##### `my <name> <property|setting> <is|will be> "<value>"`
-- Sets a [Gwen runtime setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings) value. See also: [resetting](#i-reset-my-name-propertysetting).
+- Sets a [Gwen runtime setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings) value.
   - `<name>` = the name of the Gwen setting to set
   - `<value>` = the value to set
 - **Notes:**
@@ -148,6 +148,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
     - This supports different settings for different features in the case of parallel execution.
     - Settings loaded from properties files and system properties at startup time are not replaced, but can be overridden with values set here.
     - Setting arbitrary system properties (that is: non Gwen settings that do not start with `gwen.`) is not supported.
+    - See also: [`I reset my <name> property|setting`](#i-reset-my-name-propertysetting)
   - Prior to gwen-web version *2.21.0*, this DSL stored all values as JVM-global system properties and caution was advised because race conditions could occur if multiple features changed the same system property. 
 ---
 ##### `<attribute> <is|will be> defined by javascript "<expression>"`
