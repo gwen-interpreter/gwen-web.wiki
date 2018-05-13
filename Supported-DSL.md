@@ -144,11 +144,11 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<name>` = the name of the Gwen setting to set
   - `<value>` = the value to set
 - **Notes:**
-  - As of gwen-web version *2.20.2*, this DSL stores all values as thread local settings (instead of system properties).
+  - As of gwen-web version *2.21.0*, this DSL stores all values as thread local settings (instead of system properties).
     - This supports different settings for different features in the case of parallel execution.
     - Settings loaded from properties files and system properties at startup time are not replaced, but can be overridden with values set here.
     - This DSL should not be used to set arbitrary system properties (that is: non Gwen settings properties that do not start with `gwen.`).
-  - Prior to gwen-web version *2.20.2*, this DSL stored all values as JVM-global system properties and caution was advised because race conditions could occur if multiple features changed the same system property. 
+  - Prior to gwen-web version *2.21.0*, this DSL stored all values as JVM-global system properties and caution was advised because race conditions could occur if multiple features changed the same system property. 
 ---
 ##### `<attribute> <is|will be> defined by javascript "<expression>"`
 - Binds a JavaScript expression to a named attribute. The evaluation of the script will occur when the attribute is referenced at runtime.
