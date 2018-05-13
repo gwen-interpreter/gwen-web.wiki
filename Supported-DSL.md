@@ -140,7 +140,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<element>` = name of web element to scroll to
 ---
 ##### `my <name> <property|setting> <is|will be> "<value>"`
-- Sets a [Gwen runtime setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings) value.
+- Sets a [Gwen runtime setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings) value. See also: [resetting](#i-reset-my-name-propertysetting).
   - `<name>` = the name of the Gwen setting to set
   - `<value>` = the value to set
 - **Notes:**
