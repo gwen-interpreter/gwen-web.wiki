@@ -140,14 +140,15 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
   - `<element>` = name of web element to scroll to
 ---
 ##### `my <name> <property|setting> <is|will be> "<value>"`
-- Binds a given value to a system property.
-  - `<name>` = the name of the system property to set
-  - `<value>` = the value to set (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+- Sets a [Gwen runtime setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) value.
+  - `<name>` = the name of the Gwen setting to set
+  - `<value>` = the value to set
 - **Notes:**
-  - Use with caution
-  - System properties and settings are shared and global at JVM level 
-  - Avoid using in [parallel mode](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution). Race conditions may occur if multiple features change the same property.
-  - Avoid overriding Gwen [runtime settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings). Settings changes will persist across features unless explicitly restored by features that change them.
+  - As of gwen-web version *2.20.2*, this DSL stores all values as thread local Gwen settings (not system properties).
+    - This supports different settings for different features in the case of parallel execution.
+    - Settings loaded from properties files and system properties at startup time are not replaced, but can be overridden with values set here.
+    - This DSL should not be used to set arbitrary system properties (that is: non Gwen properties that do not start with `gwen.`).
+  - Prior to gwen-web version *2.20.2*, this DSL stored all values as JVM-global system properties and caution was advised because race conditions could occur if multiple features changed the same system property. 
 ---
 ##### `<attribute> <is|will be> defined by javascript "<expression>"`
 - Binds a JavaScript expression to a named attribute. The evaluation of the script will occur when the attribute is referenced at runtime.
