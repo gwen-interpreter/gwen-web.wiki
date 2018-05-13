@@ -825,3 +825,9 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
             | name       | q             |
   ```
 ---
+#### *Since 2.21.0*
+---
+##### `I reset my <name> <property|setting>`
+- Resets (clears) a [previously set](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL#my-name-propertysetting-iswill-be-value) thread-local [Gwen runtime setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings) to it's previous value before it was overridden (or to no value if it did not previously have a value). Only Gwen settings that start with `gwen.` can be reset.
+  - `<name>` = the name of the Gwen setting to reset
+---
