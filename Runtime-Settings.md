@@ -289,7 +289,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.22.0*
 ---
 ##### `gwen.web.implicit.element.focus`
-- Determines whether or not Gwen should put the focus on elements before performing operations on them. It may help to disable this setting (set it to `false`) in parallel execution mode where multiple browser sessions are executing at the same  time and contending for focus.
+- Determines whether or not Gwen should put the focus on elements before performing operations on them. It may help to disable this setting (set it to `false`) in [parallel execution mode](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution) where multiple browser sessions are executing at the same  time and contending for focus.
   - `true` to enable (default)
   - `false` to disable
 ---
