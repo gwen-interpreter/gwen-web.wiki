@@ -286,7 +286,13 @@ The following settings can be used to configure certain runtime aspects of the G
   - `gwen.web.firefox.pref.browser.download.defaultFolder = path/to/dir`
     - Here `<name>` is `browser.download.defaultFolder` and the value is a destination folder path string
 ---
-
+#### *Since v2.22.0*
+---
+##### `gwen.web.implicit.element.focus`
+- Determines whether or not Gwen should put the focus on elements before performing operations on them.
+  - `true` to enable (default)
+  - `false` to disable
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
