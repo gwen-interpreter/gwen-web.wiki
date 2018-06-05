@@ -214,7 +214,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v1.8.0*
 ---
 ##### `gwen.web.chrome.args`
-- Comma separated list of [chrome arguments]((https://peter.sh/experiments/chromium-command-line-switches/)) to pass the web driver.
+- Comma separated list of [chrome arguments]((https://peter.sh/experiments/chromium-command-line-switches/)) to pass the web driver. See also [`gwen.web.chrome.args.<uniqueSuffix>`](#gwenwebchromeargsuniquesuffix)
 ---
 #### *Since v1.10.0*
 ---
@@ -292,6 +292,20 @@ The following settings can be used to configure certain runtime aspects of the G
 - Determines whether or not Gwen should put the focus on elements before performing operations on them. It may help to disable this setting (set it to `false`) in [parallel execution mode](https://github.com/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution) where multiple browser sessions are executing at the same  time and contending for focus.
   - `true` to enable (default)
   - `false` to disable
+---
+#### *Since v2.23.0*
+---
+##### `gwen.web.chrome.args.<uniqueSuffix>`
+- Sets the arguments to pass to the chrome driver.
+  - Where `<uniqueSuffix>` is an arbitrarily unique identifier
+  - For example, the following settings.. 
+  - ```
+    gwen.web.chrome.args.0=--ignore-certificate-errors
+    gwen.web.chrome.args.1=--window-size=1920,1080
+    ```
+    - ..will result in the following 2 arguments being passed to chrome driver:
+      - `--ignore-certificate-errors`
+      - `--window-size=1920,1080`
 ---
 
 ### Environment Variables
