@@ -214,7 +214,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v1.8.0*
 ---
 ##### `gwen.web.chrome.args`
-- Comma separated list of [chrome arguments]((https://peter.sh/experiments/chromium-command-line-switches/)) to pass the web driver. See also [`gwen.web.chrome.args.<uniqueSuffix>`](#gwenwebchromeargsuniquesuffix)
+- Comma separated list of [chrome arguments](https://peter.sh/experiments/chromium-command-line-switches/) to pass the web driver. See also [`gwen.web.chrome.args.<uniqueSuffix>`](#gwenwebchromeargsuniquesuffix)
 ---
 #### *Since v1.10.0*
 ---
@@ -296,7 +296,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.23.0*
 ---
 ##### `gwen.web.chrome.args.<uniqueSuffix>`
-- Sets the arguments to pass to the chrome driver.
+- Sets the [arguments](https://peter.sh/experiments/chromium-command-line-switches/) to pass to the chrome driver. 
   - Where `<uniqueSuffix>` is an arbitrarily unique identifier
   - For example, the following settings.. 
   - ```
