@@ -299,13 +299,13 @@ The following settings can be used to configure certain runtime aspects of the G
 - Sets the [arguments](https://peter.sh/experiments/chromium-command-line-switches/) to pass to the chrome driver. 
   - Where `<uniqueSuffix>` is an arbitrarily unique identifier
   - For example, the following settings.. 
-  - ```
+    ```
     gwen.web.chrome.args.0=--ignore-certificate-errors
     gwen.web.chrome.args.1=--window-size=1920,1080
     ```
-    - ..will result in the following 2 arguments being passed to chrome driver:
-      - `--ignore-certificate-errors`
-      - `--window-size=1920,1080`
+    ..will result in the following 2 arguments being passed to chrome driver:
+    - `--ignore-certificate-errors`
+    - `--window-size=1920,1080`
 ---
 
 ### Environment Variables
