@@ -832,3 +832,19 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 - Resets (clears) a [previously set](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL#my-name-propertysetting-iswill-be-value) thread-local [Gwen runtime setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-web-settings). Only Gwen settings that start with `gwen.` can be reset.
   - `<name>` = the name of the Gwen setting to reset
 ---
+#### *Since 2.24.0*
+---
+##### `the <alert|confirmation> popup message <should|should not> <be|contain|start with|end with|match regex|match xpath|match template|match template file> "<expression>"`
+- Checks that the alert or confirmation popup message matches or does not match a given expression.
+  - `<expression>` = the expression to match against (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+##### `the <alert|confirmation> popup message <should|should not> <be|contain|start with|end with|match regex|match xpath> <attribute>`
+- Checks that the alert or confirmation popup message matches or does not match a bound attribute value
+  - `<attribute>` = the attribute to match against
+---
+##### `I capture the <alert|confirmation> popup message as <attribute>`
+- Captures the alert or confirmation popup message and binds it to a named attribute.
+  - `<attribute>` = the name of the attribute to bind the popup message to
+---
+##### `I capture the <alert|confirmation> popup message`
+- Captures the alert or confirmation popup message and binds it to an attribute named `the <alert|confirmation> popup message`.
+---
