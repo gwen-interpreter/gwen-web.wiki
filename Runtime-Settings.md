@@ -130,7 +130,7 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 ##### `gwen.web.browser`
 - Configures the browser that Gwen will use.
-  - Valid values include: `firefox` (default), `chrome`, `ie`, `safari`
+  - Valid values include: `firefox` (default), `chrome`, `IE`, `safari`
 ---
 ##### `gwen.web.useragent`
 - Sets the user agent header in the browser to the literal string value assigned.
