@@ -173,6 +173,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - If set, allows gwen-web to connect to a remote selenium service at the specified URL.
   - To use selenium grid server: `http://host:port/wd/hub`
   - To use sauce labs: `http://:@ondemand.saucelabs.com:80/wd/hub`
+  - To use BrowserStack: `https://username:accessKey@hub-cloud.browserstack.com/wd/hub`
 ---
 ##### `gwen.web.accept.untrusted.certs`
 - Controls whether or not the web driver should accept untrusted (self signed) SSL certificates.
@@ -335,12 +336,13 @@ The format of the saucelabs remote webdriver is as follows:
 http://<saucelabsusername>:<saucelabsapikey>@ondemand.saucelabs.com:80/wd/hub
 ```
 
-
 As an example, using a fictitious account on saucelabs:
 ```
 gwen.web.remote.url = 
   http://thisIsMySauceUsername:35945f7d-8880-4685-ce89-c8c8c830c88f@ondemand.saucelabs.com:80/wd/hub
 ```
+
+See also: [Running Gwen on BrowserStack](https://gweninterpreter.wordpress.com/2018/06/16/running-gwen-on-browserstack/)
 
 ### Logging settings
 
