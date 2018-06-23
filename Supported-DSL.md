@@ -848,3 +848,8 @@ Gwen evaluates steps by matching them against the DSL described here. Each Gherk
 ##### `I capture the <alert|confirmation> popup message`
 - Captures the alert or confirmation popup message and binds it to an attribute named `the <alert|confirmation> popup message`.
 ---
+#### *Since 2.25.0*
+---
+##### `I wait until <element> <is|is not> <displayed|hidden|checked|ticked|unchecked|unticked|enabled|disabled>`
+- Waits for an element to transition to a given state
+  - `<element>` = the web element to wait on
