@@ -18,7 +18,7 @@ A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [
 * [REPL console](/gwen-interpreter/gwen/wiki/REPL-Console) allows verifying before running
 * Cross browser support
 * Remote web driver support
-* Screenshot capture and slideshow playback
+* [Screenshot capture and slideshow playback](https://github.com/gwen-interpreter/gwen-web/wiki/Screenshot-Capture-and-Slideshows)
 * [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#changing-the-selenium-version) implementation
 * [Locator Chaining](/gwen-interpreter/gwen-web/wiki/Locator-Chaining)
 * [Headless Browser Execution](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebbrowserheadless)
