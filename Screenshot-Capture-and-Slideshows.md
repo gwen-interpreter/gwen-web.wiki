@@ -4,7 +4,7 @@ Screenshot Capture and Slideshows
 =================================
 Gwen can capture screenshots and generate slideshows in reports to create the illusion of video capture.
 
-To get the slideshow in your report, you must first enable screen capture by setting the following property (in your `[gwen.properties](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-properties)` file):
+To get the slideshow in your report, you must first enable screen capture by setting the following property (in your [`gwen.properties`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwen-properties) file):
 
 ```
 gwen.web.capture.screenshots=true
