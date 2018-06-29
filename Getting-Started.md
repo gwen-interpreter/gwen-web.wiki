@@ -3,17 +3,12 @@
 Get Started with Gwen
 =====================
 
-Install Gwen
-------------
+Install
+-------
 
 Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) gwen-web.
 
-Read our Blog and Articles
----------------------------
-
-We encourage you to read our [blog posts and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there to get a good understanding of how Gwen works and can be used. Alternatively, you can have a quick play by following the instructions that follow.
-
-Have a Quick Play
+Run Some Examples
 -----------------
 
 ### Flood IO Challenge
@@ -61,4 +56,9 @@ Mac:
 ```
 
 Gwen will start and complete the floodio challenge.
+
+Read our Blog and Articles
+---------------------------
+
+We encourage you to read our [blog posts and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there to get a good understanding of how Gwen works and can be used. 
 
