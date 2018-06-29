@@ -3,8 +3,8 @@
 Get Started with Gwen
 =====================
 
-Prerequisites
--------------
+Install Gwen
+------------
 
 Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) gwen-web.
 
