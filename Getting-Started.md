@@ -11,11 +11,26 @@ Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installa
 Run Some Examples
 -----------------
 
+We have included some example feature and a meta files allowing you to see Gwen in action 
+whilst it automates a Google search and a script challenge.
+
+### Google search
+
+The Google search feature performs a simple query on Google and clicks the first result that comes and then checks the URL contents. To run this example, open a command prompt and navigate to your Gwen installation directory and run the following command:
+
+Linux/Mac:
+```
+./gwen -b features/google
+```
+
+Windows:
+```
+gwen -b features\google
+```
+
 ### Flood IO Challenge
 
-We have included a feature and a meta file allowing you to see Gwen in action 
-whilst it automates the [Flood IO script challenge](https://challengers.flood.io/start).
-The flood io challenge will put any automation script through a series of 
+The [Flood IO challenge](https://challengers.flood.io/start) will put any automation script through a series of 
 tasks to determine its capabilities.  From clicking buttons, selecting 
 dropdowns, calculating maximum radio option and finally to its ability to 
 wait for an ajax call and copy text from one dom element to another.
@@ -33,13 +48,14 @@ Now open a command prompt and navigate to your Gwen installation directory
 
 Issue the following command if you are using Firefox or Chrome. This will execute the entire feature, including the setting of the robot header mentioned above.
 
+Linux/Mac:
+```
+./gwen -b features/floodio
+```
+
 Windows:
 ```
 gwen -b features\floodio
-```
-Mac:
-```
-./gwen -b features/floodio
 ```
 
 Otherwise, if you are using Safari or IE, then you will need to issue the 
