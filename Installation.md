@@ -25,7 +25,7 @@ A [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspa
 - Open a terminal session in extracted directory
 - Run the following command(s) to install:
   - Mac/Linux:
-    - `chmod -R u+x .`
+    - `chmod -R u+x gwen*`
     - `./gwen -b`
   - Windows:
     - `gwen -b`
@@ -52,7 +52,7 @@ Perform the following to manually download and install the latest binary build:
 1. Download the gwen-web zip file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
 2. Extract the zip to a desired location on your local drive. This will create a `gwen-web-[version]` folder in your unpacked location
    - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make it executable:
-     - `chmod -R u+x .`
+     - `chmod -R u+x gwen*`
 3. Download and install the latest [Java (JRE)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) if you do not already have it installed.
    - You can verify that you have an installation by opening a command prompt and typing `java -version`.
      - gwen-web v2.x will require Java 8
