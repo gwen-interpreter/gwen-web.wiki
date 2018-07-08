@@ -16,7 +16,7 @@ whilst it automates a Google search and a script challenge.
 
 ### Google search
 
-The Google search feature performs a simple query on Google and clicks the first result that comes and then checks the URL contents. To run this example, open a command prompt and navigate to your Gwen installation directory and run the following command:
+The Google search feature performs a simple query on Google, clicks the first result that is returned, and then checks the URL of the page that is loaded. To run this example, open a command prompt and navigate to your Gwen installation directory and run the following command:
 
 Linux/Mac:
 ```
