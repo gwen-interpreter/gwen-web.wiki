@@ -25,6 +25,7 @@ A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [
 * [Gwen Workspaces](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/) for easy and consistent Gwen installation, configuration and execution on any workstation or build server.
 * [Locator level timeouts](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Level-Timeouts)
 * [Implicit JavaScript Locators](https://github.com/gwen-interpreter/gwen-web/wiki/Implicit-JavaScript-Locators)
+* [Synchronized StepDef execution](https://github.com/gwen-interpreter/gwen-web/wiki/Synchronized-StepDefs)
 
 ## Resources
 
