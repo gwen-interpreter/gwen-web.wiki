@@ -308,6 +308,12 @@ The following settings can be used to configure certain runtime aspects of the G
     - `--ignore-certificate-errors`
     - `--window-size=1920,1080`
 ---
+#### *Since v2.27.0*
+---
+##### `gwen.web.browser.size`
+- Sets the size of the browser window. Format is `width x height`. This setting is only applicable if [`gwen.web.maximize`](#gwenwebmaximize) is `false` or not set.
+  - Example: `1200x800` for height 1200 and width 200.
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
