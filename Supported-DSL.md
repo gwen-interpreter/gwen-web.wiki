@@ -728,13 +728,15 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<element>` = name of web element
   - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
-  - `no timeout` supported in addition to `no wait` since v2.28.0
+  - `wait` interchangeable with `no timeout` since v2.28.0
 ---
-##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" with <timeoutPeriod> second timeout`
+##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" with <timeoutPeriod> second <wait|timeout>`
 - Creates a web element locator binding with specified timeout (location attempt will return when element is found or once timeout period has lapsed).
   - `<element>` = name of web element
   - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
   - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
+- **Notes:**
+  - `wait` interchangeable with `timeout` since v2.28.0
 ---
 ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container> with no <wait|timeout>`
 - Creates a web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining) with no wait or timeout (location attempt will immediately return).
@@ -743,16 +745,17 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<container>` = the container element (a frame, div, or other container element)
 - **Notes:**
   - If using `javascript` locator, you can reference the container element as `containerElem` in `<expression>
-  - `no wait` supported in addition to `no timeout` since v2.28.0
+  - `wait` interchangeable with `timeout` since v2.28.0
 ---
-##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container> with <timeoutPeriod> second timeout`
-- Creates a web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining) with specified timeout (location attempt will return when element is found or once timeout period has lapsed).
+##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container> with <timeoutPeriod> second <wait|timeout>`
+- Creates a web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining) with specified wait or timeout (location attempt will return when element is found or once timeout period has lapsed).
   - `<element>` = name of web element
   - `<expression>` = the lookup expression
   - `<container>` = the container element (a frame, div, or other container element)
   - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
 - **Notes:**
   - If using `javascript` locator, you can reference the container element as `containerElem` in `<expression>
+  - `wait` interchangeable with `timeout` since v2.28.0
 ---
 ##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" with no <wait|timeout>`
 - Repeats a given step for each web element in an iteration of elements with no wait or timeout (location attempt will immediately return). Nothing is performed if no elements are found.
@@ -761,9 +764,9 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<expression>` = the lookup expression for the element iteration (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
   - The current element number (starting at 1) is available as an implicit attribute named `<element> number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
-  - `no wait` supported in addition to `no timeout` since v2.28.0
+  - `wait` interchangeable with `timeout` since v2.28.0
 ---
-##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" with <timeoutPeriod> second timeout`
+##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" with <timeoutPeriod> second <wait|timeout>`
 - Repeats a given step for each web element in an iteration of elements with specified timeout (location attempt will return when element is found or once timeout period has lapsed). Nothing is performed if no elements are found.
   - `<step>` = the step to repeat for each element
   - `<element>` = the name given to the current element in the iteration
@@ -771,6 +774,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
 - **Notes:**
   - The current element number (starting at 1) is available as an implicit attribute named `<element> number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - `wait` interchangeable with `timeout` since v2.28.0
 ---
 ##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container> with no <wait|timeout>`
 - Repeats a given step for each web element in an iteration of elements in a container. Nothing is performed if no elements are found with no wait (location attempt will immediately return).
@@ -780,9 +784,9 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<container>` = the container element (a frame, div, or other container element)
 - **Notes:**
   - The current element number (starting at 1) is available as an implicit attribute named `<element> number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
-  - `no wait` supported in addition to `no timeout` since v2.28.0
+  - `wait` interchangeable with `timeout` since v2.28.0
 ---
-##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container> with <timeoutPeriod> second timeout`
+##### `<step> for each <element> located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" in <container> with <timeoutPeriod> second <wait|timeout>`
 - Repeats a given step for each web element in an iteration of elements in a container. Nothing is performed if no elements are found with specified timeout (location attempt will return when element is found or once timeout period has lapsed).
   - `<step>` = the step to repeat for each element
   - `<element>` = the name given to the current element in the iteration
@@ -791,6 +795,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
 - **Notes:**
   - The current element number (starting at 1) is available as an implicit attribute named `<element> number` and can be accessed by reference or [interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation).
+  - `wait` interchangeable with `timeout` since v2.28.0
 ---
 ##### `<element> can be located with no <wait|timeout> by`
 ```
@@ -804,7 +809,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<locator #>` = one of: `id`, `name`, `tag name`, `css selector`, `xpath`, `class name`, `link text`, `partial link text`, or `javascript`
   - `<expression #>` = the lookup expression
 - **Notes:**
-  - `no timeout` supported in addition to `no wait` since v2.28.0
+  - `wait` interchangeable with `no timeout` since v2.28.0
 - Example using three bindings:
   ```
       Given the search field can be located with no wait by
@@ -860,3 +865,114 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ##### `I wait until <element> <is|is not> <displayed|hidden|checked|ticked|unchecked|unticked|enabled|disabled>`
 - Waits for an element to transition to a given state
   - `<element>` = the web element to wait on
+---
+#### *Since 2.28.0*
+---
+##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" at index <index>`
+- Creates an indexed web element locator binding. Timeout = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
+  - `<element>` = name of web element
+  - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+  - `<index>` = the index of the element to locate in array returned by `<expression>`
+---
+##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" at index <index> in <container>`
+- Creates an indexed web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining). Timeout = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
+  - `<element>` = name of web element
+  - `<expression>` = the lookup expression
+  - `<index>` = the index of the element to locate in array returned by `<expression>`
+  - `<container>` = the container element (a frame, div, or other container element)
+- **Notes:**
+  - If using `javascript` locator, you can reference the container element as `containerElem` in `<expression>`
+---
+---
+##### `<element> can be located at index <index> by`
+```
+      | <locator 1>  | <expression 1> |
+      | <locator 2>  | <expression 2> |
+      | ..           | ..             |
+      | <locator N>  | <expression N> |
+```
+- Creates multiple indexed locator bindings for a web element. Each binding in the specified table will be tried in sequence until one of them is successful. Timeout = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds) for each binding.
+  - `<element>` = name of web element
+  - `<locator #>` = one of: `id`, `name`, `tag name`, `css selector`, `xpath`, `class name`, `link text`, `partial link text`, or `javascript`
+  - `<expression #>` = the lookup expression
+  - `<index>` = the index of the element to locate in array returned by `<expression #>`
+- Example using three bindings:
+  ```
+      Given the search field can be located at index 0 by
+            | id         | search        |
+            | class name | .search-field |
+            | name       | q             |
+  ```
+  ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" at index <index> with no <wait|timeout>`
+  - Creates an indexed web element locator binding with no wait or timeout (location attempt will immediately return).
+    - `<element>` = name of web element
+    - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+    - `<index>` = the index of the element to locate in array returned by `<expression>`
+  ---
+  ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" at index <index> with <timeoutPeriod> second <wait|timeout>`
+  - Creates an indexed web element locator binding with specified timeout (location attempt will return when element is found or once timeout period has lapsed).
+    - `<element>` = name of web element
+    - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
+    - `<index>` = the index of the element to locate in array returned by `<expression>`
+    - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
+  ---
+  ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" at index <index> in <container> with no <wait|timeout>`
+  - Creates an indexed web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining) with no wait or timeout (location attempt will immediately return).
+    - `<element>` = name of web element
+    - `<expression>` = the lookup expression
+    - `<index>` = the index of the element to locate in array returned by `<expression>`
+    - `<container>` = the container element (a frame, div, or other container element)
+  - **Notes:**
+    - If using `javascript` locator, you can reference the container element as `containerElem` in `<expression>
+  ---
+  ##### `<element> can be located by <id|name|tag name|css selector|xpath|class name|link text|partial link text|javascript> "<expression>" at index <index> in <container> with <timeoutPeriod> second <wait|timeout>`
+  - Creates an indexed web element locator binding inside another web element locator binding ~ [locator chaining](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Chaining) with specified timeout (location attempt will return when element is found or once timeout period has lapsed).
+    - `<element>` = name of web element
+    - `<expression>` = the lookup expression
+    - `<index>` = the index of the element to locate in array returned by `<expression>`
+    - `<container>` = the container element (a frame, div, or other container element)
+    - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
+  - **Notes:**
+    - If using `javascript` locator, you can reference the container element as `containerElem` in `<expression>
+  ---
+  ##### `<element> can be located at index <index> with no <wait|timeout> by`
+  ```
+        | <locator 1>  | <expression 1> |
+        | <locator 2>  | <expression 2> |
+        | ..           | ..             |
+        | <locator N>  | <expression N> |
+  ```
+  - Creates multiple indexed locator bindings for a web element. Each binding in the specified table will be tried in sequence until one of them is successful with no wait or timeout (location attempt will immediately return) for each binding.
+    - `<element>` = name of web element
+    - `<locator #>` = one of: `id`, `name`, `tag name`, `css selector`, `xpath`, `class name`, `link text`, `partial link text`, or `javascript`
+    - `<expression #>` = the lookup expression
+    - `<index>` = the index of the element to locate in array returned by `<expression #>`
+  - Example using three bindings:
+    ```
+        Given the search field can be located at index 0 with no wait by
+              | id         | search        |
+              | class name | .search-field |
+              | name       | q             |
+    ```
+  ---
+  ##### `<element> can be located at index <index> with <timeoutPeriod> second <wait|timeout> by`
+  ```
+        | <locator 1>  | <expression 1> |
+        | <locator 2>  | <expression 2> |
+        | ..           | ..             |
+        | <locator N>  | <expression N> |
+  ```
+  - Creates multiple indexed locator bindings for a web element. Each binding in the specified table will be tried in sequence until one of them is successful with specified timeout (location attempt will return when element is found or once timeout period has lapsed) for each binding.
+    - `<element>` = name of web element
+    - `<locator #>` = one of: `id`, `name`, `tag name`, `css selector`, `xpath`, `class name`, `link text`, `partial link text`, or `javascript`
+    - `<expression #>` = the lookup expression
+    - `<index>` = the index of the element to locate in array returned by `<expression #>`
+    - `<timeoutPeriod>` = the number of seconds to wait for element to be found before timing out
+  - Example using three bindings:
+    ```
+        Given the search field can be located at index 0 with 5 second timeout by
+              | id         | search        |
+              | class name | .search-field |
+              | name       | q             |
+    ```
+  ---
