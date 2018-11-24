@@ -16,6 +16,16 @@ For convenience, these settings can be stored in a `gwen.properties` file in you
   - `C:\Users\<your-username>\gwen.properties`
 - Or, see also: [What or where is my local home directory?](https://en.wikipedia.org/wiki/Home_directory)
 
+### Load order and precedence
+
+Setting are are loaded from properties in the following order of precedence:
+- System properties passed through `-D` Java command line option
+- `gwen.properties` file in root of user directory (user overrides)
+- Properties files passed into Gwen through the -p/--properties command line option
+  - These are loaded in the order provided so that later ones override earlier ones
+- `gwen.properties` file in working directory where Gwen is invoked (working defaults introduced in gwen-web v2.29.0)
+- `gwen.properties` file in `.gwen` folder of user home directory (global defaults introduced in gwen-web v2.29.0)
+
 Browser Settings
 ----------------
 
