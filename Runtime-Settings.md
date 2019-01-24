@@ -324,6 +324,14 @@ The following settings can be used to configure certain runtime aspects of the G
 - Sets the size of the browser window. Format is `width x height`. This setting is only applicable if [`gwen.web.maximize`](#gwenwebmaximize) is `false` or not set.
   - Example: `1200x800` for height 1200 and width 200.
 ---
+#### *Since v2.30.0*
+---
+##### `gwen.assertions.soft`
+- Determines whether or not failed assertions are treated as warnings that permit normal execution to continue instead of errors which otherwise halt normal execution.
+
+  - `true` to enable
+  - `false` to disable (default)
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
