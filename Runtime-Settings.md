@@ -327,8 +327,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.30.0*
 ---
 ##### `gwen.assertions.soft`
-- Determines whether or not failed assertions are treated as warnings that permit normal execution to continue instead of errors which otherwise halt normal execution.
-
+- Determines whether or not failed assertions are collected as warnings that permit execution to continue instead of failures that halt execution.
   - `true` to enable
   - `false` to disable (default)
 ---
