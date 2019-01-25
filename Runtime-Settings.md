@@ -326,10 +326,11 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 #### *Since v2.30.0*
 ---
-##### `gwen.assertions.soft`
-- Determines whether or not failed assertions are collected as sustained errors that permit execution to continue instead of hard failures that halt execution.
-  - `true` to enable
-  - `false` to disable (default)
+##### `gwen.assertion.mode`
+- Controls whether or not hard, soft or sustained assertions are enabled.
+  - `hard` to halt execution on first assertion error and report failure
+  - `soft` to collect all assertion errors and continue execution whilst reporting them as failures
+  - `sustained` to collect all assertion errors and continue execution without reporting them as failures
 ---
 
 ### Environment Variables
