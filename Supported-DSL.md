@@ -555,6 +555,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 - **Notes:**
   - The accessible current record data includes:
     - `record.number` = the current record number (1st is 1, 2nd is 2, and so on)
+    - `record.index` = the record index starting at 0 (available since gwen-web 2.30.1)
     - `data[name]` = the data of an element in the current record, where name = name of record element
 ---
 ##### `I <modifiers> <click|right click|double click> <element>`
