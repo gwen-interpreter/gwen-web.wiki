@@ -332,6 +332,13 @@ The following settings can be used to configure certain runtime aspects of the G
   - `soft` to collect all assertion errors and continue execution whilst reporting them as failures
   - `sustained` to collect all assertion errors and continue execution without reporting them as failures
 ---
+#### *Since v2.31.0*
+---
+##### `gwen.web.sendKeys.clearFirst`
+- Controls whether or not Gwen will clear text fields before sending keys to them.
+  - `true` to enable
+  - `false` to disable (default)
+---
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
