@@ -15,6 +15,7 @@ Gwen-Web FAQ
 - [Does Gwen have a package manager?](#does-gwen-have-a-package-manager)
 - [Can I run a headless browser?](#can-i-run-a-headless-browser)
 - [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
+- [Can I do visual testing?](#can-i-do-visual-testing)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -65,3 +66,6 @@ Yes, set the following [headless setting](https://github.com/gwen-interpreter/gw
 
 ### Can I run Gwen on Jenkins?
 Yes, see [running Gwen workspaces on Jenkins](https://gweninterpreter.wordpress.com/2018/02/06/running-gwen-workspaces-on-jenkins/)
+
+### Can I do visual testing?
+Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing).
