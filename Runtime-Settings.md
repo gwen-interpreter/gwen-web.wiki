@@ -342,7 +342,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.32.0*
 ---
 ##### `gwen.applitools.eyes.enabled`
-- Controls whether or not [visual testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing) with [AppliTools](https://applitools.com) is enabled or not. When disabled, visual testing steps will perform no operation and will be greyed out in [Gwen reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports).
+- Controls whether or not [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing) is enabled or not. When disabled, visual testing steps will perform no operation and will be greyed out in [Gwen reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports).
   - `true` to enable (default)
   - `false` to disable (default)
 ##### `gwen.applitools.eyes.batchName`
