@@ -3,4 +3,4 @@
 Visual Testing with AppliTools
 ==============================
 
-Coming soon, see [pull request](https://github.com/gwen-interpreter/gwen-web/pull/66).
+[Coming soon](https://github.com/gwen-interpreter/gwen-web/pull/66).
