@@ -346,9 +346,9 @@ The following settings can be used to configure certain runtime aspects of the G
   - `true` to enable (default)
   - `false` to disable (default)
 ##### `gwen.applitools.eyes.batchName`
-- Sets the batch name in [AppliTools](https://applitools.com) for [visual testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing) (default value is 'Gwen visual tests'). Each invocation of Gwen is a new batch.
+- Sets the batch name in [AppliTools for visual testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing) (default value is 'Gwen visual tests'). Each invocation of Gwen is a new batch.
 ##### `gwen.applitools.eyes.appName`
-- Sets the application name in [AppliTools](https://applitools.com) for [visual testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing). If not set then the name will be derived from the file path of the feature being executed. If the execution is in the [Gwen REPL](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console) console, then it will default to 'Gwen REPL'.
+- Sets the application name in [AppliTools for visual testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing). If not set then the name will be derived from the file path of the feature being executed. If the execution is in the [Gwen REPL](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console) console, then it will default to 'Gwen REPL'.
 ---
 
 ### Environment Variables
