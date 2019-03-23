@@ -884,7 +884,6 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 - **Notes:**
   - If using `javascript` locator, you can reference the container element as `containerElem` in `<expression>`
 ---
----
 ##### `<element> can be located at index <index> by`
 ```
       | <locator 1>  | <expression 1> |
@@ -976,4 +975,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
               | class name | .search-field |
               | name       | q             |
     ```
-  ---
+---
+#### *Since 2.32.0*
+---
+Visual testing DSL [Coming soon](https://github.com/gwen-interpreter/gwen-web/pull/66).
