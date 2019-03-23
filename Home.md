@@ -26,7 +26,7 @@ A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [
 * [Locator level timeouts](https://github.com/gwen-interpreter/gwen-web/wiki/Locator-Level-Timeouts)
 * [Implicit JavaScript Locators](https://github.com/gwen-interpreter/gwen-web/wiki/Implicit-JavaScript-Locators)
 * [Synchronized StepDef execution](https://github.com/gwen-interpreter/gwen/wiki/Synchronized-StepDefs)
-* [Visual Testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing) with [AppliTools](https://applitools.com)
+* [Visual Testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing)
 ## Resources
 
 * [Getting Started](/gwen-interpreter/gwen-web/wiki/Getting-Started)
