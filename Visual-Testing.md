@@ -8,12 +8,12 @@ Visual testing with [AppliTools](https://applitools.com/) is supported as of gwe
 AppliTools License Key
 -----------------------
 
-To use this feature, you must set the `APPLITOOLS_API_KEY` environment variable on your host to your AppliTools API key (visit https://applitools.com/ to purchase a license if you require one). Gwen will report an error if you attempt to use this feature without setting this key and you will not be able to perform any visual testing.
+To use this capability, you must set the `APPLITOOLS_API_KEY` environment variable on your host to your AppliTools API key (visit https://applitools.com/ to purchase a license if you require one). Gwen will report an error if you attempt to use this feature without setting this key and you will not be able to perform any visual testing.
 
 Gwen Visual Testing DSL
 -------------------------
 
-The following visual testing steps are available in Gwen:
+The following visual testing steps are available:
 
 [`I start visual test as "<name>"`](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL#i-start-visual-test-as-name)
 - Opens a new AppliTools Eyes session and starts a new test with the given name and current viewport size.
