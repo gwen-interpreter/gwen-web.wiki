@@ -39,23 +39,23 @@ The example below interacts with Applitools to perform a visual test consisting 
 
 Scenario: Add items in my Todo list
     Given I launch the Todo app
-      And I start visual test as "Todo items" in 600 x 600 viewport                  # start visual test
-      And I check viewport visual as "No Todo items" using STRICT match              # visual checkpoint 1
+      And I start visual test as "Todo items" in 600 x 600 viewport
+      And I check viewport visual as "No Todo items" using STRICT match
      When I add a "Walk the dog" item
       And I add a "Get the milk" item
      Then the number of active items should be "2"
-      And I check viewport visual as "Active Todo items" using STRICT match          # visual checkpoint 2
+      And I check viewport visual as "Active Todo items" using STRICT match
 
 Scenario: Complete one item
    When I tick the "Get the milk" item
      Then the number of active items should be "1"
-      And I check viewport visual as "One completed Todo item" using STRICT match    # visual checkpoint 3
+      And I check viewport visual as "One completed Todo item" using STRICT match
 
 Scenario: Complete another item
      When I tick the "Walk the dog" item
      Then the number of active items should be "0"
       And I check viewport visual as "All completed Todo items" using STRICT match
-      And the visual test should pass                                                # finish visual test
+      And the visual test should pass
 ```
 This example (taken from [here](https://github.com/gwen-interpreter/gwen-web/tree/AppliTools-Integration/features/visual/todo)) inlines the visual testing steps in the feature, but you could choose to externalise them to Gwen meta to keep your features clean if you wish.
 
