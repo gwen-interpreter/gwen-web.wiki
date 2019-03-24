@@ -3,7 +3,7 @@
 Visual Testing with AppliTools
 ==============================
 
-As of version gwen-web 2.32.0, Gwen supports visual testing with [AppliTools](https://applitools.com/).
+As of gwen-web version 2.32.0, Gwen supports visual testing with [AppliTools](https://applitools.com/).
 
 AppliTools License Key
 -----------------------
