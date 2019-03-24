@@ -978,4 +978,23 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ---
 #### *Since 2.32.0*
 ---
-Visual testing DSL [Coming soon](https://github.com/gwen-interpreter/gwen-web/pull/66).
+##### `I start visual test as "<name>"`
+- Starts a new [visual test](https://github.com/gwen-interpreter/gwen-web/wiki/Visual-Testing) session with the given name and current viewport size.
+  - `<name>` = the visual test name
+---
+##### `I start visual test as "<name>" in <width> x <height> viewport`
+- Starts a new [visual test](https://github.com/gwen-interpreter/gwen-web/wiki/Visual-Testing) session with the given name and viewport size.
+  - `<name>` = the visual test name
+  - `<width>` = the viewport width to set
+  - `<height>` = the viewport height to set
+---
+##### `I check <viewport|full page> visual as "<name>"`
+- Saves a [visual test](https://github.com/gwen-interpreter/gwen-web/wiki/Visual-Testing) checkpoint image of the current viewport or full page with the given name and default match level of `STRICT`.
+  - `<name>` = the visual checkpoint name
+---
+##### `I check <viewport|full page> visual as "<name>" using <LAYOUT|LAYOUT2|CONTENT|STRICT|EXACT|NONE> match`
+- Saves a [visual test](https://github.com/gwen-interpreter/gwen-web/wiki/Visual-Testing) checkpoint image of the current viewport or full page with the given name and match level
+  - `<name>` = the visual checkpoint name
+---
+##### `the visual test should pass`
+- Closes the [visual test](https://github.com/gwen-interpreter/gwen-web/wiki/Visual-Testing) session and captures the results of all checkpoint images. If the test fails an error is reported. In either case a link to the dashboard is logged to the console and displayed in generated reports next to this step.
