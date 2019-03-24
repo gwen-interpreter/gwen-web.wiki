@@ -13,7 +13,7 @@ To use this feature, you must set the `APPLITOOLS_API_KEY` environment variable 
 Gwen Visual Testing DSL
 -------------------------
 
-The following new DSLs are now available to Gwen:
+The following visual testing steps are available in Gwen:
 
 [`I start visual test as "<name>"`](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL#i-start-visual-test-as-name)
 - Opens a new AppliTools Eyes session and starts a new test with the given name and current viewport size.
