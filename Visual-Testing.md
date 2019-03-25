@@ -57,7 +57,7 @@ Scenario: Complete another item
       And I check viewport visual as "All completed Todo items" using STRICT match
       And the visual test should pass
 ```
-This example (taken from [here](https://github.com/gwen-interpreter/gwen-web/tree/AppliTools-Integration/features/visual/todo)) inlines the visual testing steps in the feature, but you could choose to externalise them to Gwen meta to keep your features clean if you wish.
+This example (taken from [here](https://github.com/gwen-interpreter/gwen-web/blob/master/features/visual/todo)) inlines the visual testing steps in the feature, but you could choose to externalise them to Gwen meta to keep your features clean if you wish.
 
 AppliTools Dashboard Links
 ---------------------------
