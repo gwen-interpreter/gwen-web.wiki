@@ -25,7 +25,7 @@ A [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspa
 - Open a terminal session in extracted directory
 - Run the following command(s) to install:
   - Mac/Linux:
-    - `chmod -R u+x gwen*`
+    - `chmod +x {,*/}gwen*`
     - `./gwen -b`
   - Windows:
     - `gwen -b`
