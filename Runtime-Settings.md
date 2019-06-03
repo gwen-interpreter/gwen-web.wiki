@@ -355,30 +355,30 @@ The following settings can be used to configure certain runtime aspects of the G
 
 ##### _Mobile emulation by device name_
 
-##### `gwen.web.chrome.mobile.device`
+##### `gwen.web.chrome.mobile.deviceName`
 - Sets the [mobile device name](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-a-Known-Mobile-Device) to emulate in Chrome browser
 
 ##### _Mobile emulation by device metrics_
 
 ##### `gwen.web.chrome.mobile.width`
-- Sets the [mobile device width](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+- Sets the [mobile device width](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.deviceName`](#gwenwebchromemobiledevicename).
   - integer value
 
 ##### `gwen.web.chrome.mobile.height`
-- Sets the [mobile device height](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+- Sets the [mobile device height](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.deviceName`](#gwenwebchromemobiledevicename).
   - integer value
 
 ##### `gwen.web.chrome.mobile.pixelRatio`
-- Sets the [mobile device pixel ratio](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+- Sets the [mobile device pixel ratio](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.deviceName`](#gwenwebchromemobiledevicename).
   - floating point decimal value
 
 ##### `gwen.web.chrome.mobile.touch`
-- Sets the [mobile device touch mode](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+- Sets the [mobile device touch mode](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.deviceName`](#gwenwebchromemobiledevicename).
   - `true` to enable (default)
   - `false` to disable
 
 ##### `gwen.web.chrome.mobile.userAgent`
-- Sets the [mobile device user agent](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+- Sets the [mobile device user agent](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.deviceName`](#gwenwebchromemobiledevicename).
   - string value
 
 ### Environment Variables
