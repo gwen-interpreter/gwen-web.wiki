@@ -16,6 +16,7 @@ Gwen-Web FAQ
 - [Can I run a headless browser?](#can-i-run-a-headless-browser)
 - [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
 - [Can I do visual testing?](#can-i-do-visual-testing)
+- [Can I emulate mobile devices in browser?](#can-i-emulate-mobile-devices-in-browser)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -69,3 +70,6 @@ Yes, see [running Gwen workspaces on Jenkins](https://gweninterpreter.wordpress.
 
 ### Can I do visual testing?
 Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing).
+
+### Can I emulate mobile devices in browser?
+See [mobile emulation settings for chrome](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#mobile-emulation-by-device-name).
