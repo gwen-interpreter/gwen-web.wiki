@@ -344,12 +344,42 @@ The following settings can be used to configure certain runtime aspects of the G
 ##### `gwen.applitools.eyes.enabled`
 - Controls whether or not [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing) is enabled or not. When disabled, visual testing steps will perform no operation and will be greyed out in [Gwen reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports).
   - `true` to enable (default)
-  - `false` to disable (default)
+  - `false` to disable
 ##### `gwen.applitools.eyes.batchName`
 - Sets the batch name in [AppliTools for visual testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing) (default value is 'Gwen visual tests'). Each invocation of Gwen is a new batch.
 ##### `gwen.applitools.eyes.appName`
 - Sets the application name in [AppliTools for visual testing](/gwen-interpreter/gwen-web/wiki/Visual-Testing). If not set then the name will be derived from the file path of the feature being executed. If the execution is in the [Gwen REPL](https://github.com/gwen-interpreter/gwen/wiki/REPL-Console) console, then it will default to 'Gwen REPL'.
 ---
+#### *Since v2.33.0*
+---
+
+##### _Mobile emulation by device name_
+
+##### `gwen.web.chrome.mobile.device`
+- Sets the [mobile device name](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-a-Known-Mobile-Device) to emulate in Chrome browser
+
+##### _Mobile emulation by device metrics_
+
+##### `gwen.web.chrome.mobile.width`
+- Sets the [mobile device width](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+  - integer value
+
+##### `gwen.web.chrome.mobile.height`
+- Sets the [mobile device height](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+  - integer value
+
+##### `gwen.web.chrome.mobile.pixelRatio`
+- Sets the [mobile device pixel ratio](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+  - floating point decimal value
+
+##### `gwen.web.chrome.mobile.touch`
+- Sets the [mobile device touch mode](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+  - `true` to enable (default)
+  - `false` to disable
+
+##### `gwen.web.chrome.mobile.userAgent`
+- Sets the [mobile device user agent](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Chrome browser. Cannot be used in conjunction with [`gwen.web.chrome.mobile.device`](#gwenwebchromemobiledevice).
+  - string value
 
 ### Environment Variables
 See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
