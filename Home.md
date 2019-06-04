@@ -27,7 +27,7 @@ A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [
 * [Implicit JavaScript Locators](https://github.com/gwen-interpreter/gwen-web/wiki/Implicit-JavaScript-Locators)
 * [Synchronized StepDef execution](https://github.com/gwen-interpreter/gwen/wiki/Synchronized-StepDefs)
 * [Visual Testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing)
-* [Mobile Emulation](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#mobile-emulation-by-device-name)
+* [Mobile Emulation](/gwen-interpreter/gwen-web/wiki/Mobile-Emulation)
 
 ## Resources
 
