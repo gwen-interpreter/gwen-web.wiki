@@ -72,4 +72,4 @@ Yes, see [running Gwen workspaces on Jenkins](https://gweninterpreter.wordpress.
 Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing).
 
 ### Can I emulate mobile devices in browser?
-See [mobile emulation](https://github.com/gwen-interpreter/gwen-web/wiki/Mobile-Emulation).
+Yes, see [mobile emulation](https://github.com/gwen-interpreter/gwen-web/wiki/Mobile-Emulation).
