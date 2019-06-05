@@ -353,6 +353,8 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.33.0*
 ---
 
+#### [Mobile emulation](/gwen-interpreter/gwen-web/wiki/Mobile-Emulation)
+
 ##### _Mobile emulation by device name_
 
 ##### `gwen.web.chrome.mobile.deviceName`
