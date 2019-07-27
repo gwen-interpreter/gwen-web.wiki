@@ -47,7 +47,7 @@ Perform the following to manually download and install the latest binary build:
    - You can verify that you have an installation by opening a command prompt and typing `java -version`.
      - gwen-web v2.x will require Java 8
      - gwen-web v1.x will require Java 7+ 
-4. Configure your target browser and web driver as described in [runtime settings](Runtime-Settings) 
+4. Configure your target browser as described in [runtime settings](Runtime-Settings) 
 5. [Start using Gwen](Getting-Started)
 
 ## Automatic Install through Maven
