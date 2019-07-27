@@ -48,35 +48,7 @@ Perform the following to manually download and install the latest binary build:
      - gwen-web v2.x will require Java 8
      - gwen-web v1.x will require Java 7+ 
 4. Configure your target browser and web driver as described in [runtime settings](Runtime-Settings) 
-5. You are now ready to [start using Gwen](Getting-Started)
-  - Open a command prompt to your extracted `gwen-web-[version]` folder and type the following command to launch Gwen:
-    - Windows: `gwen`
-    - Unix: `./gwen`
-  - The REPL console will start.
-```console 
-   __ ___      _____ _ __     _    
-  / _` \ \ /\ / / _ \ '_ \   { \," 
- | (_| |\ V  V /  __/ | | | {_`/   
-  \__, | \_/\_/ \___|_| |_|   `    
-  |___/                            
-                                   
-Welcome to gwen-web v[version]
-
-INFO - Initialising environment context
-INFO - WebEnvContext initialised
-INFO - gwen-web.sh 
-
-REPL Console
-
-Enter steps to evaluate or type exit to quit..
-
-gwen>
-```
-Type `exit` at the gwen prompt to quit.
-
-### Next Steps
-
-- [Get started with Gwen](Getting-Started)
+5. [Start using Gwen](Getting-Started)
 
 ## Automatic Install through Maven
 
