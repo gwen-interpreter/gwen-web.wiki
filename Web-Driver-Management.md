@@ -1,0 +1,56 @@
+[![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
+
+Automatic Web Driver Management
+===============================
+
+As of gwen-web v2.34.0, Gwen uses the following embedded web driver manager to seamlessly download and manage native web driver binaries for you:
+- [WebDriverManager](https://github.com/bonigarcia/webdrivermanager)
+
+This manager will auto-detect your current browser version and download and configure the latest web driver binary that is compatible with that browser. So you don't need to do a thing.
+
+### Custom Manager Configurations
+
+If you wish to have more control over driver versions or other aspects of this process, you can configure explicit `wdm.*` configuration options in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) file. See the [WebDriverManager documentation](https://github.com/bonigarcia/webdrivermanager#webdrivermanager-api) for information about these options.
+
+For example, to have the manager download a specific version of a chrome driver:
+```
+wdm.chromeDriverVersion=<your desired chrome driver version>
+```
+Manual Web Driver Management
+============================
+
+If you would prefer to manage native drivers manually yourself..
+
+#### Download and install the native web driver you want
+- Click the link to download the driver binary for your target browser (download the latest one or the version 
+  that you wish)
+  - [Chrome](https://sites.google.com/a/chromium.org/chromedriver/)
+  - [IE](http://selenium-release.storage.googleapis.com/index.html)
+  - [Firefox](https://github.com/mozilla/geckodriver/releases)
+- Unpack the binary to a location on your drive
+
+#### Point Gwen to your installed web driver
+
+Once you've install the native driver using one of the methods above, set the path to it in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) file with one of the browser specific settings below (depending on your browser and platform):
+  
+For Windows:
+```
+    # firefox driver
+    webdriver.gecko.driver = c:/path/to/geckodriver.exe
+
+    # chrome driver
+    webdriver.chrome.driver = /path/to/chromedriver.exe
+
+    # ie driver
+    webdriver.ie.driver = c:/path/to/IEDriverServer.exe
+```
+
+For Linux:
+```
+    # firefox driver
+    webdriver.gecko.driver = /path/to/geckodriver
+
+    # chrome driver
+    webdriver.chrome.driver = /path/to/chromedriver
+
+```
