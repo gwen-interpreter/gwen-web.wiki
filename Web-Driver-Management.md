@@ -3,7 +3,7 @@
 Automatic Web Driver Management
 ===============================
 
-As of gwen-web v2.34.0, Gwen uses the following embedded web driver manager to seamlessly download and manage native web driver binaries for you:
+As of gwen-web v2.34.0, Gwen uses the following embedded web driver manager to automatically download and manage native web driver binaries for you:
 - [WebDriverManager](https://github.com/bonigarcia/webdrivermanager)
 
 This manager will auto-detect your current browser version and download and configure the latest web driver binary that is compatible with that browser. So you don't need to do a thing.
