@@ -28,7 +28,7 @@ A downloadable [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18
 2. Extract the zip file into a directory. This will create a `gwen-workspace` folder in your unpacked location.
    - If you are on a Unix platform, open a command prompt and execute the following command inside the `gwen-workspace` folder to make the scripts executable:
      - `chmod u+x gwen*`
-3. [Start using Gwen](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started)
+3. [Start using your Gwen workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/)
  
 OR..
 
