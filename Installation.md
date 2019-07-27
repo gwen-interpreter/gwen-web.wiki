@@ -4,10 +4,12 @@ Installation
 ============
 
 ## Prerequisites:
-- Java
-  - Java 7+ (for gwen-web 1.x)
-  - Java 8+ (for gwen-web 2.x)
-- Web browser (Chrome, Firefox, IE, or Safari)
+- A Web browser (Chrome, Firefox, IE, or Safari)
+- A Java runtime
+  - You can verify that you have Java by opening a command prompt and typing `java -version`.  
+  - [Download and install Java](https://www.java.com/en/download/) if you do not have it
+    - gwen-web v2.x will require Java 8
+    - gwen-web v1.x will require Java 7+ 
 
 To install the Gwen Web engine, follow the instructions in one of the following methods:
 - [Download a Gwen Workspace (recommended)](#create-a-workspace)
@@ -18,20 +20,15 @@ To install the Gwen Web engine, follow the instructions in one of the following 
 
 ### Download a Gwen Workspace
 
-> This is the easiest and recommended way to install Gwen
+> This is the recommended way to install Gwen
 
 A downloadable [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/) will self install and configure Gwen to execute consistently on any user workstation or build server. This method is ideal for web automation teams wanting to share their work with each other in Git and who need an easy way to execute their Gwen suite on any machine and target different environments.
 
-- [Download](https://github.com/gwen-interpreter/gwen-web/releases/latest) the latest gwen-workspace.zip
-- Extract the zip file into a directory
-- Open a terminal session in extracted directory
-- Run the following command(s) to install:
-  - Mac/Linux:
-    - `chmod u+x gwen*`
-    - `./gwen -b`
-  - Windows:
-    - `gwen -b`
-- [Start using Gwen](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started)
+1. [Download](https://github.com/gwen-interpreter/gwen-web/releases/latest) the latest gwen-workspace.zip
+2. Extract the zip file into a directory
+   - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make the scripts executable:
+     - `chmod u+x gwen*`
+3. [Start using Gwen](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started)
  
 OR..
 
@@ -41,14 +38,10 @@ Perform the following to manually download and install the latest binary build:
 
 1. Download the gwen-web zip file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
 2. Extract the zip to a desired location on your local drive. This will create a `gwen-web-[version]` folder in your unpacked location
-   - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make it executable:
+   - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make the scripts executable:
      - `chmod u+x {,bin/}gwen*`
-3. Download and install the latest [Java (JRE)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) if you do not already have it installed.
-   - You can verify that you have an installation by opening a command prompt and typing `java -version`.
-     - gwen-web v2.x will require Java 8
-     - gwen-web v1.x will require Java 7+ 
-4. Configure your target browser as described in [runtime settings](Runtime-Settings) 
-5. [Start using Gwen](Getting-Started)
+3. Configure your target browser as described in [runtime settings](Runtime-Settings) 
+4. [Start using Gwen](Getting-Started)
 
 ## Automatic Install through Maven
 
