@@ -8,7 +8,7 @@ As of gwen-web v2.34.0, Gwen uses the following embedded web driver manager to s
 
 This manager will auto-detect your current browser version and download and configure the latest web driver binary that is compatible with that browser. So you don't need to do a thing.
 
-### Custom Manager Configurations
+### Custom Manager Settings and Configuration
 
 If you wish to have more control over driver versions or other aspects of this process, you can configure explicit `wdm.*` configuration options in your [Gwen settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) file. See the [WebDriverManager documentation](https://github.com/bonigarcia/webdrivermanager#webdrivermanager-api) for information about these options.
 
