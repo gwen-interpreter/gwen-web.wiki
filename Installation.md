@@ -24,9 +24,9 @@ To install the Gwen Web engine, follow the instructions in one of the following 
 
 A downloadable [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/) will self install and configure Gwen to execute consistently on any user workstation or build server and facilitate easy updating. This method is ideal for web automation teams wanting to share their work with each other in Git and who need an easy way to execute their Gwen suite on any machine and target different environments.
 
-1. [Download](https://github.com/gwen-interpreter/gwen-web/releases/latest) the latest gwen-workspace.zip
-2. Extract the zip file into a directory
-   - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make the scripts executable:
+1. Download the `gwen-workspace.zip` file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
+2. Extract the zip file into a directory. This will create a `gwen-workspace` folder in your unpacked location.
+   - If you are on a Unix platform, open a command prompt and execute the following command inside the `gwen-workspace` folder to make the scripts executable:
      - `chmod u+x gwen*`
 3. [Start using Gwen](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started)
  
@@ -36,9 +36,9 @@ OR..
 
 Perform the following to manually download and install the latest binary build:
 
-1. Download the gwen-web zip file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
-2. Extract the zip to a desired location on your local drive. This will create a `gwen-web-[version]` folder in your unpacked location
-   - If you are on a Unix platform, open a command prompt and execute the following command inside the unpacked `gwen-web-[version]` folder to make the scripts executable:
+1. Download the `gwen-web-[version].zip` file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
+2. Extract the zip to a desired location on your local drive. This will create a `gwen-web-[version]` folder in your unpacked location.
+   - If you are on a Unix platform, open a command prompt and execute the following command inside the `gwen-web-[version]` folder to make the scripts executable:
      - `chmod u+x {,bin/}gwen*`
 3. Configure your target browser as described in [runtime settings](Runtime-Settings) 
 4. [Start using Gwen](Getting-Started)
