@@ -29,9 +29,9 @@ Setting are are loaded from properties in the following order of precedence:
 Browser Settings
 ----------------
 
-The next thing that you will need to do is configure your target browser.
-
 ### Target browser
+
+> This section is not applicable for Gwen workspaces which manage the target browser through a command-line parameter instead. Only configure the target browser in the manner shown here if you installed a specific version of Gwen manually.
 
 Add one of the settings shown below for the browser that you want Gwen to use in your _gwen.properties_ file.
 
