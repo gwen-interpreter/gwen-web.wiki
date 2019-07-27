@@ -19,7 +19,7 @@ wdm.chromeDriverVersion=<your desired chrome driver version>
 Manual Web Driver Management
 ============================
 
-If you would prefer to manage native drivers manually yourself..
+Perform the following if you are using a gwen-web version prior to v2.34.0 or if you would prefer to manage native drivers yourself:
 
 #### Download and install the native web driver you want
 - Click the link to download the driver binary for your target browser (download the latest one or the version 
