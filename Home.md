@@ -15,6 +15,7 @@ A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [
 * Tests can be run in [batch mode](/gwen-interpreter/gwen/wiki/Execution-Modes#batch-execution) or [interactively](/gwen-interpreter/gwen/wiki/Execution-Modes#interactive-repl-execution)
 * Tests can be run [sequentially](/gwen-interpreter/gwen/wiki/Execution-Modes#serial-execution) or in [parallel](/gwen-interpreter/gwen/wiki/Execution-Modes#parallel-execution)
 * Tests can be [data driven](/gwen-interpreter/gwen/wiki/Execution-Modes#csv-data-feeds) (using csv data feeds)
+* [Runtime settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)
 * [REPL console](/gwen-interpreter/gwen/wiki/REPL-Console) allows verifying before running
 * Cross browser support
 * Remote web driver support
