@@ -65,11 +65,15 @@ The browser and web driver settings above are the minimum required configuration
 More Settings
 -------------
 
-### Web driver properties
+### Driver manager settings
+
+As of gwen-web v2.34.0, you can configure any embedded driver manager `wdm.*` configuration settings in your `gwen.properties` file. See the [WebDriverManager documentation](https://github.com/bonigarcia/webdrivermanager#webdrivermanager-api) for information about these configuration settings.
+
+### Web driver settings
 
 All selenium web driver system properties are also supported and can be stored in your Gwen settings. For example, all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
 
-### Gwen-Web Settings
+### Gwen-Web settings
 
 The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in the  *gwen.properties* file in your home directory or in a separate properties file passed to Gwen at launch time through the `-p|--properties` command line option. 
 
