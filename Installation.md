@@ -22,7 +22,7 @@ To install the Gwen Web engine, follow the instructions in one of the following 
 
 > This is the recommended way to install Gwen
 
-A downloadable [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/) will self install and configure Gwen to execute consistently on any user workstation or build server. This method is ideal for web automation teams wanting to share their work with each other in Git and who need an easy way to execute their Gwen suite on any machine and target different environments.
+A downloadable [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/) will self install and configure Gwen to execute consistently on any user workstation or build server and facilitate easy updating. This method is ideal for web automation teams wanting to share their work with each other in Git and who need an easy way to execute their Gwen suite on any machine and target different environments.
 
 1. [Download](https://github.com/gwen-interpreter/gwen-web/releases/latest) the latest gwen-workspace.zip
 2. Extract the zip file into a directory
