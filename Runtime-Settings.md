@@ -55,6 +55,8 @@ Make sure that the browser you have chosen is installed and updated on your mach
 
 As of gwen-web v2.34.0, Gwen will automatically download and manage native web driver binaries for you. If you are using an older version of Gwen or would prefer to do this yourself, then you will need to install and configure drivers [manually](https://github.com/gwen-interpreter/gwen-web/wiki/Web-Driver-Management#manual-web-driver-management). 
 
+> Automatic web driver management will only be active if no `webdriver.xx.driver` properties are set. So if you are upgrading from an older version of Gwen, be sure to remove these from your Gwen settings files if you wish for Gwen to manage native drivers for you.
+
 See [Web Driver Management](https://github.com/gwen-interpreter/gwen-web/wiki/Web-Driver-Management) for more information about automatic or manual web driver management.
 
 You are now ready to get started
