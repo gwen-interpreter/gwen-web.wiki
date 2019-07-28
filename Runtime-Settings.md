@@ -125,7 +125,7 @@ The following settings can be used to configure certain runtime aspects of the G
   - `false` to minimize (default)
 ---
 ##### `gwen.web.throttle.msecs`
-- Sets the number of milliseconds to wait for the web driver and web browser to synchronize with each other between interactions. Also directly controls element highlighting duration.
+- Sets the number of milliseconds to wait between web driver interactions. Also directly controls web element highlighting duration. This allows you to fine tune the execution speed to suit high or low performant websites and can help remove flakiness due to lag. The default setting of 100 msecs is sufficient for most web sites. Set this to 0 for maximum speed (no waits or element highlighting).
   - Default is `100`
 ---
 ##### `gwen.web.highlight.style`
