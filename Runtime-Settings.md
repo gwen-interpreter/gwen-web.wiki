@@ -18,7 +18,7 @@ For convenience, these settings can be stored in a `gwen.properties` file in you
 
 ### Load order and precedence
 
-Setting are are loaded from properties in the following order of precedence:
+Settings are are loaded from properties in the following order of precedence:
 - System properties passed through `-D` Java command line option
 - `gwen.properties` file in root of user directory (user overrides)
 - Properties files passed into Gwen through the -p/--properties command line option
