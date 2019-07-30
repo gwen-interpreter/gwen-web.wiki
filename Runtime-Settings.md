@@ -3,6 +3,9 @@
 Gwen-Web Runtime Settings
 =========================
 
+- [Gwen Properties](#gwen-properties)
+- [Environment Variables](#environment-variables)
+
 Gwen Properties
 ---------------
 
