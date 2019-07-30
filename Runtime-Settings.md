@@ -363,7 +363,9 @@ The following settings can be used to configure certain runtime aspects of the G
 ##### `HTTPS_PROXY`
 - If you are behind a firewall, you will need to set this variable to your proxy configuration in one of the following formats so that the [embedded WebDriverManager](https://github.com/gwen-interpreter/gwen-web/wiki/Web-Driver-Management) can access the internet and download web drivers for your browser.
   - `host:port`
-  - `username:password@myhost:port`
+  - `username:password@host:port`
+    - Or use 1st option and set username and password in the `HTTPS_PROXY_USER` and 
+     `HTTPS_PROXY_PASS` variables respectively
 ---
 
 #### Changing the Selenium version
