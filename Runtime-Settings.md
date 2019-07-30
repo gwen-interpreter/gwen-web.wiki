@@ -347,11 +347,26 @@ The following settings can be used to configure certain runtime aspects of the G
   - string value
 
 ### Environment Variables
-See: [Gwen environment settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables)
 
-### Changing the Selenium version
+##### `JAVA_HOME`
+- By default, Gwen will run on the [Java](FAQ#what-version-of-java-do-i-need) version that is set on the system `PATH` of your environment. If you want to leave that as the default on your system and run Gwen on a different version of Java, then you can set the `JAVA_HOME` environment variable to point to that version. Note that if you set this variable, it must point to the root Java installation directory and not the `bin` directory that resides in it.
+---
+##### `JAVA_OPTS`
+- Use this to set the default Java options for every Gwen invocation.
+---
+##### `GWEN_CLASSPATH`
+- Use this to add external Java libraries (JARs) to the Gwen classpath.  For example, if you are using [SQL data bindings](SQL-Data-Bindings), then you will need to include the JDBC driver JAR for your database in this variable. Multiple entires can be separated using the standard classpath delimiter for your platform (`;` for Windows, `:` for Unix).
+---
+##### `HTTPS_PROXY`
+- If you are behind a firewall, you will need to set this variable to your proxy configuration in one of the following formats so that the [embedded WebDriverManager](https://github.com/gwen-interpreter/gwen-web/wiki/Web-Driver-Management) can access the internet and download web drivers for your browser.
+  - `host:port`
+  - `username:password@myhost:port`
+---
 
-By default, gwen-web uses the latest selenium implementation bundled in its 
+#### Changing the Selenium version
+
+##### `SELENIUM_HOME`
+- By default, gwen-web uses the latest selenium implementation bundled in its 
 distribution (the gwen-web zip you downloaded). So you do not need to download 
 and install selenium yourself. If your browser is up to date or very recent then 
 this will suffice. But if you have an older or conflicting browser version 
