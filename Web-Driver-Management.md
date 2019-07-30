@@ -18,6 +18,10 @@ For example, to have the manager download a specific version of a chrome driver:
 ```
 wdm.chromeDriverVersion=<your desired chrome driver version>
 ```
+### Proxy Configuration
+
+If you are behind a proxy, you will need to set the [HTTPS_PROXY](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#https_proxy) variable in your environment.
+
 Manual Web Driver Management
 ============================
 
