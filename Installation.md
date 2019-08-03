@@ -7,9 +7,9 @@ Installation
 - A Web browser (Chrome, Firefox, IE, or Safari)
 - A Java runtime
   - You can verify that you have Java by opening a command prompt and typing `java -version`.  
-  - [Download and install Java](https://www.java.com/en/download/) if you do not have it
-    - gwen-web v2.x will require Java 8
-    - gwen-web v1.x will require Java 7+ 
+  - [Install Java](https://www.java.com/en/download/manual.jsp) if you do not have it
+    - gwen-web v2.x will require Java 8 (1.8) or higher
+    - gwen-web v1.x will require Java 7 (1.7) or higher 
 
 To install the Gwen Web engine, follow the instructions in one of the following methods:
 - [Download a Gwen Workspace (recommended)](#create-a-workspace)
@@ -22,13 +22,13 @@ To install the Gwen Web engine, follow the instructions in one of the following 
 
 > This is the recommended way to install Gwen
 
-A downloadable [Gwen Workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/) will self install and configure Gwen to execute consistently on any user workstation or build server and facilitate easy updating. This method is ideal for web automation teams wanting to share their work with each other in Git and who need an easy way to execute their Gwen suite on any machine and target different environments.
-
-1. Download the `gwen-workspace.zip` file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
-2. Extract the zip file into a directory. This will create a `gwen-workspace` folder in your unpacked location.
+1. Download the [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip) file to a location on your drive.
+2. Extract the zip file into that directory. This will create a `gwen-workspace` folder at that location.
    - If you are on a Unix platform, open a command prompt and execute the following command inside the `gwen-workspace` folder to make the scripts executable:
      - `chmod u+x gwen*`
-3. [Start using your Gwen workspace](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/)
+3. [Start using Gwen](Getting-Started)
+
+> More information about [Gwen workspaces](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/)
  
 OR..
 
