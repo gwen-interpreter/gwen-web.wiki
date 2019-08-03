@@ -11,11 +11,6 @@ Installation
     - gwen-web v2.x will require Java 8 (1.8) or higher
     - gwen-web v1.x will require Java 7 (1.7) or higher 
 
-To install the Gwen Web engine, follow the instructions in one of the following methods:
-- [Download a Gwen Workspace (recommended)](#create-a-workspace)
-- [Install it Manually](#install-it-manually-yourself)
-- [Integrate it with Maven](#automatic-install-through-maven)
-
 ## Installing a Binary Release
 
 ### Download a Gwen Workspace
