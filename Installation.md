@@ -9,36 +9,14 @@ Installation
   - You can verify that you have Java installed by opening a command prompt and typing `java -version`. A version will be displayed if you have Java installed.
   - Otherwise [install Java](https://www.java.com/en/download/manual.jsp) if you do not see a version displayed 
 
-## Installing a Binary Release
-
-### Download a Gwen Workspace
+### Install
 
 > This is the recommended way to install Gwen
 
-1. Download the [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip) file to a location on your drive.
-2. Extract the zip file into that directory. This will create a `gwen-workspace` folder at that location.
-   - If you are on a Unix platform, open a command prompt and execute the following command inside the `gwen-workspace` folder to make the scripts executable:
+1. Download the [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip).
+2. Extract the zip file into a directory where you want to use Gwen. This will create a `gwen-workspace` folder at that location.
+   - If you are on a Linux/Mac platform, open a command prompt and execute the following command inside the `gwen-workspace` folder to make the Gwen scripts executable:
      - `chmod u+x gwen*`
 3. [Start using Gwen](Getting-Started)
 
 > More information about [Gwen workspaces](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/)
- 
-OR..
-
-### Install it manually yourself
-
-Perform the following to manually download and install the latest binary build:
-
-1. Download the `gwen-web-[version].zip` file from the [latest release page](https://github.com/gwen-interpreter/gwen-web/releases/latest)
-2. Extract the zip to a desired location on your local drive. This will create a `gwen-web-[version]` folder in your unpacked location.
-   - If you are on a Unix platform, open a command prompt and execute the following command inside the `gwen-web-[version]` folder to make the scripts executable:
-     - `chmod u+x {,bin/}gwen*`
-3. Configure your target browser as described in [runtime settings](Runtime-Settings) 
-4. [Start using Gwen](Getting-Started)
-
-## Automatic Install through Maven
-
-If you you would like to integrate Gwen with Maven, see:
-- [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/2016/10/05/integrating-gwen-with-maven/)
-
-
