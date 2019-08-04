@@ -372,10 +372,9 @@ The following settings can be used to configure certain runtime aspects of the G
 
 ##### `SELENIUM_HOME`
 - By default, gwen-web uses the latest selenium implementation bundled in its 
-distribution (the gwen-web zip you downloaded). So you do not need to download 
-and install selenium yourself. If your browser is up to date or very recent then 
-this will suffice. But if you have an older or conflicting browser version 
-or for some reason would like to use an earlier version of selenium, then you can download the `selenium-java` 
+distributions so you do not need to download and install selenium yourself. 
+If you have an older browser or for some other reason would like to use an earlier 
+version of selenium, then you can download the `selenium-java` 
 ZIP distribution that you desire from the [selenium downloads](http://www.seleniumhq.org/download/) 
 page and unpack it to a location on your drive and then set the `SELENIUM_HOME` 
 environment variable to point to that location. Gwen will then use that selenium version 
