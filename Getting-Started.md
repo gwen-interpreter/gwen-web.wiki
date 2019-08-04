@@ -3,7 +3,7 @@
 Get Started with Gwen
 =====================
 
-> Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) gwen-web before proceeding.
+> Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) Gwen before proceeding.
 
 Run Some Examples
 -----------------
