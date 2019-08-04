@@ -7,7 +7,7 @@ Installation
 - A Web browser (Chrome, Firefox, IE, or Safari)
 - Java 8 (1.8) or higher
   - You can verify that you have Java installed by opening a command prompt and typing `java -version`. A version will be displayed if you have Java installed.
-  - Otherwise [install Java](https://www.java.com/en/download/manual.jsp) if you do not see a version displayed 
+  - [Install Java](https://www.java.com/en/download/manual.jsp) if you do not see a version displayed 
 
 ### Install Gwen
 
