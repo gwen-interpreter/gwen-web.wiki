@@ -18,5 +18,3 @@ Ensure that you have all the prerequisites above and then perform the following 
    - If you are on a Linux/Mac platform, open a command prompt and execute the following command inside the `gwen-workspace` folder to make the Gwen scripts executable:
      - `chmod u+x gwen*`
 3. [Start using Gwen](Getting-Started)
-
-> More information about [Gwen workspaces](https://gweninterpreter.wordpress.com/2017/12/18/gwen-workspaces/)
