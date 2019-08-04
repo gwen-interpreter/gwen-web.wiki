@@ -3,7 +3,9 @@
 Get Started with Gwen
 =====================
 
-> Please ensure that you have [installed](/gwen-interpreter/gwen-web/wiki/Installation) Gwen before proceeding.
+> [Install Gwen](/gwen-interpreter/gwen-web/wiki/Installation) if you have not done so already.
+
+Open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen and proceed to run the following examples.
 
 Run Some Examples
 -----------------
