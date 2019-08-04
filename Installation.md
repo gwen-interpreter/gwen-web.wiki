@@ -13,8 +13,5 @@ Installation
 
 Ensure that you have all the prerequisites above and then perform the following to install Gwen:
 
-1. Download the [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip).
-2. Extract the zip file into a directory where you want to use Gwen. This will create a `gwen-workspace` folder at that location.
-   - If you are on a Linux/Mac platform, open a command prompt and execute the following command inside the `gwen-workspace` folder to make the Gwen scripts executable:
-     - `chmod u+x gwen*`
-3. [Start using Gwen](Getting-Started)
+1. Download and extract [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip) into to a folder on your computer.
+2. [Start using Gwen](Getting-Started).
