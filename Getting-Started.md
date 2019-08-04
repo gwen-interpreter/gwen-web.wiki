@@ -7,8 +7,8 @@ Get Started with Gwen
 
 Open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen and proceed to run the following examples.
 
-Run Some Examples
------------------
+Run Our Samples
+---------------
 
 We have included some example feature and a meta files allowing you to see Gwen in action 
 whilst it automates a Google search and a script challenge.
