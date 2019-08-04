@@ -1,2 +1,7 @@
-Gwen-web is open sourced at [[https://github.com/gwen-interpreter/gwen-web]] 
-[License](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#license) | [Contribute](https://github.com/gwen-interpreter/gwen/blob/master/README.md#contributions) | [Support](https://www.gwenify.com/)
+Gwen is open sourced at [[https://github.com/gwen-interpreter/gwen-web]]<br>
+[Home](http://gweninterpreter.org)
+| [License](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#license)
+| [Blog](https://gweninterpreter.wordpress.com)
+| [Wiki](https://github.com/gwen-interpreter/gwen-web/wiki)
+| [FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
+| [Support](https://www.gwenify.com/)
