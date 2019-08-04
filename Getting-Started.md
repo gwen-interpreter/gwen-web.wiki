@@ -9,15 +9,11 @@ Open a terminal (command prompt) into the `gwen-workspace` directory where you i
 
 Run Our Samples
 ---------------
-
-We have included some example feature and a meta files allowing you to see Gwen in action 
-whilst it automates a Google search and a script challenge.
-
-> The examples are included in the `samples` folder where you installed Gwen.
+> The samples are included in the `samples` folder where you installed Gwen.
 
 ### Google search
 
-The sample Google search feature performs a simple query on Google, clicks the first result that is returned, and then checks the URL of the page that is loaded. To run this example, open a command prompt and navigate to your Gwen installation directory and run the following command:
+The sample Google search feature performs a simple query on Google, clicks the first result that is returned, and then checks the URL of the page that is loaded. To run this example, launch the following command:
 
 Linux/Mac:
 ```
@@ -32,15 +28,7 @@ gwen -b samples\google
 ### Flood IO Challenge
 
 The [Flood IO challenge](https://challengers.flood.io/start) will put any automation script through a series of 
-tasks to determine its capabilities.  From clicking buttons, selecting 
-dropdowns, calculating maximum radio option and finally to its ability to 
-wait for an ajax call and copy text from one dom element to another.
-Please take the time to click through the challenge manually to familiarize yourself 
-with the task at hand. 
- 
-Now open a command prompt and navigate to your Gwen installation directory
-
-Issue the following command to run the FloodIO sample. 
+tasks to determine its capabilities. Launch the following command to run the FloodIO sample:
 
 Linux/Mac:
 ```
@@ -51,8 +39,6 @@ Windows:
 ```
 gwen -b samples\floodio
 ```
-
-Gwen will start and complete the floodio challenge.
 
 Read our Blog and Articles
 ---------------------------
