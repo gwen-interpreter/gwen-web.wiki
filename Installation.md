@@ -9,7 +9,7 @@ Installation
   - You can verify that you have Java installed by opening a command prompt and typing `java -version`. A version will be displayed if you have Java installed.
   - Otherwise [install Java](https://www.java.com/en/download/manual.jsp) if you do not see a version displayed 
 
-### Install
+### Install Gwen
 
 > This is the recommended way to install Gwen
 
