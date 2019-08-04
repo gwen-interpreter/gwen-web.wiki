@@ -5,11 +5,9 @@ Installation
 
 ## Prerequisites:
 - A Web browser (Chrome, Firefox, IE, or Safari)
-- A Java runtime
-  - You can verify that you have Java by opening a command prompt and typing `java -version`.  
-  - [Install Java](https://www.java.com/en/download/manual.jsp) if you do not have it
-    - gwen-web v2.x will require Java 8 (1.8) or higher
-    - gwen-web v1.x will require Java 7 (1.7) or higher 
+- A Java 8 (1.8) runtime or higher
+  - You can verify that you have Java by opening a command prompt and typing `java -version`. A version will be displayed if you have Java installed.
+  - Otherwise [install Java](https://www.java.com/en/download/manual.jsp) if you do not see a version displayed.
 
 ## Installing a Binary Release
 
