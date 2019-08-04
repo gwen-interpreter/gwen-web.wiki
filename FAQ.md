@@ -24,14 +24,11 @@ Gwen-Web FAQ
 
 ### How do I target a specific web browser?
 
-By default, gwen-web will target the Firefox browser (as it requires no native 
-web driver to be installed).  To target a different browser, you will need to 
-[configure](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#configuration-settings) the `gwen.web.browser` setting 
-and install a [native web driver](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#native-web-drivers).
+By default, Gwen will target the Chrome browser. To target a different browser, just provide the name of the browser as your first argument to Gwen. `chrome, firefox, safari, ie` are the supported browser names.
 
 ### Do I need to develop page objects or compile any code?
 
-No, gwen-web uses page scopes to emulate page objects and does away with 
+No, Gwen uses page scopes to emulate page objects and does away with 
 development and compilation altogether through a [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL). 
 - See also: [Page Objects Begone](https://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
 
@@ -59,7 +56,7 @@ Yes, see [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/201
 It works with the majority of them. We did an evaluation on 33 popular JS implementations of the publicly available [todoMVC](http://todomvc.com/) web app and had success with 28 of them. You can read more about the evaluation [here](https://gweninterpreter.wordpress.com/2017/03/30/evaluating-gwen-with-modern-javascript-web-apps/).
 
 ### Does Gwen have a package manager?
-Yes, see [gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm/blob/master/README.md). References are also included in the installation notes of all gwen engines (example: [gwen-web install notes](https://github.com/gwen-interpreter/gwen-web/wiki/Installation)).
+Yes, Gwen uses [gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm/) as the embedded package manager to automatically download, install and update itself.
 
 ### Can I run a headless browser?
 Yes, set the following [headless setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebbrowserheadless) to true:
