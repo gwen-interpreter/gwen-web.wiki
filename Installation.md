@@ -11,7 +11,7 @@ Installation
 
 ### Install Gwen
 
-Ensure that you have all the prerequisites above and then perform the following to install Gwen into a location on your computer:
+Ensure that you have all the prerequisites above and then perform the following to install Gwen:
 
 1. Download the [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip).
 2. Extract the zip file into a directory where you want to use Gwen. This will create a `gwen-workspace` folder at that location.
