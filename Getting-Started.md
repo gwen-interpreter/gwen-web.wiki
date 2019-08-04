@@ -15,6 +15,8 @@ Run Our Samples
 
 The sample Google search feature performs a simple query on Google, clicks the first result that is returned, and then checks the URL of the page that is loaded. To run this example, launch the following command:
 
+> The `-b` switch tells Gwen to close the browser when execution completes.
+
 Linux/Mac:
 ```
 ./gwen -b samples/google
