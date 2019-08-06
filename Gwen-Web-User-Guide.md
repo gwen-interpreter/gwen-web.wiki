@@ -3,9 +3,10 @@
 Gwen-Web User Guide
 ===================
 
-See also:
+See [https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started).
 
--------------
+Command Line Interface
+----------------------
 
 ```
 Usage: install-dir/bin/gwen.sh|gwen.bat [options] [<features>]
@@ -21,8 +22,6 @@ Usage: install-dir/bin/gwen.sh|gwen.bat [options] [<features>]
         Parallel batch execution mode)
   -p <properties files> | --properties <properties files>
         Comma separated list of properties file paths
-  -r <report directory> | --report <report directory>
-        Evaluation report output directory
   -f <formats> | --formats <formats>
         Comma separated list of report formats to produce
          - Supported formats include: html,junit (default is html)
@@ -43,7 +42,7 @@ REPL Commands
 -------------
 
 The following commands are available within the gwen REPL console (these can 
-also be displayed in the REPL by typing `help`).
+also be displayed in the REPL by typing `help` at the `gwen>` prompt).
 
 ```
 Gwen REPL commands:
