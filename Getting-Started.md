@@ -40,6 +40,7 @@ Follow the examples in the following blog posts to get some practical experience
 
   - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
   - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
+  - [Automation with Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
   - [Automation with Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
 
 Start automating
