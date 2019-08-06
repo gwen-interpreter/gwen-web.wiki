@@ -41,7 +41,7 @@ Usage: install-dir/bin/gwen.sh|gwen.bat [options] [<features>]
 REPL Commands
 -------------
 
-The following commands are available within the gwen REPL console (these can 
+The following commands are available within the [Gwen REPL console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console) (these can 
 also be displayed in the REPL by typing `help` at the `gwen>` prompt).
 
 ```
