@@ -40,6 +40,7 @@ Start automating
 
 You are now ready to start writing your own executable features in the `features` sub folder of your Gwen workspace. See the `README.txt` in that location.
 
+Get support
+-----------
 
-
-
+Join our [Gwen user network](https://www.gwenify.com/) to get support.
