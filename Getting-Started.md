@@ -33,10 +33,6 @@ Read our FAQs:
 - [The Gwen FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
-See also:
-- [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
-- [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
-
 Get some practice
 -----------------
 
@@ -46,6 +42,10 @@ Follow the examples in the following blog posts to get some practical experience
   - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
   - [Automation with Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
   - [Automation with Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
+
+After working though the above, you should now be comfortable and familiar with the command line interfaces of Gwen:
+- [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
+- [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
 
 Start automating
 ----------------
