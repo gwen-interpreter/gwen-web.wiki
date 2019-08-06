@@ -33,7 +33,7 @@ Read our FAQs:
 - [The Gwen FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
-Read our [blog posts and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles) and follow the examples there to get a good understanding of Gwen.
+Read our [blog posts and articles](https://github.com/gwen-interpreter/gwen-web/wiki#blogs-and-articles).
 
 Start automating
 ----------------
