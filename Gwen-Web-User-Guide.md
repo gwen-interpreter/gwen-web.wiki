@@ -9,7 +9,7 @@ Command Line Interface
 ----------------------
 
 ```
-Usage: install-dir/bin/gwen.sh|gwen.bat [options] [<features>]
+Usage: gwen-workspace/gwen.sh|gwen.bat [options] [<features>]
 
   [options]
   --version
