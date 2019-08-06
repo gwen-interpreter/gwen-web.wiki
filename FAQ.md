@@ -17,6 +17,7 @@ Gwen-Web FAQ
 - [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
 - [Can I do visual testing?](#can-i-do-visual-testing)
 - [Can I emulate mobile devices in browser?](#can-i-emulate-mobile-devices-in-browser)
+- [Can I get Gwen support?](#can-i-get-gwen-support)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -70,3 +71,6 @@ Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki
 
 ### Can I emulate mobile devices in browser?
 Yes, see [mobile emulation](https://github.com/gwen-interpreter/gwen-web/wiki/Mobile-Emulation).
+
+### Can I get Gwen support?
+Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and Gwen support from the project maintainers.
