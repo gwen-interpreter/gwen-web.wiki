@@ -3,6 +3,8 @@
 Gwen-Web FAQ
 ============
 
+- [What is Gwen-Web?](#what-is-gwen-web)
+- [Can I get support?](#can-i-get-support)
 - [How do I target a specific web browser?](#how-do-i-target-a-specific-web-browser)
 - [Do I need to develop page objects or compile any code?](#do-i-need-to-develop-page-objects-or-compile-any-code)
 - [Can I change the selenium implementation?](#can-i-change-the-selenium-implementation)
@@ -17,11 +19,17 @@ Gwen-Web FAQ
 - [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
 - [Can I do visual testing?](#can-i-do-visual-testing)
 - [Can I emulate mobile devices in browser?](#can-i-emulate-mobile-devices-in-browser)
-- [Can I get support?](#can-i-get-support)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
 - The [Gwen blog](https://gweninterpreter.wordpress.com/)
+
+### What is Gwen-Web?
+
+Gwen-Web is a [Gwen interpreter](https://github.com/gwen-interpreter/gwen-web) with prebuilt and ready to use web automation capabilities built on Selenium. It reads [Gherkin](https://docs.cucumber.io/gherkin/reference/) features and transforms them into web automation instructions that execute in a browser so you don't have to do any technical programming work.
+
+### Can I get support?
+Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
 
 ### How do I target a specific web browser?
 
@@ -71,6 +79,3 @@ Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki
 
 ### Can I emulate mobile devices in browser?
 Yes, see [mobile emulation](https://github.com/gwen-interpreter/gwen-web/wiki/Mobile-Emulation).
-
-### Can I get support?
-Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
