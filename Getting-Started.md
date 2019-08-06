@@ -33,7 +33,7 @@ Read our FAQs
 Get some practice
 -----------------
 
-Gwen evaluates all steps by matching them against a prescribed DSL that is documented here:
+Gwen evaluates steps in Gherkin features by matching them against a prescribed DSL that is documented here:
 - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 
 Follow the examples in the following blog posts to get some practical experience with the core Gwen capabilities:
