@@ -3,7 +3,7 @@
 Gwen-Web User Guide
 ===================
 
-See [https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started).
+See [Getting-Started](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started).
 
 Command Line Interface
 ----------------------
