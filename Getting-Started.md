@@ -24,17 +24,17 @@ gwen samples -b
 An evaluation report will be generated in the `target/reports` folder of your workspace.
 Open the `index.html` file in that location in a browser to view the report.
 
-Do some reading
----------------
-Gwen evaluates all steps by matching them against a prescribed DSL. Read all about it here:
-- [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
+Read our FAQs
+-------------
 
-Read our FAQs:
 - [The Gwen FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
 Get some practice
 -----------------
+
+Gwen evaluates all steps by matching them against a prescribed DSL that is documented here:
+- [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 
 Follow the examples in the following blog posts to get some practical experience with the core Gwen capabilities:
 
