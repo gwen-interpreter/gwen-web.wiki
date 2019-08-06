@@ -38,12 +38,9 @@ Get some practice
 
 Follow the examples in the following blog posts to get some practical experience with the core Gwen features:
 
-  - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/) - 
-    See how gwen-web does away with page objects and why coding them is no longer 
-    necessary (using a bottom-up approach)
-  - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/) - 
-    How to write a feature file and make it executable (using a top-down approach)
-  - [Automation with Data Tables)[https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/]
+  - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
+  - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
+  - [Automation with Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
 
 Start automating
 ----------------
