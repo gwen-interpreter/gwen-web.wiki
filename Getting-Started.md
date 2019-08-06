@@ -43,7 +43,7 @@ Follow the examples in the following blog posts to get some practical experience
   - [Automation with Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
   - [Automation with Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
 
-After working though the above, you should now be comfortable and familiar with the command line interfaces of Gwen:
+If you work though the above, you will be very familiar with the command line interfaces of Gwen:
 - [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
 - [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
 
