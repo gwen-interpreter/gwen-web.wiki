@@ -33,6 +33,10 @@ Read our FAQs:
 - [The Gwen FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
+See also:
+- [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
+- [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
+
 Get some practice
 -----------------
 
