@@ -73,4 +73,4 @@ Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki
 Yes, see [mobile emulation](https://github.com/gwen-interpreter/gwen-web/wiki/Mobile-Emulation).
 
 ### Can I get Gwen support?
-Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and Gwen support from the project maintainers.
+Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
