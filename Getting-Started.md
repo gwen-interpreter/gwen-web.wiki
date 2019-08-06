@@ -36,7 +36,7 @@ Read our FAQs:
 Get some practice
 -----------------
 
-Follow the examples in the following blog posts to get some practical experience with the core Gwen features:
+Follow the examples in the following blog posts to get some practical experience with the core Gwen capabilities:
 
   - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
   - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
@@ -46,7 +46,7 @@ Follow the examples in the following blog posts to get some practical experience
 Start automating
 ----------------
 
-You are now ready to start writing your own executable features in the `features` sub folder of your Gwen workspace. See the `README.txt` in that location.
+You are now ready to start writing your own executable features in the `features` sub folder of your Gwen workspace. There is a `README.txt` in that location and also throughout the workspace and it's subdirectories to help you along.
 
 Get support
 -----------
