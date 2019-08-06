@@ -26,7 +26,7 @@ Gwen-Web FAQ
 
 ### What is Gwen-Web?
 
-Gwen-Web is a [Gwen interpreter](https://github.com/gwen-interpreter/gwen-web) with prebuilt and ready to use web automation capabilities built on top of Selenium. It reads [Gherkin](https://docs.cucumber.io/gherkin/reference/) features and transforms them into web automation instructions that execute in a browser for you so you don't have to do any of that technical programming work.
+Gwen-Web is a [Gwen interpreter](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md) with prebuilt and ready to use web automation capabilities built on top of Selenium. It reads [Gherkin](https://docs.cucumber.io/gherkin/reference/) features and transforms them into web automation instructions that execute in a browser for you so you don't have to do any of that technical programming work.
 
 ### Can I get support?
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
