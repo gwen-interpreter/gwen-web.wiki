@@ -3,6 +3,9 @@
 Get Started with Gwen
 =====================
 
+Install Gwen
+-------------
+
 [Install Gwen](/gwen-interpreter/gwen-web/wiki/Installation) if you have not done so already.
 
 Run our samples
