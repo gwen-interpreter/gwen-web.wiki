@@ -3,9 +3,9 @@
 Gwen-Web DSL 
 ============
 
-Gwen evaluates steps by matching them against the DSL described here. Each [Gherkin](https://docs.cucumber.io/gherkin/reference/) step must start with a `Given`, `When`, `Then`, `And`, or `But` keyword followed by a string that matches one of the expressions below. The expression matched is the operation that will be performed.
-
 > This page describes the definitive list of built in steps that Gwen supports.
+
+Gwen evaluates steps by matching them against the DSL described here. Each [Gherkin](https://docs.cucumber.io/gherkin/reference/) step must start with a `Given`, `When`, `Then`, `And`, or `But` keyword followed by a string that matches one of the expressions below. The expression matched is the operation that will be performed.
 
 ---
 #### *Since v1.0.0*
