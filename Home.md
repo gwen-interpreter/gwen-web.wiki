@@ -17,7 +17,7 @@ A [prescribed DSL](/gwen-interpreter/gwen-web/wiki/Supported-DSL) delegates to [
 * Tests can be [data driven](/gwen-interpreter/gwen/wiki/Execution-Modes#csv-data-feeds) (using csv data feeds)
 * [Runtime settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)
 * [REPL console](/gwen-interpreter/gwen/wiki/REPL-Console) allows verifying before running
-* Cross browser support
+* Cross browser support for Chrome, Firefox, Safari, Edge, and IE
 * Remote web driver support
 * [Screenshot capture and slideshow playback](https://github.com/gwen-interpreter/gwen-web/wiki/Screenshot-Capture-and-Slideshows)
 * [Interchangeable Selenium](/gwen-interpreter/gwen-web/wiki/Runtime-Settings#changing-the-selenium-version) implementation
