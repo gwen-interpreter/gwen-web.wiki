@@ -31,8 +31,9 @@ Perform the following if you are using a gwen-web version prior to v2.34.0 or if
 - Click the link to download the driver binary for your target browser (download the latest one or the version 
   that you wish)
   - [Chrome](https://sites.google.com/a/chromium.org/chromedriver/)
-  - [IE](http://selenium-release.storage.googleapis.com/index.html)
   - [Firefox](https://github.com/mozilla/geckodriver/releases)
+  - [IE](http://selenium-release.storage.googleapis.com/index.html)
+  - [Edge](https://docs.microsoft.com/en-us/microsoft-edge/webdriver) (supported since gwen-web v2.35.0)
 - Unpack the binary to a location on your drive
 
 #### Point Gwen to your installed web driver
@@ -46,6 +47,9 @@ For Windows:
 
     # chrome driver
     webdriver.chrome.driver = /path/to/chromedriver.exe
+
+    # edge driver (supported since gwen-web v2.35.0)
+    webdriver.edge.driver = /path/to/msedgedriver
 
     # ie driver
     webdriver.ie.driver = c:/path/to/IEDriverServer.exe
