@@ -34,7 +34,7 @@ Browser Settings
 
 ### Target browser
 
-> This section is not applicable for [Gwen workspaces](https://github.com/gwen-interpreter/gwen-web/wiki/Installation#download-a-gwen-workspace) which manage the target browser through a command-line parameter instead. Configure the target browser in the manner shown here only if you installed a [specific Gwen version](https://github.com/gwen-interpreter/gwen-web/wiki/Installation#install-it-manually-yourself).
+> This section is not applicable for [Gwen workspaces](https://github.com/gwen-interpreter/gwen-web/wiki/Installation#download-a-gwen-workspace) which manage the target browser through a command-line parameter instead. Configure the target browser in the manner shown here only if you are not using a Gwen workspace.
 
 Add one of the settings shown below for the browser that you want Gwen to use in your _gwen.properties_ file.
 
