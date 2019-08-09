@@ -48,7 +48,7 @@ gwen.web.browser=firefox
 #safari browser
 gwen.web.browser=safari
 
-#edge browser
+#edge browser (supported as of gwen-web v2.35.0)
 gwen.web.browser=edge
 
 #ie browser
@@ -111,6 +111,8 @@ The following settings can be used to configure certain runtime aspects of the G
 ##### `gwen.web.browser`
 - Configures the browser that Gwen will use.
   - Valid values include: `chrome` (default), `firefox`, `safari`, `ie`, `edge`
+- **Notes:**
+  - Edge support available from gwen-web v2.35.0
 ---
 ##### `gwen.web.useragent`
 - Sets the user agent header in the browser to the literal string value assigned.
