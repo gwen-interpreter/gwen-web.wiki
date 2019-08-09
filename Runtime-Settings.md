@@ -39,17 +39,21 @@ Browser Settings
 Add one of the settings shown below for the browser that you want Gwen to use in your _gwen.properties_ file.
 
 ```
-#firefox browser
-gwen.web.browser=firefox
-
 #chrome browser
 gwen.web.browser=chrome
 
-#ie browser
-gwen.web.browser=IE
+#firefox browser
+gwen.web.browser=firefox
 
 #safari browser
 gwen.web.browser=safari
+
+#edge browser
+gwen.web.browser=edge
+
+#ie browser
+gwen.web.browser=ie
+
 ```
 
 Make sure that the browser you have chosen is installed and updated on your machine. 
@@ -106,7 +110,7 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 ##### `gwen.web.browser`
 - Configures the browser that Gwen will use.
-  - Valid values include: `firefox` (default), `chrome`, `IE`, `safari`
+  - Valid values include: `chrome` (default), `firefox`, `safari`, `ie`, `edge`
 ---
 ##### `gwen.web.useragent`
 - Sets the user agent header in the browser to the literal string value assigned.
