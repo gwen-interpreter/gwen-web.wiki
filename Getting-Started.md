@@ -45,8 +45,8 @@ Read our FAQs
 - [The Gwen FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
-Get Practiced
--------------
+Practice and Learn
+------------------
 
 Gwen evaluates steps in Gherkin features by matching them against a prescribed DSL that is documented here:
 - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
