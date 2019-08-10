@@ -1,6 +1,6 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-Gwen-Web FAQ
+Gwen Web FAQ
 ============
 
 - [What is Gwen-Web?](#what-is-gwen-web)
