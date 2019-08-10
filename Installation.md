@@ -4,6 +4,7 @@ Installation
 ============
 
 ## Prerequisites:
+- Linux, Mac or Windows OS
 - A Web browser (Chrome, Firefox, Safari, Edge or IE)
 - Java 8 (version 1.8) or higher
   - You can verify that you have Java installed by opening a command prompt and typing `java -version`. A version will be displayed if you have Java installed.
