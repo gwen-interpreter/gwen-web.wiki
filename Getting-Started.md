@@ -39,10 +39,11 @@ gwen samples -b
 An evaluation report will be generated in the `target/reports` folder of your workspace.
 Open the `index.html` file in that location in a browser to view the report.
 
-Read our FAQs
--------------
+Read
+----
 
-- [The Gwen FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
+- [Gwen Meta = Gherkin Automation Bindings](https://gweninterpreter.wordpress.com/2018/02/11/gwen-meta-gherkin-automation-bindings/)
+- [The Gwen Interpreter FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
 Practice and Learn
