@@ -1,14 +1,26 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-Get Started with Gwen
-=====================
+Get Started
+===========
+
+System Requirements
+-------------------
+
+- Linux, Mac or Windows OS
+- Chrome, Firefox, Edge, IE, or Safari web browser
+- Java JRE or JDK 8 (version 1.8) or higher
+  - You can verify that you have Java installed by opening a command prompt and typing `java -version`. A version will be displayed if you have Java installed.
+  - [Install Java](https://www.java.com/en/download/manual.jsp) if you do not see a version 
 
 Install Gwen
--------------
+------------
+> Install Gwen if you have not done so already.
 
-[Install Gwen](/gwen-interpreter/gwen-web/wiki/Installation) if you have not done so already.
+Ensure that your system meets the above requirements and then perform the following:
 
-Run our samples
+- Download and extract [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip) into to a folder on your computer
+
+Run our Samples
 ---------------
 
 Open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen and launch the following command to run all the samples located in the `samples` sub directory.
@@ -33,8 +45,8 @@ Read our FAQs
 - [The Gwen FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
-Play and practice
------------------
+Get Practiced
+-------------
 
 Gwen evaluates steps in Gherkin features by matching them against a prescribed DSL that is documented here:
 - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
@@ -50,12 +62,12 @@ If you work though the above, you will have a good understanding of Gwen and wil
 - [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
 - [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
 
-Get automating
+Get Automating
 --------------
 
 You are now ready to start writing your own executable features in the `features` sub folder of your Gwen workspace. There is a `README.txt` in that location and also throughout the workspace and it's subdirectories to help you along.
 
-Get support
+Get Support
 -----------
 
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
