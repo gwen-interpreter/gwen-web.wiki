@@ -1,4 +1,4 @@
-Gwen is open sourced at [[https://github.com/gwen-interpreter/gwen-web]]<br>
+Main GitHub project page: [[https://github.com/gwen-interpreter/gwen-web]]<br>
 [Home](http://gweninterpreter.org)
 | [Blog](https://gweninterpreter.wordpress.com)
 | [Wiki](https://github.com/gwen-interpreter/gwen-web/wiki)
