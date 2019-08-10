@@ -62,8 +62,8 @@ If you work though the above, you will have a good understanding of Gwen and wil
 - [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
 - [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
 
-Get Automating
---------------
+Start Automating
+----------------
 
 You are now ready to start writing your own executable features in the `features` sub folder of your Gwen workspace. There is a `README.txt` in that location and also throughout the workspace and it's subdirectories to help you along.
 
