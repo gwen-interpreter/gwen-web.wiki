@@ -13,7 +13,7 @@ finding elements or running functions on web pages may be necessary.
 
 > [Get Started](https://github.com/gwen-interpreter/gwen-web/wiki/Getting-Started) with Gwen
 
-See our [GitHub Project page](https://github.com/gwen-interpreter/gwen-web) or the side links here for more information.
+See our main [GitHub project page](https://github.com/gwen-interpreter/gwen-web) or the side links here for more information.
 
 
 
