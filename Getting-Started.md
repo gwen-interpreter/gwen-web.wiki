@@ -24,7 +24,9 @@ Ensure that your system meets the above requirements and then perform the follow
 Run our Samples
 ---------------
 
-Open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen and launch the following command to run all the samples located in the `samples` sub directory.
+Gwen will want to run Chrome by default. If you do not have Chrome installed you can either install it now and continue to run the following command or skip to the next section to see how you can [switch browsers](#switching-browsers). 
+
+If you do have Chrome installed, open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen now and launch the following command to execute all the sample features located in the `samples` sub directory.
 
 - Linux/Mac/PowerShell:
     ```
@@ -34,11 +36,50 @@ Open a terminal (command prompt) into the `gwen-workspace` directory where you i
     ```
     gwen samples -b
     ```
-
 > The trailing `-b` switch tells Gwen to close the browser when execution completes.
 
-An evaluation report will be generated in the `target/reports` folder of your workspace.
-Open the `index.html` file in that location in a browser to view the report.
+### Switch Browsers
+
+To have Gwen run on an a browser of your choosing, just specify one of the following names as the first argument in your call to Gwen:
+- `chrome` : to use Chrome (default if not provided)
+- `firefox` : to use the Firefox
+- `safari` : to us Safari
+- `edge` : to use Edge
+- `ie` : to us Internet Explorer
+
+For example, to execute all our sample features on FireFox, issue the following command in the `gwen-workspace` directory where you installed Gwen on your OS terminal (command prompt):
+
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen firefox samples -b
+    ```
+- Windows DOS:
+    ```
+    gwen firefox samples -b
+    ```
+> The trailing `-b` switch tells Gwen to close the browser when execution completes.
+
+#### Changing the Default Browser
+
+If you wish to change the default browser used by Gwen from Chrome to Firefox instead (for example), open the Gwen launch script in the root of your `gwen-workspace` directory and change it as follows:
+
+- Linux/Mac:
+  - Open the `gwen` file in a text editor, change the `default_browser` variable from `chrome` to `firefox` and then save the file
+    ```
+    default_browser="firefox"
+    ```
+- Windows:
+  - Open the `gwen.bat` file in a text editor, change the `DEFAULT_BROWSER` variable from `chrome` to `firefox` and then save the file
+
+    ```
+    SET DEFAULT_BROWSER=firefox
+    ```
+
+Gwen will now launch Firefox instead of Chrome as the default browser whenever you launch Gwen without providing an explicit browser name as the first argument. You can set any of the supported browsers mentioned above to be your default browser at any time using the method described here.
+
+### Evaluation Reports
+
+After you execute our samples, an evaluation report will be generated in the `target/reports` folder of your workspace. Open the `index.html` file in that folder in any browser to view the report.
 
 Read a Little
 -------------
@@ -53,8 +94,8 @@ Read a Little
 3. Browse through the Gwen Web DSL to get a glimpse of all the web automation capabilities and kinds of Gherkin steps that Gwen is able interpret and execute for you out of the box.
     - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 
-Practice a Little
------------------
+Get Some More Practice
+----------------------
 
 1. Follow the examples in the following blog articles to get some practical experience with the core Gwen capabilities:
       - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
