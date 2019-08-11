@@ -80,7 +80,7 @@ You are now ready to start automating with Gwen. Begin by writing and saving you
     gwen features -b
     ```
 
-> If you omit the `-b` switch Gwen will enter the REPL mode where you can inspect the execution environment or interact with the browser where your execution ended. Type `exit` at the `gwen>` prompt at any time to exit the REPL and return to your OS.
+> If you omit the `-b` switch Gwen will enter the REPL mode where you can inspect the execution environment or interact with the browser where your execution ended. Type `exit` at the `gwen>` prompt at any time to exit the REPL session and return to your OS.
 
 `README.txt` files are included throughout subdirectories of the workspace to help you along.
 
