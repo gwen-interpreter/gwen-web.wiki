@@ -69,7 +69,9 @@ Practice a Little
 Get Automating
 --------------
 
-You are now ready to start automating with Gwen. Begin by writing and saving your feature and meta files into the `features` sub folder of your Gwen workspace and invoke Gwen on the`features` folder to execute them.
+You are now ready to start automating with Gwen. Begin by writing and saving your feature and meta files into the `features` sub folder of your Gwen workspace.
+
+To execute all the features in your `features` folder, open a command prompt in your `gwen-workspace` directory and invoke Gwen on the `fearures` folder as follows:
 
 - Linux/Mac/PowerShell:
     ```
@@ -82,7 +84,29 @@ You are now ready to start automating with Gwen. Begin by writing and saving you
 
 > If you omit the `-b` switch Gwen will enter the REPL mode where you can inspect the execution environment or interact with the browser where your execution ended. Type `exit` at the `gwen>` prompt at any time to exit the REPL session and return to your OS.
 
+To execute just a single feature, invoke Gwen on the feature file as follows:
+
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen features/path/to/your.feature
+    ```
+- Windows DOS:
+    ```
+    gwen features/path/to/your.feature -b
+    ```
+
 `README.txt` files are included throughout subdirectories of the workspace to help you along.
+
+If you need help invoking Gwen, run the following command to list all options:
+
+- Linux/Mac/PowerShell:
+    ```
+    ./gwen help
+    ```
+- Windows DOS:
+    ```
+    gwen help
+    ```
 
 If you're a little unsure about how to best manage your meta, have a look at the currently available [Meta strategies](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#meta-strategies) and use those that suit.
 
