@@ -3,8 +3,6 @@
 Get Started
 ===========
 
-> Install Gwen if you have not done so already.
-
 System Requirements
 -------------------
 
@@ -16,6 +14,8 @@ System Requirements
 
 Install Instructions
 --------------------
+
+> Install Gwen if you have not done so already.
 
 Ensure that your system meets the above requirements and then perform the following:
 
