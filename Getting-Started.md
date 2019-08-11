@@ -43,14 +43,14 @@ Open the `index.html` file in that location in a browser to view the report.
 Read a Little
 -------------
 
-Have a closer look at our feature and meta samples inside the `samples` subfolder of your Gwen workspace.
+1. Have a closer look at our feature and meta samples inside the `samples` subfolder of your Gwen workspace.
 
-Learn about how Gwen Meta can be used and get answers to some common Gwen questions.
+2. Learn about how Gwen Meta can be used and get answers to some common Gwen questions.
 - [Gwen Meta = Gherkin Automation Bindings](https://gweninterpreter.wordpress.com/2018/02/11/gwen-meta-gherkin-automation-bindings/)
 - [The Gwen Interpreter FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
-Browse through the Gwen Web DSL to get a glimpse of all the web automation capabilities and kinds of Gherkin steps that Gwen is able interpret and execute for you out of the box.
+3. Browse through the Gwen Web DSL to get a glimpse of all the web automation capabilities and kinds of Gherkin steps that Gwen is able interpret and execute for you out of the box.
 - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 
 Practice a Little
