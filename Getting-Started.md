@@ -43,7 +43,7 @@ Open the `index.html` file in that location in a browser to view the report.
 Read a Little
 -------------
 
-Learn about how Gwen Meta can be used and get answers to common Gwen questions.
+Learn about how Gwen Meta can be used and get answers to some common Gwen questions.
 - [Gwen Meta = Gherkin Automation Bindings](https://gweninterpreter.wordpress.com/2018/02/11/gwen-meta-gherkin-automation-bindings/)
 - [The Gwen Interpreter FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
