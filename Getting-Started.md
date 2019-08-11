@@ -54,7 +54,7 @@ Browse through the Gwen Web DSL to get a glimpse of all the web automation capab
 Practice a Little
 -----------------
 
-Follow the examples in the following blog posts to get some practical experience with the core Gwen capabilities:
+Follow the examples in the following blog articles to get some practical experience with the core Gwen capabilities:
 
   - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
   - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
