@@ -68,7 +68,7 @@ If you work though all of the above, you will have a good understanding of Gwen 
 Get Automating
 --------------
 
-You are now ready to start automating with Gwen. Begin by writing and saving your features into the `features` sub folder of your Gwen workspace and then compose some Gwen Meta to make them executable. 
+You are now ready to start automating with Gwen. Begin by writing and saving your features into the `features` sub folder of your Gwen workspace and then compose your meta so Gwen can execute them. 
 
 `README.txt` files are included throughout subdirectories of the workspace to help you along.
 
