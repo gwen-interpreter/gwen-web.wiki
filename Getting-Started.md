@@ -167,7 +167,7 @@ For example, to configure dev environment properties, you would create a file na
     gwen dev features
     ```
 - Specify the environment name as the second argument when using an explicit browser
-    - Linux/Mac/PowerShell:
+  - Linux/Mac/PowerShell:
     ```
     ./gwen firefox dev features
     ```
