@@ -154,13 +154,13 @@ If you need help invoking Gwen, run the following command to list all options:
 
 If you're a little unsure about how to best manage your meta, have a look at the currently available [Meta strategies](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#meta-strategies) and use those that suit.
 
-Share Your Work (Optional)
---------------------------
+Share Your Workspace in Git
+---------------------------
 
-If you want to share your Gwen workspace with your team for example, you can push it to a Git repository. Do not change the `.gitignore` file if you do. It is set up to ensure that all the right files (including the Gwen package manager binary used to download and update Gwen itself) are included.
+If you want to share your work with your team and run Gwen on a build server for example, you can push your Gwen workspace to a Git repository. Be careful when changing the `.gitignore` file if you do. It is set up to ensure that all the right files (including the Gwen package manager binary used to download and update Gwen itself) are included.
 
-Get Support (Optional)
-----------------------
+Get Support
+-----------
 
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
 
