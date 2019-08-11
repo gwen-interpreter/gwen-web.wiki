@@ -48,7 +48,8 @@ Learn about how Gwen can be used and get answers to common questions.
 - [The Gwen Interpreter FAQ](https://github.com/gwen-interpreter/gwen/wiki/FAQ)
 - [The Gwen Web FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
 
-Gwen evaluates steps in Gherkin features by matching them against a prescribed DSL that is documented here:
+Browse through the Gwen Web DSL to get a glimpse of the web automation capabilities Gwen provides and all the kinds of Gherkin steps that it can interpret and execute out of the box.
+
 - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 
 Practice a Little
