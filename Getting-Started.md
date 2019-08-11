@@ -27,6 +27,14 @@ When you first launch Gwen, it will take a little time to download the latest ve
 
 To turn off automatic updates, open the `gwen.properties` file in the root `gwen-workspace` directory where you installed Gwen in a text editor and change the `gwen.gwen-web.version` property from `latest` to a [release](https://github.com/gwen-interpreter/gwen-web/releases) number of your choosing. Then save and close the file.
 
+File: `gwen-workspace/gwen.properties`
+```properties
+# Gwen package version
+# --------------------
+# Gwen web version (specify exact version or latest for auto updates)
+gwen.gwen-web.version=latest
+```
+
 Run our Samples
 ---------------
 
