@@ -21,10 +21,10 @@ Ensure that your system meets the above requirements and then perform the follow
 
 - Download and extract [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip) into to a folder on your computer
 
+> When you first launch Gwen, it will take a little time to download the latest version of itself before it starts executing anything. On subsequent launches it will start much faster and won't download anything again until we publish a new release in which case it will automatically update itself.
+
 Run our Samples
 ---------------
-
-> When you first launch Gwen, it will take a little time to download the latest version of itself before it starts executing anything. On subsequent launches it will start much faster and won't download anything again until we publish a new release in which case it will automatically update itself.
 
 Gwen will want to run Chrome by default. If you do not have Chrome installed you can either install it now and continue to run the following command or skip over it to see how you can [switch browsers](#switching-browsers). 
 
