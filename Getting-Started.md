@@ -145,11 +145,11 @@ To execute just a single feature file, invoke Gwen on that file as follows:
 
 `README.txt` files are included throughout subdirectories of the workspace to help you along.
 
-### Managing Meta
+### Manage Your Meta
 
 If you're a little unsure about how to best manage your meta features, have a look at the currently available [Meta strategies](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#meta-strategies) and use those that suit.
 
-### Injecting Environment Properties
+### Inject Environment Properties
 
 You can inject environment specific properties anywhere in your meta features using the [String Interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation) mechanism that Gwen provides. To configure properties for an environment, just create a new properties file in the `env` sub directory of your Gwen workspace and give it a name that identifies that environment.
 
