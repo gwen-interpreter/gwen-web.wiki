@@ -37,7 +37,7 @@ The following DSLs are introduced to support this:
 Existing locator DSL's are not impacted.
 
 ### Examples
-```
+```gherkin
 # will cause lookup to fail immediately if username is not present on the page
 And the username can be located by id "username" with no wait
 
