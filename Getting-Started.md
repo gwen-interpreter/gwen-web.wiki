@@ -69,7 +69,7 @@ Practice a Little
 Get Automating
 --------------
 
-You are now ready to start automating with Gwen. Begin by writing and saving your feature and meta files into the `features` sub folder of your Gwen workspace and invoke Gwen on the`features` folder to execute to execute them.
+You are now ready to start automating with Gwen. Begin by writing and saving your feature and meta files into the `features` sub folder of your Gwen workspace and invoke Gwen on the`features` folder to execute them.
 
 - Linux/Mac/PowerShell:
     ```
