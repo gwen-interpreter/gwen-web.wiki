@@ -24,7 +24,7 @@ Ensure that your system meets the above requirements and then perform the follow
 Run our Samples
 ---------------
 
-Gwen will want to run Chrome by default. If you do not have Chrome installed you can either install it now and continue to run the following command or skip to the next section to see how you can [switch browsers](#switching-browsers). 
+Gwen will want to run Chrome by default. If you do not have Chrome installed you can either install it now and continue to run the following command or skip over it to see how you can [switch browsers](#switching-browsers). 
 
 If you do have Chrome installed, open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen now and launch the following command to execute all the sample features located in the `samples` sub directory.
 
