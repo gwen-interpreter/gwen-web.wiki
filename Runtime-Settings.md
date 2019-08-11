@@ -1,90 +1,22 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-Gwen-Web Runtime Settings
+Gwen Web Runtime Settings
 =========================
 
-- [Gwen Properties](#gwen-properties)
-- [Environment Variables](#environment-variables)
-
-Gwen Properties
----------------
-
-The first thing that you will need to do as part of [installing Gwen](Installation) is to create a properties file for storing your desired settings.
-
-For convenience, these settings can be stored in a `gwen.properties` file in your local user home directory. Create this file now if you don't have one. Gwen will automatically find and load the settings in this file when it is launched.
-
-- Mac users: 
-  - `/Users/<your-username>/gwen.properties`
-- Windows users:
-  - `C:\Users\<your-username>\gwen.properties`
-- Or, see also: [What or where is my local home directory?](https://en.wikipedia.org/wiki/Home_directory)
-
-### Load order and precedence
-
-Settings are are loaded from properties in the following order of precedence:
-- System properties passed through `-D` Java command line option
-- `gwen.properties` file in root of user directory (user overrides)
-- Properties files passed into Gwen through the -p/--properties command line option
-  - These are loaded in the order provided so that later ones override earlier ones
-- `gwen.properties` file in working directory where Gwen is invoked (working defaults introduced in gwen-web v2.29.0)
-- `gwen.properties` file in `.gwen` folder of user home directory (global defaults introduced in gwen-web v2.29.0)
-
-Browser Settings
-----------------
-
-### Target browser
-
-> This section is not applicable for [Gwen workspaces](https://github.com/gwen-interpreter/gwen-web/wiki/Installation#download-a-gwen-workspace) which manage the target browser through a command-line parameter instead. Configure the target browser in the manner shown here only if you are not using a Gwen workspace.
-
-Add one of the settings shown below for the browser that you want Gwen to use in your _gwen.properties_ file.
-
-```
-#chrome browser
-gwen.web.browser=chrome
-
-#firefox browser
-gwen.web.browser=firefox
-
-#safari browser
-gwen.web.browser=safari
-
-#edge browser (supported as of gwen-web v2.35.0)
-gwen.web.browser=edge
-
-#ie browser
-gwen.web.browser=ie
-
-```
-
-Make sure that the browser you have chosen is installed and updated on your machine. 
-
-### Native Web Drivers
-
-As of gwen-web v2.34.0, Gwen will automatically download and manage native web driver binaries for you. If you are using an older version of Gwen or would prefer to do this yourself, then you will need to install and configure drivers [manually](https://github.com/gwen-interpreter/gwen-web/wiki/Web-Driver-Management#manual-web-driver-management). 
-
-> Automatic web driver management will only be active if no `webdriver.xx.driver` properties are set. So if you are upgrading from an older version of Gwen, be sure to remove these from your Gwen settings files if you wish for Gwen to manage native drivers for you.
-
-See [Web Driver Management](https://github.com/gwen-interpreter/gwen-web/wiki/Web-Driver-Management) for more information about automatic or manual web driver management.
-
-You are now ready to get started
---------------------------------
-
-The browser and web driver settings above are the minimum required configuration for Gwen. With your browser settings configured, you are now ready to [start using Gwen](Getting-Started). 
-
-More Settings
--------------
-
-### Driver manager settings
+Driver Manager Settings
+-----------------------
 
 As of gwen-web v2.34.0, you can configure any embedded driver manager `wdm.*` configuration settings in your `gwen.properties` file. See the [WebDriverManager documentation](https://github.com/bonigarcia/webdrivermanager#webdrivermanager-api) for information about these configuration settings.
 
-### Web driver settings
+Native Web Driver Settings
+--------------------------
 
-All selenium web driver system properties are also supported and can be stored in your Gwen settings. For example, all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
+All selenium web driver system properties are also supported and can be stored in your browser specific properties files. For example, all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
 
-### Gwen-Web settings
+Gwen Settings
+-------------
 
-The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in the  *gwen.properties* file in your home directory or in a separate properties file passed to Gwen at launch time through the `-p|--properties` command line option. 
+The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in your *gwen.properties* file or in your environment properties files. 
 
 ---
 #### *Since v1.0.0*
