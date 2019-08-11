@@ -167,4 +167,4 @@ Join our [Gwen user network](https://www.gwenify.com/) to get access to news, re
 Tell Your Friends About Gwen
 ----------------------------
 
-Tag or follow us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
+Tag and follow us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
