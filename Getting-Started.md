@@ -73,7 +73,7 @@ You are now ready to start automating with Gwen. Begin by writing and saving you
 
 `README.txt` files are included throughout subdirectories of the workspace to help you along.
 
-If you're a little unsure about how to best manage your meta, have a look at the available [Meta strategies](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#meta-strategies) and pick one that suits.
+If you're a little unsure about how to best manage your meta, have a look at the currently available [Meta strategies](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#meta-strategies) and pick one that suits.
 
 Get Support
 -----------
