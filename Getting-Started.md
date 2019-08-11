@@ -40,8 +40,8 @@ gwen samples -b
 An evaluation report will be generated in the `target/reports` folder of your workspace.
 Open the `index.html` file in that location in a browser to view the report.
 
-Learn a Little
---------------
+Read a Little
+-------------
 
 Learn about how Gwen Meta can be used and get answers to common Gwen questions.
 - [Gwen Meta = Gherkin Automation Bindings](https://gweninterpreter.wordpress.com/2018/02/11/gwen-meta-gherkin-automation-bindings/)
@@ -65,8 +65,8 @@ If you work though all of the above, you will have a good understanding of Gwen 
 - [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
 - [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
 
-Get Automating
---------------
+Automate
+--------
 
 You are now ready to start writing your own executable features in the `features` sub folder of your Gwen workspace. There is a `README.txt` in that location and also throughout the workspace and it's subdirectories to help you along.
 
