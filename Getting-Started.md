@@ -159,7 +159,7 @@ Share Your Work (Optional)
 
 If you want to share your Gwen workspace with your team for example, you can push it to a Git repository. Do not change the `.gitignore` file if you do. It is set up to ensure that all the right files (including the Gwen package manager binary used to download and update Gwen itself) are included.
 
-Get Support
------------
+Get Support (Optional)
+----------------------
 
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
