@@ -176,6 +176,13 @@ For example, to configure dev environment properties, you would create a file na
     gwen firefox dev features
     ```
 
+### Tweak Gwen Settings
+
+Gwen enables you to configure certain [runtime settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings) to manage and change its default runtime behaviours and aspects. These settings can be configured and stored in the various properties files throughout your Gwen workspace including:
+- Global workspace properties in the `gwen.properties` file in the root of your workspace
+- Environment level properties files that you define in the `env` subdirectory of your workspace (as per the previous section)
+- Browser level properties in the `browsers` subdirectory of your workspace
+
 ### Get Command Line Help
 
 If you need help invoking Gwen, run the following command to list all options:
