@@ -21,7 +21,11 @@ Ensure that your system meets the above requirements and then perform the follow
 
 - Download and extract [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip) into to a folder on your computer
 
-> When you first launch Gwen, it will take a little time to download the latest version of itself before it starts executing anything. On subsequent launches it will start much faster and won't download anything again until we publish a new release in which case it will automatically update itself.
+### Auto Updates
+
+When you first launch Gwen, it will take a little time to download the latest version of itself before it starts executing anything. On subsequent launches it will start much faster and won't download anything again until we publish a new release in which case it will automatically update itself.
+
+To turn off automatic updates, open the `gwen.properties` file in the root `gwen-workspace` directory where you installed Gwen in a text editor and change the `gwen.gwen-web.version` property to a [release](https://github.com/gwen-interpreter/gwen-web/releases) number of your choosing.
 
 Run our Samples
 ---------------
