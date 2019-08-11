@@ -31,7 +31,7 @@ File: `gwen-workspace/gwen.properties`
 ```properties
 # Gwen package version
 # --------------------
-# Gwen web version (specify exact version or latest for auto updates)
+# Gwen web version (specify desired version or latest for auto updates)
 gwen.gwen-web.version=latest
 ```
 
