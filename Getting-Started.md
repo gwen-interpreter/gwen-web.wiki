@@ -77,14 +77,14 @@ For example, to execute all our sample features on FireFox, issue the following 
 
 If you wish to change the default browser used by Gwen from Chrome to Firefox instead (for example), open the Gwen launch script in the root of your `gwen-workspace` directory and change it as follows:
 
-- Linux/Mac:
-  - Open the `gwen` file in a text editor, change the `default_browser` variable from `chrome` to `firefox` and then save and close the file
+- Open the file in a text editor, change the `DEFAULT_BROWSER` variable from `chrome` to `firefox` and then save and close the file.
+
+  - Linux/Mac file: `gwen-workspace/gwen`
 
     ```
-    default_browser="firefox"
+    DEFAULT_BROWSER="firefox"
     ```
-- Windows:
-  - Open the `gwen.bat` file in a text editor, change the `DEFAULT_BROWSER` variable from `chrome` to `firefox` and then save and close the file
+  - Windows file: `gwen-workspace/gwen.bat`
 
     ```
     SET DEFAULT_BROWSER=firefox
