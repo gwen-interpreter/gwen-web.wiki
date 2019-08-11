@@ -202,8 +202,8 @@ Share Your Workspace in Git
 
 If you want to share your work with your team or run Gwen on a build server for example, you can push your Gwen workspace to a Git repository. Be careful when changing the `.gitignore` file if you do. It is set up to ensure that all the right files (including the Gwen package manager binary used to download or update Gwen itself) are included.
 
-Get Support
------------
+Get Support From Us
+-------------------
 
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
 
