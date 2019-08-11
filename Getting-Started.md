@@ -65,10 +65,10 @@ If you work though all of the above, you will have a good understanding of Gwen 
 - [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
 - [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
 
-Automate Your Stuff
--------------------
+Get Automating
+--------------
 
-You are now ready to start automating with Gwen. Begin by writing and storing your Gherkin feature files into the `features` sub folder of your Gwen workspace and compose some Gwen Meta to make them executable. 
+You are now ready to start automating with Gwen. Begin by writing and saving your features into the `features` sub folder of your Gwen workspace and then compose some Gwen Meta to make them executable. 
 
 `README.txt` files are included throughout subdirectories of the workspace to help you along.
 
