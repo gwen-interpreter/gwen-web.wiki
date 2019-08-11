@@ -56,16 +56,15 @@ Read a Little
 Practice a Little
 -----------------
 
-Follow the examples in the following blog articles to get some practical experience with the core Gwen capabilities:
+1. Follow the examples in the following blog articles to get some practical experience with the core Gwen capabilities:
+      - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
+      - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
+      - [Automation with Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
+      - [Automation with Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
 
-  - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
-  - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
-  - [Automation with Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
-  - [Automation with Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
-
-If you work though all of the above, you will have a good understanding of Gwen and will be very comfortable with its command line interfaces:
-- [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
-- [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
+2. After you work though all of the above, you will have a good understanding of Gwen and will be very comfortable with its command line interfaces:
+      - [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
+      - [The REPL Console](https://github.com/gwen-interpreter/gwen-web/wiki/REPL-Console)
 
 Get Automating
 --------------
