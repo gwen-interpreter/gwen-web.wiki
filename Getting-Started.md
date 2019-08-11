@@ -26,12 +26,12 @@ Run our Samples
 
 Open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen and launch the following command to run all the samples located in the `samples` sub directory.
 
-Linux/Mac:
+_Linux, Mac or Windows PowerShell:_
 ```
 ./gwen samples -b
 ```
 
-Windows:
+_Windows DOS:_
 ```
 gwen samples -b
 ```
