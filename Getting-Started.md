@@ -65,6 +65,7 @@ If you wish to change the default browser used by Gwen from Chrome to Firefox in
 
 - Linux/Mac:
   - Open the `gwen` file in a text editor, change the `default_browser` variable from `chrome` to `firefox` and then save the file
+
     ```
     default_browser="firefox"
     ```
