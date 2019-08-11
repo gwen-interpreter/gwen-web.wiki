@@ -176,7 +176,7 @@ For example, to configure dev environment properties, you would create a file na
     gwen firefox dev features
     ```
 
-### Command line help
+### Get Command Line Help
 
 If you need help invoking Gwen, run the following command to list all options:
 
