@@ -163,3 +163,8 @@ Get Support (Optional)
 ----------------------
 
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
+
+Tell All Your Friends
+---------------------
+
+Tag or follow us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
