@@ -71,7 +71,7 @@ Get Automating
 
 You are now ready to start automating with Gwen. Begin by writing and saving your feature and meta files into the `features` sub folder of your Gwen workspace.
 
-To execute all the features in your `features` folder, open a command prompt in your `gwen-workspace` directory and invoke Gwen on the `fearures` folder as follows:
+To execute all the features in your `features` folder, open a command prompt in your `gwen-workspace` directory and invoke Gwen as follows:
 
 - Linux/Mac/PowerShell:
     ```
@@ -84,7 +84,7 @@ To execute all the features in your `features` folder, open a command prompt in 
 
 > If you omit the `-b` switch Gwen will enter the REPL mode where you can inspect the execution environment or interact with the browser where your execution ended. Type `exit` at the `gwen>` prompt at any time to exit the REPL session and return to your OS.
 
-To execute just a single feature, invoke Gwen on the feature file as follows:
+To execute just a single feature file, invoke Gwen on that file as follows:
 
 - Linux/Mac/PowerShell:
     ```
