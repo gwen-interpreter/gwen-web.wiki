@@ -24,6 +24,8 @@ Ensure that your system meets the above requirements and then perform the follow
 Run our Samples
 ---------------
 
+> When you first lauch Gwen, it will take a little time to download the latest version of itself before it starts executing anything. After that it will start quicker and won't download anything again until we publish a new release in which case it will update itself.
+
 Gwen will want to run Chrome by default. If you do not have Chrome installed you can either install it now and continue to run the following command or skip over it to see how you can [switch browsers](#switching-browsers). 
 
 If you do have Chrome installed, open a terminal (command prompt) into the `gwen-workspace` directory where you installed Gwen now and launch the following command to execute all the sample features located in the `samples` sub directory.
