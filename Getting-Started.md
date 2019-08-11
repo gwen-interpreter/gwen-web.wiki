@@ -145,6 +145,39 @@ To execute just a single feature file, invoke Gwen on that file as follows:
 
 `README.txt` files are included throughout subdirectories of the workspace to help you along.
 
+### Managing Meta
+
+If you're a little unsure about how to best manage your meta features, have a look at the currently available [Meta strategies](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#meta-strategies) and use those that suit.
+
+### Injecting Environment Properties
+
+You can inject environment specific properties anywhere in your meta features using the [String Interpolation](https://github.com/gwen-interpreter/gwen/wiki/String-Interpolation) mechanism that Gwen provides. To configure properties for an environment, just create a new properties file in the `env` sub directory of your Gwen workspace and give it a name that identifies that environment.
+
+> You can inject environment properties in business features in addition to meta features, but that practice is discouraged since those features are meant to remain clean and free of any configuration. Meta features on the other hand are meant for such things.
+
+For example, to configure dev environment properties, you would create a file named `dev.properties` in the `env` subdirectory of your workspace. There you can configure any named properties you require and reference them throughout your meta features using the `${property.name}` syntax. Then to apply those properties at runtime, you can provide the name of the environment as the first argument (or second argument if you specify a browser as the first) in your call to Gwen as follows:
+
+- Specify the environment name as the first argument when using the default browser
+  - Linux/Mac/PowerShell:
+    ```
+    ./gwen dev features
+    ```
+  - Windows DOS:
+    ```
+    gwen dev features
+    ```
+- Specify the environment name as the second argument when using an explicit browser
+    - Linux/Mac/PowerShell:
+    ```
+    ./gwen firefox dev features
+    ```
+  - Windows DOS:
+    ```
+    gwen firefox dev features
+    ```
+
+### Command line help
+
 If you need help invoking Gwen, run the following command to list all options:
 
 - Linux/Mac/PowerShell:
@@ -156,7 +189,6 @@ If you need help invoking Gwen, run the following command to list all options:
     gwen help
     ```
 
-If you're a little unsure about how to best manage your meta, have a look at the currently available [Meta strategies](https://github.com/gwen-interpreter/gwen/wiki/Meta-Features#meta-strategies) and use those that suit.
 
 Share Your Workspace in Git
 ---------------------------
