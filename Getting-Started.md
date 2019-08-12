@@ -15,8 +15,6 @@ System Requirements
 Install Instructions
 --------------------
 
-> Install Gwen if you have not done so already.
-
 Ensure that your system meets the above requirements and then perform the following:
 
 - Download and extract [gwen-workspace.zip](https://github.com/gwen-interpreter/gwen-web/releases/latest/download/gwen-workspace.zip) into to a folder on your computer
