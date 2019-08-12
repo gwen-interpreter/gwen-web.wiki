@@ -197,7 +197,7 @@ Gwen enables you to configure certain [runtime settings](https://github.com/gwen
 - Environment level properties files that you define in the `env` subdirectory of your workspace (as per the previous section)
 - Browser level properties in the `browsers` subdirectory of your workspace
 
-### Get Command Line Help
+### Command Line Help
 
 If you need help invoking Gwen, run the following command to list all options:
 
@@ -216,8 +216,8 @@ Share Your Workspace in Git
 
 If you want to share your work with your team or run Gwen on a build server or somewhere on the cloud, you can push your Gwen workspace to a Git repository. Be wary if changing the `.gitignore` file that you do not exclude the Gwen package manager (`gwen-gpm.jar`) which is used by the wrapper scripts to download or update Gwen where the repository is checked out.
 
-Get Support From Us
--------------------
+User Network and Support
+------------------------
 
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
 
