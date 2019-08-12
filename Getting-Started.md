@@ -102,8 +102,8 @@ You will have noticed that when Gwen executed the samples it highlighted element
 
 You can turn this feature off by setting the throttle value to zero. If you do so, Gwen will not highlight any elements and will perform operations as fast as it can. You may want to do that when running Gwen in build server environments to optimise execution speed. You may also want to use this setting to fine tune how slow or fast Gwen performs operations depending on the performance of websites that you automate.
 
-Do Some Reading
----------------
+Recommended Reading
+-------------------
 
 1. Have a closer look at our feature and meta samples inside the `samples` subfolder of your Gwen workspace.
 
@@ -115,8 +115,8 @@ Do Some Reading
 3. Browse through the Gwen Web DSL to get a glimpse of all the web automation capabilities and kinds of Gherkin steps that Gwen is able interpret and execute for you out of the box.
     - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 
-Get More Practice
------------------
+Recommended Practice
+--------------------
 
 1. Follow the examples in the following blog articles to get some practical experience with the core Gwen capabilities:
       - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
