@@ -100,7 +100,9 @@ After you execute our samples, a HTML evaluation report will be generated in the
 
 ### Element highlighting (throttle)
 
-You will have noticed that when Gwen executed the samples it highlighted elements on web pages in yellow as it went along locating and performing actions on them. This highlighting is controlled by the [`gwen.web.throttle.msecs`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebthrottlemsecs) setting in the `gwen.properties` file in your workspace (set to 150 msecs by default). This slows down Gwen just enough to provide you with a visual cue of what it is doing in the browser so you can observe. You can turn this feature off by setting the throttle value to zero. If you do so, Gwen will not highlight any elements and will perform operations as fast as it can. You may want to do that when running Gwen in build server environments to optimise execution speed. You may also want to use this setting to fine tune how slow or fast Gwen performs operations depending on the performance of web pages that you automate.
+You will have noticed that when Gwen executed the samples it highlighted elements on web pages in yellow as it went along locating and performing actions on them. This highlighting is controlled by the [`gwen.web.throttle.msecs`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebthrottlemsecs) setting in the `gwen.properties` file in your workspace (set to 150 msecs by default). This slows down Gwen just enough to provide you with a visual cue of what it is doing in the browser so you can observe.
+
+You can turn this feature off by setting the throttle value to zero. If you do so, Gwen will not highlight any elements and will perform operations as fast as it can. You may want to do that when running Gwen in build server environments to optimise execution speed. You may also want to use this setting to fine tune how slow or fast Gwen performs operations depending on the performance of web pages that you automate.
 
 Do Some Reading
 ---------------
