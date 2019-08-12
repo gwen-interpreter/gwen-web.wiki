@@ -94,7 +94,9 @@ Gwen will now launch Firefox instead of Chrome as the default browser whenever y
 
 ### Evaluation Reports
 
-After you execute our samples, an evaluation report will be generated in the `target/reports` folder of your workspace. Open the `index.html` file in that folder in any browser to view the report.
+After you execute our samples, a HTML evaluation report will be generated in the `target/reports` folder of your workspace. Open the `index.html` file in that folder in any browser to view the report. See the following link for more information about Gwen reports formats and options:
+- [Evaluation Reports](https://github.com/gwen-interpreter/gwen/wiki/Evaluation-Reports)
+- [Screenshots and Slideshows](https://github.com/gwen-interpreter/gwen-web/wiki/Screenshot-Capture-and-Slideshows)
 
 ### Element highlighting (throttle)
 
