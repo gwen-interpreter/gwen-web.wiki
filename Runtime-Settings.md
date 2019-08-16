@@ -33,7 +33,7 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 ##### `gwen.report.slideshow.framespersecond`
 - The default number of frames per second (speed) in generated slideshow
-  - default is `1`
+  - default is `5`
 ---
 ##### `gwen.report.overwrite`
 - Overwrites any previously generated report if enabled or creates a timestamped backup otherwise
