@@ -16,6 +16,8 @@ If you want to also capture element highlighting, then set the following propert
 gwen.web.capture.screenshots.highlighting=true
 ```
 
+> Note that there will be some performance degradation when turning on screenshots due to capture overhead.
+
 When you run Gwen, screenshots will then appear next to each step in the feature detail report (through an attachments dropdown), and a Slideshow button will be rendered at the top. When the slideshow button is clicked, a modal dialog will pop up allowing you to play, pause, forward, rewind, and jump to screenshots.  You can also drag your mouse (left or right) over the image to navigate screenshots.
 
 ![slideshow-1](https://user-images.githubusercontent.com/1369994/42011637-9fc1ede2-7ad7-11e8-874f-74cea2b96156.png)
