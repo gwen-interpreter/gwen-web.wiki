@@ -221,7 +221,7 @@ If you want to share your work with your team or run Gwen on a build server or s
 Jira Integration
 ----------------
 
-Execute automated Gwen tests for your user stories, requirements or fixes directly in Jira.
+Execute automated Gwen tests for your user stories, requirements and fixes directly in Jira.
 - See [Gwen Xray Tutorial](https://confluence.xpand-it.com/plugins/servlet/mobile?contentId=46888636#content/view/46888636)
 
 User Network and Support
