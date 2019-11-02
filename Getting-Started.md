@@ -218,6 +218,12 @@ Share Your Workspace in Git
 
 If you want to share your work with your team or run Gwen on a build server or somewhere on the cloud, you can push your Gwen workspace to a Git repository. Be wary if changing the `.gitignore` file that you do not exclude the Gwen package manager (`gwen-gpm.jar`) which is used by the wrapper scripts to download or update Gwen where the repository is checked out.
 
+Jira Integration
+----------------
+
+Execute your automated Gwen tests against user stories, requirements, and bug fixes directly in Jira.
+- See [Gwen Xray Tutorial](https://confluence.xpand-it.com/plugins/servlet/mobile?contentId=46888636#content/view/46888636)
+
 User Network and Support
 ------------------------
 
