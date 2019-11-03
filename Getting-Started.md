@@ -218,6 +218,11 @@ Share Your Workspace in Git
 
 If you want to share your work with your team or run Gwen on a build server or somewhere on the cloud, you can push your Gwen workspace to a Git repository. Be wary if changing the `.gitignore` file that you do not exclude the Gwen package manager (`gwen-gpm.jar`) which is used by the wrapper scripts to download or update Gwen where the repository is checked out.
 
+Jenkins Integration
+-------------------
+
+Just checkout your Gwen workspace from Git and launch Gwen in Jenkins in the same way you normally do locally. Be sure to configure your report output location so Jenkins can report the results.
+
 Jira Integration
 ----------------
 
