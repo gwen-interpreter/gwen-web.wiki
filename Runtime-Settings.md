@@ -291,7 +291,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.38.0*
 ---
 ##### `gwen.state.level`
-- Controls if state is maintained at the feature or scenario level during execution.
+- Controls if state is maintained at the feature or scenario [level](https://github.com/gwen-interpreter/gwen/wiki/State-Levels) during execution.
   - `feature` to give each feature a state that is shared across scenarios (default)
   - `scenario` to give each scenario a new state that is not shared across scenarios
 
