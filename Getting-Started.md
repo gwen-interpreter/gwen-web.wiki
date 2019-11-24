@@ -115,7 +115,7 @@ Recommended Reading
 3. Browse through the Gwen Web DSL to get a glimpse of all the web automation capabilities and kinds of Gherkin steps that Gwen is able interpret and execute for you out of the box.
     - [The Gwen Web DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
 
-4. Watch for new posts on [our blog](https://gweninterpreter.wordpress.com/)
+4. Watch out for new posts on [our blog](https://gweninterpreter.wordpress.com/)
 
 Hands On Learning
 -----------------
