@@ -127,6 +127,7 @@ Hands On Learning
       - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
       - [Automation with Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
       - [Automation with Data Tables](https://gweninterpreter.wordpress.com/2017/07/10/gwen-automation-with-data-tables/)
+      - [Refactoring with Gwen](https://gweninterpreter.wordpress.com/2019/11/27/refactoring-executable-gherkin-with-gwen-to-eliminate-redundancy/?preview=true&_thumbnail_id=2675)
 
 3. After you work though all of the above, you will have a good understanding of Gwen and will be very comfortable with its command line interfaces:
       - [The Command Line Interface](https://github.com/gwen-interpreter/gwen-web/wiki/Gwen-Web-User-Guide#command-line-interface)
