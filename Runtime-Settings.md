@@ -295,6 +295,14 @@ The following settings can be used to configure certain runtime aspects of the G
   - `feature` to give each feature a state that is shared across scenarios (default)
   - `scenario` to give each scenario a new state that is not shared across scenarios
 
+---
+#### *Since v2.39.0*
+---
+##### `gwen.feature.mode`
+- Controls whether or not to enforce declarative or imperative features.
+  - `imperative` to permit imperative steps in features (default)
+  - `declarative` to prohibit imperative steps in features and force them to meta
+
 ### Environment Variables
 
 ##### `JAVA_HOME`
