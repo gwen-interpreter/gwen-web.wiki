@@ -123,6 +123,7 @@ Hands On Learning
 1. Get introduced to locating web elements with Gwen:
       - [Locating Web Elements](https://gweninterpreter.wordpress.com/2019/08/13/locating-web-elements-with-gwen/)
 2. Follow the examples in the following blog articles to get practical experience with the core Gwen capabilities:
+      - [Automating Declarative Features](https://gweninterpreter.wordpress.com/2020/01/25/automating-declarative-gherkin-with-gwen/)
       - [Page Objects Begone](http://gweninterpreter.wordpress.com/2014/08/27/page-objects-begone/)
       - [Automation By Meta](http://gweninterpreter.wordpress.com/2015/01/12/automation-by-meta/)
       - [Automation with Scenario Outlines](https://gweninterpreter.wordpress.com/2017/03/13/gwen-gets-scenario-outlines/)
