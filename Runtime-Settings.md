@@ -303,6 +303,19 @@ The following settings can be used to configure certain runtime aspects of the G
   - `imperative` to permit imperative steps in features (default)
   - `declarative` to prohibit imperative steps in features and force them to meta
 
+---
+#### *Since v2.40.0*
+---
+##### `gwen.associative.meta`
+-   If enabled, then if a meta file has the same name (excluding file extension) and is 
+    in the same location as a feature, then Gwen will load that meta last for that feature only 
+    and skip over all other meta in the path to the feature that is associated in same way to any 
+    other features. This enables users to define meta that is bound to one feature only by defining 
+    it in a meta file in the same location as the feature and naming it with the same name as the 
+    feature but with the .meta extension instead (handy for cases where a meta per feature is desirable).
+  - `false` to disable (default)
+  - `true` to enable ([`gwen.auto.discover.meta`](#gwenautodiscovermeta) must also be enabled (which it is by default))
+
 ### Environment Variables
 
 ##### `JAVA_HOME`
