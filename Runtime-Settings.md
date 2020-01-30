@@ -299,9 +299,9 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.39.0*
 ---
 ##### `gwen.feature.mode`
-- Controls whether or not to enforce declarative or imperative features.
+- Controls whether or not to enforce declarative or imperative features. 
   - `imperative` to permit imperative steps in features (default)
-  - `declarative` to prohibit imperative steps in features and force them to meta
+  - `declarative` to prohibit imperative steps in features and force them to meta. Consider also enabling [`gwen.associative.meta`](#gwenassociativemeta) with this option.
 
 ---
 #### *Since v2.40.0*
