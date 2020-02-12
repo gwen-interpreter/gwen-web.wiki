@@ -19,6 +19,7 @@ Gwen Web FAQ
 - [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
 - [Can I do visual testing?](#can-i-do-visual-testing)
 - [Can I emulate mobile devices in browser?](#can-i-emulate-mobile-devices-in-browser)
+- [How do I upload files to a file input field?](#how-do-i-upload-files-to-a-file-input-field)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -79,3 +80,20 @@ Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki
 
 ### Can I emulate mobile devices in browser?
 Yes, see [mobile emulation](https://github.com/gwen-interpreter/gwen-web/wiki/Mobile-Emulation).
+
+### How do I upload files to a file input field?
+
+1. Define a locator for the file input field:
+
+    `Given the file input field can be located by xpath "//input[@type='file']"`
+2. Use the following DSL to set the path to the file you want upload: 
+
+   `When I type "absolute/path/to/file.ex" in the file input field`
+
+Note that you can only use absolute paths. If you wish, you can use system properties or a custom Gwen setting to reference the location of the file: 
+
+   `When I type "${user.dir}/file.ext" in the file input field`
+   - where `user.dir` is a standard system property
+
+   `When I type "${custom.dir}/file.ext" in the file input field`
+   - where `custom.dir` is a custom property defined in your Gwen settings file
