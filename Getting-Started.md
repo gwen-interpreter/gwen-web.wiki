@@ -239,7 +239,7 @@ Execute automated Gwen tests for your user stories, requirements and fixes direc
 User Network and Support
 ------------------------
 
-Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
+Join our [Gwen user network](https://www.gwenify.com/) to get access to news, tips, release broadcasts and/or company level support from the Gwen maintainers.
 
 Share your experience
 ---------------------
