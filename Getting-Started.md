@@ -241,7 +241,7 @@ User Network and Support
 
 Join our [Gwen user network](https://www.gwenify.com/) to get access to news, tips, release broadcasts and support from the project maintainers.
 
-Share your experience
+Share Your Experience
 ---------------------
 
 Tag us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
