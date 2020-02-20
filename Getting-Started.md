@@ -244,4 +244,4 @@ Join our [Gwen user network](https://www.gwenify.com/) to get access to news, re
 Share your experience
 ---------------------
 
-Tag or follow us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
+Tag us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
