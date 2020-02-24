@@ -7,5 +7,5 @@
  | [Wiki](https://github.com/gwen-interpreter/gwen-web/wiki)
  | [FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
  | [License](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#license)
- | [Support](https://github.com/gwen-interpreter/gwen-web/#user-network-and-support)
+ | [Support](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#user-network-and-support)
  | [Twitter](https://twitter.com/gweninterpreter)
