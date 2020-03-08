@@ -1010,3 +1010,10 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 - Stores the url in the given page scope so it can later be navigated to by that `<page>` name.
   - `<page>` = the name of the page scope to store the url in
   - `<url>` = the page URL
+
+##### `I should have <count> open browser sessions`
+- Checks the number of currently open browser sessions
+  - `<count>` = the expected number of sessions
+
+##### `I should have 1 open browser session`
+- Checks that there is only one browser session
