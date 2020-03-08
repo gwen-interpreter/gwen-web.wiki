@@ -317,7 +317,7 @@ The following settings can be used to configure certain runtime aspects of the G
   - `true` to enable ([`gwen.auto.discover.meta`](#gwenautodiscovermeta) must also be enabled (which it is by default))
 
 ---
-#### *Since v2.41.0* (coming soon)
+#### *Since v2.41.0*
 ---
 ##### `gwen.behavior.rules`
 - Determines whether strict or lenient rules around *Given-When-Then* usage should be enforced in features. Note 
