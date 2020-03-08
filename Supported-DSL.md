@@ -1011,9 +1011,15 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<page>` = the name of the page scope to store the url in
   - `<url>` = the page URL
 
-##### `I should have <count> open browser sessions`
+##### `I should have <count> open browsers`
 - Checks the number of currently open browser sessions
   - `<count>` = the expected number of sessions
 
-##### `I should have 1 open browser session`
+##### `I should have 1 open browser`
 - Checks that there is only one browser session
+
+##### `I have no open browser`
+- Closes all browsers if any are open
+
+##### `I have an open browser`
+- Opens a browser if none are open
