@@ -100,4 +100,4 @@ Note that you can only use absolute paths. If you wish, you can use system prope
    - where `custom.dir` is a custom property defined in your Gwen settings file
 
 ### Can Gwen help me to write good Gherkin?
-The [gwen.behavior.rules](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenbehaviorrules) setting, when set to `strict`, can help you to write [Strictly Good Gherkin](https://gweninterpreter.wordpress.com/2020/03/09/strictly-good-gherkin-with-gwen/).
+The [`gwen.behavior.rules`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenbehaviorrules) setting, when set to `strict`, can help you to write [Strictly Good Gherkin](https://gweninterpreter.wordpress.com/2020/03/09/strictly-good-gherkin-with-gwen/).
