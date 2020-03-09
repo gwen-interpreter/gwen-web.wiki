@@ -20,6 +20,7 @@ Gwen Web FAQ
 - [Can I do visual testing?](#can-i-do-visual-testing)
 - [Can I emulate mobile devices in browser?](#can-i-emulate-mobile-devices-in-browser)
 - [How do I upload files to a file input field?](#how-do-i-upload-files-to-a-file-input-field)
+- [Can Gwen help me to write good Gherkin?](#can-gwen-help-me-to-write-good-gherkin)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -30,7 +31,7 @@ Gwen Web FAQ
 Gwen-Web is a [Gwen interpreter](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md) with prebuilt and ready to use web automation capabilities built on top of Selenium. It reads [Gherkin](https://docs.cucumber.io/gherkin/reference/) features and transforms them into web automation instructions that execute in a browser for you so you don't have to do any of that technical programming work.
 
 ### Can I get support?
-Join our [Gwen user network](https://www.gwenify.com/) to get access to news, release broadcasts, tips, discussions and support from the Gwen maintainers.
+Join our Gwen user network at [Gwenify](https://www.gwenify.com/) to get access to the community and company level chat and support for your workplace.
 
 ### How do I target a specific web browser?
 
@@ -97,3 +98,6 @@ Note that you can only use absolute paths. If you wish, you can use system prope
 
    `When I type "${custom.dir}/file.ext" in the file input field`
    - where `custom.dir` is a custom property defined in your Gwen settings file
+
+### Can Gwen help me to write good Gherkin?
+The [gwen.behavior.rules](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenbehaviorrules) setting that when set to `strict` will help you to write [Strictly Good Gherkin](https://gweninterpreter.wordpress.com/2020/03/09/strictly-good-gherkin-with-gwen/).
