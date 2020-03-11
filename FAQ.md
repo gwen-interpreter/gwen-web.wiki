@@ -14,7 +14,6 @@ Gwen Web FAQ
 - [Can I run Gwen on BrowserStack?](#can-i-run-gwen-on-browserstack)
 - [Can I integrate Gwen with Maven?](#can-i-integrate-gwen-with-maven)
 - [Does Gwen work with web pages built on modern JavaScript frameworks?](#does-gwen-work-with-web-pages-built-on-modern-javascript-frameworks)
-- [Does Gwen have a package manager?](#does-gwen-have-a-package-manager)
 - [Can I run a headless browser?](#can-i-run-a-headless-browser)
 - [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
 - [Can I do visual testing?](#can-i-do-visual-testing)
@@ -35,7 +34,7 @@ Join our Gwen user network at [Gwenify](https://www.gwenify.com/) to get access 
 
 ### How do I target a specific web browser?
 
-By default, Gwen will target the Chrome browser. To target a different browser, just provide the name of the browser as your first argument to Gwen. `chrome, firefox, safari, ie` are the supported browser names.
+By default, Gwen will target the Chrome browser. To target a different browser, just provide the name of the browser as your first argument to Gwen. `chrome, firefox, safari, ie, edge` are the supported browser names.
 
 ### Do I need to develop page objects or compile any code?
 
@@ -65,9 +64,6 @@ Yes, see [Integrating Gwen with Maven](https://gweninterpreter.wordpress.com/201
 
 ### Does Gwen work with web pages built on modern JavaScript frameworks?
 It works with the majority of them. We did an evaluation on 33 popular JS implementations of the publicly available [todoMVC](http://todomvc.com/) web app and had success with 28 of them. You can read more about the evaluation [here](https://gweninterpreter.wordpress.com/2017/03/30/evaluating-gwen-with-modern-javascript-web-apps/).
-
-### Does Gwen have a package manager?
-Yes, Gwen uses [gwen-gpm](https://github.com/gwen-interpreter/gwen-gpm/) as the embedded package manager to automatically download, install and update itself.
 
 ### Can I run a headless browser?
 Yes, set the following [headless setting](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenwebbrowserheadless) to true:
