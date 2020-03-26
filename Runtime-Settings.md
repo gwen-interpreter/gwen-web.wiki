@@ -334,6 +334,12 @@ The following settings can be used to configure certain runtime aspects of the G
        - `@Assertion` : can only be called by *Thens* or *Buts*
   - `lenient` : no such rules are enforced (default)
 
+---
+#### *Since v2.42.0*
+---
+##### `gwen.feature.dialect`
+- Sets the default [dialect](https://cucumber.io/docs/gherkin/reference/#gherkin-dialects) for Gherkin keywords in features files and the REPL console. Default is `en`.
+
 ### Environment Variables
 
 ##### `JAVA_HOME`
