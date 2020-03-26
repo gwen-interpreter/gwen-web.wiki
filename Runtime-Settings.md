@@ -338,7 +338,7 @@ The following settings can be used to configure certain runtime aspects of the G
 #### *Since v2.42.0*
 ---
 ##### `gwen.feature.dialect`
-- Sets the default [dialect](https://cucumber.io/docs/gherkin/reference/#gherkin-dialects) for Gherkin keywords in features files and the REPL console. Default is `en`.
+- Sets the default [dialect](https://cucumber.io/docs/gherkin/reference/#gherkin-dialects) for Gherkin keywords in features files and the REPL console (so you don't have to set the `# language` header in every feature file). Default is `en`.
 
 ### Environment Variables
 
