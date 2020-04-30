@@ -103,7 +103,7 @@ The following settings can be used to configure certain runtime aspects of the G
 - Comma separated list of paths to chrome extensions (crx files or directories) to load.
 ---
 ##### `log4j.configuration`
-- URL to log4j configuration file
+- File URL to log4j configuration file. Be sure to use forward slashes instead of backslashes.
   - Example: `file:/path-to-log4j-config-file`
   - If not specified, then the log4j.properties bundled in the binary is used (default)
 ---
