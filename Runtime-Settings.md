@@ -339,6 +339,14 @@ The following settings can be used to configure certain runtime aspects of the G
 ---
 ##### `gwen.feature.dialect`
 - Sets the default [dialect](https://cucumber.io/docs/gherkin/reference/#gherkin-dialects) for Gherkin keywords in feature files and the REPL console (so you don't have to set the `# language` header in every feature file). Default is `en`. Note that dialects do not apply to meta files which must use English keywords.
+---
+#### *Since v2.43.0*
+---
+##### `gwen.web.sendKeys.clickFirst`
+- Controls whether or not Gwen will click input fields before sending keys to them.
+  - `true` to enable
+  - `false` to disable (default)
+
 
 ### Environment Variables
 
