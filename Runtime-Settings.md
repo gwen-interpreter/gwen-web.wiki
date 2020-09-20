@@ -346,7 +346,6 @@ The following settings can be used to configure certain runtime aspects of the G
 - Controls whether or not Gwen will click input fields before sending keys to them.
   - `true` to enable
   - `false` to disable (default)
-##### `gwen.web.chrome.path`
 ---
 #### *Since v2.44.0*
 ---
