@@ -346,7 +346,20 @@ The following settings can be used to configure certain runtime aspects of the G
 - Controls whether or not Gwen will click input fields before sending keys to them.
   - `true` to enable
   - `false` to disable (default)
-
+##### `gwen.web.chrome.path`
+---
+#### *Since v2.44.0*
+---
+##### `gwen.web.chrome.path`
+- Set to override path to the Chrome browser binary. If not set, chromedriver will use the default system Chrome install. On macOS, this should be the actual binary, not just the app (e.g., `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`).
+---
+##### `gwen.web.firefox.path`
+- Set to override path to the Firefox browser binary. If not set, geckodriver will use the default system Firefox install. On macOS, this should be the actual binary, not just the app (e.g, `/Applications/Firefox.app/Contents/MacOS/firefox`).
+---
+##### `gwen.web.remote.localFileDetector`
+- Determines whether or not the local file detector on remote webdriver will be enabled (ignored if [`gwen.web.remote.url`](#gwenwebremoteurl) is not set) - 
+  - `true` to enable
+  - `false` to disable (default)
 
 ### Environment Variables
 
