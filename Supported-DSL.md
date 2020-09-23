@@ -649,7 +649,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascript-expression) that returns true or false (a JavaScript predicate)
 ---
 ##### `I update the <dbName> database by sql "<updateStmt>"`
-  - `<dbName>` = the name of database to execute the query on. This name is used to configure the database as follows:
+  - `<dbName>` = the name of database to execute the update on. This name is used to configure the database as follows:
     - The `GWEN_CLASSPATH` [environment variable](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#environment-variables) must be set to include a path to the JDBC driver JAR
     - A `gwen.db.<dbName>.driver` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the name of the JDBC driver implementation class
     - A `gwen.db.<dbName>.url` [setting](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings) must be set to the JDBC URL of the database
