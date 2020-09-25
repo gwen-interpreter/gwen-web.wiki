@@ -359,6 +359,13 @@ The following settings can be used to configure certain runtime aspects of the G
 - Determines whether or not the local file detector on remote webdriver will be enabled (ignored if [`gwen.web.remote.url`](#gwenwebremoteurl) is not set) - 
   - `true` to enable
   - `false` to disable (default)
+---
+#### *Since v2.45.0*
+---
+##### `gwen.parallel.maxThreads`
+- Determines the maximum number of concurrent threads used for parallel execution. 
+  - Number integer denoting the max number of threads to use (must be greater than one)
+  - Defaults to the number of available processors on the host platform if not specified or if over specified
 
 ### Environment Variables
 
