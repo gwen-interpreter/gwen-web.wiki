@@ -20,7 +20,7 @@ The following settings can be used to configure certain runtime aspects of the G
 
 #### Masked Settings
 
-As of v2.48.0, settings can be [masked](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#masked-settings) to prevent their values from being displayed in logs, reports, traces, and console outputs.
+As of v2.48.0, settings can be [masked](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#masked-settings) to prevent private and sensitive values from being displayed as clear text in logs, reports, traces, and output consoles.
 
 ---
 #### *Since v1.0.0*
