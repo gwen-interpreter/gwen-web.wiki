@@ -18,6 +18,10 @@ Gwen Settings
 
 The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in your *gwen.properties* file or in your environment properties files. 
 
+#### Masked Settings
+
+As of v2.48.0, settings can be [masked](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#masked-settings) to prevent their values from being displayed in logs, reports, traces, and console outputs.
+
 ---
 #### *Since v1.0.0*
 ---
@@ -366,6 +370,12 @@ The following settings can be used to configure certain runtime aspects of the G
 - Determines the maximum number of concurrent threads used for parallel execution. 
   - Number denoting the max number of threads to use (must be greater than one)
   - Defaults to the number of available processors on the host platform if not specified or if over specified
+---
+#### *Since v2.48.0*
+---
+##### `gwen.mask.char`
+- Sets the masking character to use for hiding [Masked Settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#masked-settings) from view.
+  - Default value is the `●` character.
 
 ### Environment Variables
 
