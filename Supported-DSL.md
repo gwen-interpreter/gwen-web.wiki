@@ -1157,9 +1157,9 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ---
 ##### `I switch to child <window|tab> <position>`
 - Passes control over to the nth tab or child window (without closing the parent window).
-  - `<position>` - the position number or order in which the child tab or window was opened (first opened is 1, 2nd is 2, ..)
+  - `<position>` - the position number or order in which the child tab or window was opened (1st opened is 1, 2nd is 2, ..)
 ---
 ##### `I close child <window|tab> <position>`
 - Closes the nth tab or child window and passes control back to the parent window.
-  - `<position>` - the position number or order in which the child tab or window was opened (first opened is 1, 2nd is 2, ..)
+  - `<position>` - the position number or order in which the child tab or window was opened (1st opened is 1, 2nd is 2, ..)
 
