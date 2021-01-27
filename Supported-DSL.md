@@ -1147,3 +1147,19 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 - **Notes:**
   - Keys can be any single keyboard character or any of the [key constants here](https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/Keys.html) (case for key constants does not have to match)
   - Keys behave differently on different platforms
+
+---
+#### *Since v2.49.0*
+---
+##### `I capture the current screenshot as <attribute>`
+- Captures the current screenshot and binds the image file path to the given attribute.
+  - `<attribute>` = the attribute to store the image file path to
+---
+##### `I switch to child <window|tab> <position>`
+- Passes control over to the nth tab or child window (without closing the parent window).
+  - `<position>` - the position number or order in which the child tab or window was opened (first opened is 1, 2nd is 2, ..)
+---
+##### `I close child <window|tab> <position>`
+- Closes the nth tab or child window and passes control back to the parent window.
+  - `<position>` - the position number or order in which the child tab or window was opened (first opened is 1, 2nd is 2, ..)
+
