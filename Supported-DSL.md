@@ -1151,15 +1151,15 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ---
 #### *Since v2.49.0*
 ---
-##### `I capture the current screenshot as <attribute>`
-- Captures the current screenshot and binds the image file path to the given attribute.
-  - `<attribute>` = the attribute to store the image file path to
+##### `I capture the current screenshot as <name>`
+- Captures the current screenshot and binds the image file path to a named attribute.
+  - `<name>` = the attribute name to bind the image file path to
 ---
-##### `I switch to child <window|tab> <position>`
-- Passes control over to the nth tab or child window (without closing the parent window).
-  - `<position>` - the order in which the child tab or window was opened (1st opened is position 1, 2nd is 2, ..)
+##### `I switch to child <window|tab> <occurrence>`
+- Passes control over to the tab or child window occurrence (without closing the parent window).
+  - `<occurrence>` the tag or window occurrence to switch to (1st opened is occurrence 1, 2nd is 2, ..)
 ---
-##### `I close child <window|tab> <position>`
-- Closes the nth tab or child window and passes control back to the parent window.
-  - `<position>` - the order in which the child tab or window was opened (1st opened is position 1, 2nd is 2, ..)
+##### `I close child <window|tab> <occurrence>`
+- Closes a tab or child window occurrence and passes control back to the parent window.
+  - `<occurrence>` the tag or window occurrence to close (1st opened is occurrence 1, 2nd is 2, ..)
 
