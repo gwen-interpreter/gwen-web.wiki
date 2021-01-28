@@ -390,8 +390,10 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ##### `I close the child <window|tab>`
 - Closes the currently active child window and passes control back to the parent window.
 ---
-##### `I switch to the parent <window|tab>`
+##### `I switch to the <parent|root> <window|tab>`
 - Passes control back to the parent window (without closing the currently active child window).
+- **Notes:**
+  - `parent` interchangeable with `root` since v2.49.0
 ---
 ##### `the page title <should|should not> match json path "<expression>"`
 - Checks that the page title matches or does not match a given JSON path expression.
