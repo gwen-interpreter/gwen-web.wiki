@@ -15,7 +15,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<url>` = the URL to navigate to (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 ---
 ##### `<element> can be located by <id|name|tag name|tag|css selector|css|xpath|class name|class|link text|partial link text|javascript|js> "<expression>"`
-- Creates a web element locator binding. Timeout = [`gwen.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
+- Creates a web element locator binding. Timeout = [`gwen.web.locator.wait.seconds`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenweblocatorwaitseconds).
   - `<element>` = name of web element
   - `<expression>` = the lookup expression (can be a [DocString](https://github.com/gwen-interpreter/gwen/wiki/Doc-Strings))
 - **Notes:**
