@@ -245,4 +245,4 @@ Join our Gwen user network at [Gwenify](https://www.gwenify.com/) to get access 
 Share Your Experience
 ---------------------
 
-Tag us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
+Follow and tag us on Twitter [@gweninterpreter](https://twitter.com/gweninterpreter)
