@@ -1165,3 +1165,11 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 - Closes a tab or child window occurrence and passes control back to the parent window.
   - `<occurrence>` the tag or window occurrence to close (1st opened is occurrence 1, 2nd is 2, ..)
 
+---
+#### *Since v2.52.0*
+---
+##### `I attach "<filepath>" as "<name>"`
+- Attaches a file to Gwen reports (including HTML reports and report portal if integrating with report portal).
+  - `<filepath>` = path to file to upload to report portal (absolute or relative to Gwen launch directory)
+  - `<name>` = the name to associate to the file
+
