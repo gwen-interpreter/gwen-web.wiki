@@ -20,6 +20,7 @@ Gwen Web FAQ
 - [Can I emulate mobile devices in browser?](#can-i-emulate-mobile-devices-in-browser)
 - [How do I upload files to a file input field?](#how-do-i-upload-files-to-a-file-input-field)
 - [Can Gwen help me to write good Gherkin?](#can-gwen-help-me-to-write-good-gherkin)
+- [Can I send my Gwen results to Report Portal?](#can-i-send-my-gwen-results-to-report-portal)
 
 > See also:
 - The [Gwen FAQ](/gwen-interpreter/gwen/wiki/FAQ)
@@ -97,3 +98,6 @@ Note that you can only use absolute paths. If you wish, you can use system prope
 
 ### Can Gwen help me to write good Gherkin?
 The [`gwen.behavior.rules`](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings#gwenbehaviorrules) setting, when set to `strict`, can help you to write [Strictly Good Gherkin](https://gweninterpreter.wordpress.com/2020/03/09/strictly-good-gherkin-with-gwen/).
+
+### Can I send my Gwen results to Report Portal?
+Yes, Gwen provides [seamless integration with report portal](https://github.com/gwen-interpreter/gwen/wiki/Report-Portal-Integration) for centralised reporting and analytics. 
