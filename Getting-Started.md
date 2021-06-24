@@ -237,6 +237,11 @@ Jira Integration
 Execute automated Gwen tests for your user stories, requirements and fixes directly in Jira.
 - See [Gwen Xray Tutorial](https://confluence.xpand-it.com/plugins/servlet/mobile?contentId=46888636#content/view/46888636)
 
+Report Portal Integration
+-------------------------
+Send all your Gwen results to a centralised report portal server and get real time analytics.
+- See [Gwen Report Portal Integration](https://github.com/gwen-interpreter/gwen/wiki/Report-Portal-Integration)
+
 User Network and Support
 ------------------------
 
