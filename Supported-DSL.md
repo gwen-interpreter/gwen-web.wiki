@@ -1143,7 +1143,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ---
 #### *Since v2.44.0*
 ---
-##### `I send <keys>`
+##### `I send "<keys>"`
 - Sends a sequence of keys directly to the browser
   - `<keys>` = comma (',') separated list of keys to send (e.g: CONTROL,C)
 - **Notes:**
