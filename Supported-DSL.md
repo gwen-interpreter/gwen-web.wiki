@@ -1173,3 +1173,23 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
   - `<filepath>` = path to file to upload to report portal (absolute or relative to Gwen launch directory)
   - `<name>` = the name to associate to the file
 
+---
+#### *Since v2.53.0*
+---
+##### `I execute system process "<process>" delimited by "<delimiter>"`
+- Executes a tokenised local system process.
+  - `<process>` = the tokenised system process to execute and bind
+  - `<delimiter>` = the delimiter(s) used in <process> expression (note that this is a regex pattern)
+---
+##### `I execute a unix system process "<process>" delimited by "<delimiter>"`
+- Executes a tokenised local unix system process.
+  - `<process>` = the tokenised unix system process to execute and bind
+  - `<delimiter>` = the delimiter(s) used in <process> expression (note that this is a regex pattern)
+---
+##### `<attribute> <is|will be> defined by system process "<process>" delimited by "<delimiter>"`
+- Binds a tokenised system process to a named attribute. The evaluation will occur when the attribute is referenced at runtime. Tokenisation
+is required for special cases such as when unbalanced quoted strings are used as arguments for example. In such cases a delimiter must be 
+used to explicitly separate arguments to avoid ambiguity.
+  - `<attribute>` = the name of the attribute to bind the value to
+  - `<process>` = the expression that will yield the value to bind
+  - `<delimiter>` = the delimiter(s) used in <process> expression (note that this is a regex pattern)
