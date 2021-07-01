@@ -591,7 +591,7 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ---
 ##### `I send "<keys>" to <element>`
 - Sends a sequence of keys to an element (for emulating keyboard shortcuts).
-  - `<keys>` = comma (',') separated list of keys to send (e.g: CONTROL,C)
+  - `<keys>` = comma (`,`) separated list of keys to send (e.g: `CONTROL,C`), or as of v2.53.0: plus (`+`) separated (e.g: `CONTROL+C`) 
   - `<element>` = the name of the element to send the keys to
 - **Notes:**
   - Keys can be any single keyboard character or any of the [key constants here](https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/Keys.html) (case for key constants does not have to match)
