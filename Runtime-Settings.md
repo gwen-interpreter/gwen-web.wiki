@@ -10,7 +10,7 @@ Gwen provides several settings that you can configure to control certain runtime
 2. User properties
     - Properties stored in a file called `gwen.properties` in your local user home directory
 3. Properties files passed to CLI
-    - Properties files passed into Gwen through the `-p` or `--properties` [launch option](Command-Line-Interface#launch-options). If a list of properties files is passed in, they are loaded in the order specified with the files at the start of the list having precedence over those at the end.
+    - Properties files passed into Gwen through the `-p` or `--properties` [launch option](https://github.com/gwen-interpreter/gwen/wiki/#Command-Line-Interface#launch-options). If a list of properties files is passed in, they are loaded in the order specified with the files at the start of the list having precedence over those at the end.
 4. Workspace properties
     - `gwen.properties` file in the root Gwen working directory
 5. Global properties
