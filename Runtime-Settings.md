@@ -184,7 +184,7 @@ As of v2.48.0, [masked settings](https://github.com/gwen-interpreter/gwen/wiki/R
   - `true` to run headless
   - `false` otherwise (default)
 - **Notes:**
-  - Chrome and Firefox currently supported
+  - Chrome, Edge and Firefox currently supported
     - Requires latest web browser and associated web driver
 ---
 #### *Since v2.15.0*
@@ -392,6 +392,71 @@ As of v2.48.0, [masked settings](https://github.com/gwen-interpreter/gwen/wiki/R
 ##### `gwen.mask.char`
 - Sets the masking character to use for hiding [Masked Settings](https://github.com/gwen-interpreter/gwen/wiki/Runtime-Settings#masked-settings) from view.
   - Default value is the `●` character.
+
+---
+#### *Since v2.53.0*
+---
+##### `gwen.web.edge.extensions`
+- Comma separated list of paths to edge extensions (crx files or directories) to load.
+---
+##### `gwen.web.edge.args`
+- Comma separated list of [edge arguments](https://peter.sh/experiments/chromium-command-line-switches/) to pass the web driver. See also [`gwen.web.edge.args.<uniqueSuffix>`](#gwenwebedgeargsuniquesuffix)
+---
+##### `gwen.web.edge.prefs`
+- Comma separated list of [edge preferences](https://chromium.googlesource.com/chromium/src/+/master/chrome/common/pref_names.cc) (name=value pairs)
+---
+##### `gwen.web.edge.pref.<name>`
+- Where `<name>` is a [edge preference name](https://chromium.googlesource.com/chromium/src/+/master/chrome/common/pref_names.cc)
+- Sets a desired edge preference on the underlying web driver. Only preferences that accept values of type `String`, `Integer`, or `Boolean` are supported.
+- Each setting is a new entry with a different `<name>` (you can configure as many as you need)
+- Example: 
+  - `gwen.web.edge.pref.download.default_directory = path/to/dir`
+    - Here `<name>` is `download.default_directory` and the value is a destination folder path string
+---
+##### `gwen.web.edge.args.<uniqueSuffix>`
+- Sets the [arguments](https://peter.sh/experiments/chromium-command-line-switches/) to pass to the edge driver. 
+  - Where `<uniqueSuffix>` is an arbitrarily unique identifier
+  - For example, the following settings.. 
+    ```
+    gwen.web.edge.args.0=--ignore-certificate-errors
+    gwen.web.edge.args.1=--window-size=1920,1080
+    ```
+    ..will result in the following 2 arguments being passed to edge driver:
+    - `--ignore-certificate-errors`
+    - `--window-size=1920,1080`
+---
+##### `gwen.web.edge.path`
+- Set to override path to the Edge browser binary. If not set, edgedriver will use the default system Edge install. On macOS, this should be the actual binary.
+---
+
+##### _Edge mobile emulation by device name_
+
+##### `gwen.web.edge.mobile.deviceName`
+- Sets the [mobile device name](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-a-Known-Mobile-Device) to emulate in Edge browser
+
+##### _Edge mobile emulation by device metrics_
+
+##### `gwen.web.edge.mobile.width`
+- Sets the [mobile device width](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Edge browser. Cannot be used in conjunction with [`gwen.web.edge.mobile.deviceName`](#gwenwebedgemobiledevicename).
+  - integer value
+
+##### `gwen.web.edge.mobile.height`
+- Sets the [mobile device height](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Edge browser. Cannot be used in conjunction with [`gwen.web.edge.mobile.deviceName`](#gwenwebedgemobiledevicename).
+  - integer value
+
+##### `gwen.web.edge.mobile.pixelRatio`
+- Sets the [mobile device pixel ratio](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Edge browser. Cannot be used in conjunction with [`gwen.web.edge.mobile.deviceName`](#gwenwebedgemobiledevicename).
+  - floating point decimal value
+
+##### `gwen.web.edge.mobile.touch`
+- Sets the [mobile device touch mode](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Edge browser. Cannot be used in conjunction with [`gwen.web.edge.mobile.deviceName`](#gwenwebedgemobiledevicename).
+  - `true` to enable (default)
+  - `false` to disable
+
+##### `gwen.web.edge.mobile.userAgent`
+- Sets the [mobile device user agent](https://sites.google.com/a/chromium.org/chromedriver/mobile-emulation#TOC-Specifying-Individual-Device-Attributes) to emulate in Edge browser. Cannot be used in conjunction with [`gwen.web.edge.mobile.deviceName`](#gwenwebedgemobiledevicename).
+  - string value
+
 
 ### Environment Variables
 
