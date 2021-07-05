@@ -5,7 +5,7 @@ Gwen Settings
 
 Gwen provides several settings that you can configure to control certain runtime aspects. All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
 
-1. System properties
+1. System properties passed to CLI
     - Java `-D` options passed directly to the Gwen launch script in addition to standard [launch options](Command-Line-Interface#launch-options)
 2. User properties
     - Properties stored in a file called `gwen.properties` in your local user home directory
