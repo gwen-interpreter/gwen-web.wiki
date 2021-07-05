@@ -1,7 +1,7 @@
 [![Gwen logo](https://github.com/gwen-interpreter/gwen/wiki/img/gwen-attractor.png)](https://github.com/gwen-interpreter/gwen/wiki/The-Gwen-Logo)
 
-Gwen Settings
-=============
+Configurable Runtime Settings
+=============================
 
 Gwen provides several settings that you can configure to control certain runtime aspects. All settings are name value pairs. These settings can be configured in the following ways (in the order of precedence shown):
 
@@ -29,7 +29,7 @@ Native Web Driver Settings
 
 All selenium web driver system properties are also supported and can be stored in your browser specific properties files. For example, all the [FireFox driver properties](https://code.google.com/p/selenium/wiki/FirefoxDriver#Important_System_Properties) are supported. See the native web driver documentation to find out what settings are available for your browser.
 
-Gwen Settings
+Core Settings
 -------------
 
 The following settings can be used to configure certain runtime aspects of the Gwen web engine. These can be defined in your *gwen.properties* file or in your environment properties files. 
