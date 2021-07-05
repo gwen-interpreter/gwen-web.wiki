@@ -1211,12 +1211,12 @@ used to explicitly separate arguments to avoid ambiguity.
 ---
 ##### `I wait until <condition> using <delayPeriod> <second|millisecond> delay and <timeoutPeriod> <minute|second|millisecond> timeout`
 - Waits until a condition is true on the current page using the given poll delay and timeout
-  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascriptjs-expression) that returns true or false (a 
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascriptjs-expression) that returns true or false (a JavaScript predicate)
   - `<delayPeriod>` = the time to wait between polls
   - `<timeoutPeriod>` = the total time to wait before timing out
 ---
 ##### `I wait until <condition> using <timeoutPeriod> <minute|second|millisecond> timeout`
 - Waits until a condition is true on the current page using the given timeout
-  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascriptjs-expression) that returns true or false (a 
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascriptjs-expression) that returns true or false (a JavaScript predicate)
   - `<timeoutPeriod>` = the total time to wait before timing out
 ---
