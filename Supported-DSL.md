@@ -1193,3 +1193,30 @@ used to explicitly separate arguments to avoid ambiguity.
   - `<attribute>` = the name of the attribute to bind the value to
   - `<process>` = the expression that will yield the value to bind
   - `<delimiter>` = the delimiter(s) used in <process> expression (note that this is a regex pattern)
+---
+##### `I wait until "<javascript>" using <delayPeriod> <second|millisecond> delay and <timeoutPeriod> <minute|second|millisecond> timeout`
+- Waits until the given javascript expression or anonymous function returns true on the current page using the given poll delay and timeout
+  - `<javascript>` = the JavaScript expression or anonymous function that returns true or false.
+    - For an expression: no `return` prefix is required
+    - For an anonymous function: the syntax is `(function(){ body })()` where body must return a value
+  - `<delayPeriod>` = the time to wait between polls
+  - `<timeoutPeriod>` = the total time to wait before timing out
+---
+##### `I wait until "<javascript>" using <timeoutPeriod> <minute|second|millisecond> timeout`
+- Waits until the given javascript expression or anonymous function returns true on the current page using the given timeout
+  - `<javascript>` = the JavaScript expression or anonymous function that returns true or false.
+    - For an expression: no `return` prefix is required
+    - For an anonymous function: the syntax is `(function(){ body })()` where body must return a value
+  - `<timeoutPeriod>` = the total time to wait before timing out
+---
+##### `I wait until <condition> using <delayPeriod> <second|millisecond> delay and <timeoutPeriod> <minute|second|millisecond> timeout`
+- Waits until a condition is true on the current page using the given poll delay and timeout
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascriptjs-expression) that returns true or false (a 
+  - `<delayPeriod>` = the time to wait between polls
+  - `<timeoutPeriod>` = the total time to wait before timing out
+---
+##### `I wait until <condition> using <timeoutPeriod> <minute|second|millisecond> timeout`
+- Waits until a condition is true on the current page using the given timeout
+  - `<condition>` = the name of a [javascript binding](#attribute-iswill-be-defined-by-javascriptjs-expression) that returns true or false (a 
+  - `<timeoutPeriod>` = the total time to wait before timing out
+---
