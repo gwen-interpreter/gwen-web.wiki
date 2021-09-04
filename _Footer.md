@@ -4,7 +4,6 @@
  | [DSL](https://github.com/gwen-interpreter/gwen-web/wiki/Supported-DSL)
  | [Settings](https://github.com/gwen-interpreter/gwen-web/wiki/Runtime-Settings)
  | [Blog](https://gweninterpreter.wordpress.com)
- | [Wiki](https://github.com/gwen-interpreter/gwen-web/wiki)
  | [FAQ](https://github.com/gwen-interpreter/gwen-web/wiki/FAQ)
  | [License](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#license)
  | [Support](https://github.com/gwen-interpreter/gwen-web/blob/master/README.md#user-network-and-support)
