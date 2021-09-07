@@ -1,9 +1,4 @@
-Gwen Web Wiki
-=============
-
-We are migrating all our user documentation to our Gwen project home page at https://gweninterpreter.org.
-
-> [Get Started](https://gweninterpreter.org/docs/get-started) with Gwen
+This page has been moved to our Gwen project website [here](https://gweninterpreter.org/docs/introduction)
 
 
 
