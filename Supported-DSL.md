@@ -1115,11 +1115,6 @@ Gwen evaluates steps by matching them against the DSL described here. Each [Gher
 ##### `the visual test should pass`
 - Closes the [visual test](https://github.com/gwen-interpreter/gwen-web/wiki/Visual-Testing) session and captures the results of all checkpoint images. If the test fails an error is reported. In either case a link to the dashboard is logged to the console and displayed in generated reports next to this step.
 ---
-#### *Since v2.33.0*
----
-##### `I put the window in full screen mode`
-- Puts the current browser window in full screen view mode.
----
 #### *Since v2.41.0*
 ---
 ##### `the <page> url is "<url>"`
