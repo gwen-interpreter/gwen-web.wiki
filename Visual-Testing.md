@@ -5,6 +5,8 @@ Visual Testing with AppliTools
 
 Visual testing with [AppliTools](https://applitools.com/) is supported as of gwen-web version 2.32.0.
 
+> Applitools integration has been dropped since Gwen version 3.0.0
+
 > See also: [Blog post](https://gweninterpreter.wordpress.com/2019/03/25/visual-testing-with-gwen-and-applitools/) on this topic
 
 AppliTools License Key
