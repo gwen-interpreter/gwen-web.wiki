@@ -16,7 +16,6 @@ Gwen Web FAQ
 - [Does Gwen work with web pages built on modern JavaScript frameworks?](#does-gwen-work-with-web-pages-built-on-modern-javascript-frameworks)
 - [Can I run a headless browser?](#can-i-run-a-headless-browser)
 - [Can I run Gwen on Jenkins?](#can-i-run-gwen-on-jenkins)
-- [Can I do visual testing?](#can-i-do-visual-testing)
 - [Can I emulate mobile devices in browser?](#can-i-emulate-mobile-devices-in-browser)
 - [How do I upload files to a file input field?](#how-do-i-upload-files-to-a-file-input-field)
 - [Can Gwen help me to write good Gherkin?](#can-gwen-help-me-to-write-good-gherkin)
@@ -72,9 +71,6 @@ Yes, set the following [headless setting](https://github.com/gwen-interpreter/gw
 
 ### Can I run Gwen on Jenkins?
 Yes, see [running Gwen workspaces on Jenkins](https://gweninterpreter.wordpress.com/2018/02/06/running-gwen-workspaces-on-jenkins/)
-
-### Can I do visual testing?
-Yes, we support [visual testing with AppliTools](/gwen-interpreter/gwen-web/wiki/Visual-Testing).
 
 ### Can I emulate mobile devices in browser?
 Yes, see [mobile emulation](https://github.com/gwen-interpreter/gwen-web/wiki/Mobile-Emulation).
